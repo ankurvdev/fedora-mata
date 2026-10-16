@@ -1,0 +1,12 @@
+[Unit]
+Description=Start the audio DSP
+Wants=pd-mapper.service
+After=local-fs.target pd-mapper.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/libexec/mata/mata-remoteproc start adsp 30
+
+[Install]
+WantedBy=multi-user.target

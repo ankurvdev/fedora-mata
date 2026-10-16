@@ -1,0 +1,72 @@
+#!/bin/sh
+# mata-remoteproc: start a Qualcomm remoteproc by name and wait until it runs.
+#   mata-remoteproc start <name> [timeout-seconds]    e.g. "start adsp"
+#   mata-remoteproc status
+# Used by mata-adsp.service (Essential PH-1). The firmware (adsp.mdt/.bNN) is
+# found through the firmware path that mata-firmware.service sets.
+# There is deliberately no "stop": stopping a remoteproc at runtime has hung
+# this phone (seen with the modem), so it stays up until the reboot.
+
+status() {
+	for r in /sys/class/remoteproc/remoteproc*; do
+		[ -e "$r/name" ] || continue
+		echo "$(basename "$r") $(cat "$r/name") $(cat "$r/state") $(cat "$r/firmware" 2>/dev/null)"
+	done
+}
+
+start() {
+	name=$1
+	timeout=${2:-30}
+
+	for r in /sys/class/remoteproc/remoteproc*; do
+		[ "$(cat "$r/name" 2>/dev/null)" = "$name" ] || continue
+
+		state=$(cat "$r/state")
+		case "$state" in
+		running)
+			echo "$name: already running ($(basename "$r"))"
+			return 0
+			;;
+		offline)
+			echo "$name: starting $(basename "$r") with $(cat "$r/firmware")"
+			# Blocks until the firmware is loaded and the DSP is released
+			echo start > "$r/state" || {
+				echo "$name: start failed (see dmesg)" >&2
+				return 1
+			}
+			;;
+		*)
+			echo "$name: state is $state, waiting"
+			;;
+		esac
+
+		i=0
+		while [ "$(cat "$r/state")" != running ]; do
+			i=$((i + 1))
+			if [ $i -gt $((timeout * 2)) ]; then
+				echo "$name: not running after ${timeout}s (state $(cat "$r/state"))" >&2
+				return 1
+			fi
+			sleep 0.5
+		done
+		echo "$name: running"
+		return 0
+	done
+
+	echo "$name: no such remoteproc" >&2
+	return 1
+}
+
+case "$1" in
+start)
+	[ -n "$2" ] || { echo "usage: $0 start <name> [timeout]" >&2; exit 2; }
+	start "$2" "$3"
+	;;
+status)
+	status
+	;;
+*)
+	echo "usage: $0 start <name> [timeout] | status" >&2
+	exit 2
+	;;
+esac

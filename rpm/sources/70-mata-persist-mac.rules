@@ -1,0 +1,3 @@
+# Factory Wi-Fi and Bluetooth addresses from the persist partition.
+ACTION=="add", SUBSYSTEM=="net", KERNEL=="wlan0", RUN+="/usr/libexec/mata/mata-persist-mac %k"
+ACTION=="add", SUBSYSTEM=="bluetooth", KERNEL=="hci[0-9]*", ENV{DEVTYPE}=="host", RUN+="/usr/bin/systemd-run --no-block --collect --unit=mata-persist-mac-%k /usr/libexec/mata/mata-persist-mac %k"

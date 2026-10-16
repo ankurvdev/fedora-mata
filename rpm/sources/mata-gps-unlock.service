@@ -1,0 +1,10 @@
+[Unit]
+Description=Unlock the modem GPS engine
+After=rmtfs.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/libexec/mata/mata-gps-unlock
+
+[Install]
+WantedBy=multi-user.target

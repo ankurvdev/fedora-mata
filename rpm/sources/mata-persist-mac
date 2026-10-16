@@ -1,0 +1,58 @@
+#!/bin/sh
+# mata-persist-mac <ifname>: run by udev (70-mata-persist-mac.rules).
+#  wlan0: sets the factory Wi-Fi MAC from /mnt/persist/wlan_mac.bin, whose first
+#         line is "Intf0MacAddress=<12 hex digits>" (optionally followed by END).
+#         udev only marks the device initialized (and NetworkManager only starts
+#         managing it) after this returns, so the MAC is in place before NM uses it.
+#  hciN:  sets the factory Bluetooth address from /mnt/persist/bluetooth/.bt_nv.bin
+#         (Qualcomm BT NV: 01 01 06 + address, least significant byte first). The
+#         WCN3990 comes up unconfigured until it has an address.
+
+dev=${1:-wlan0}
+say() { logger -t mata-persist-mac -- "$*" 2>/dev/null || echo "mata-persist-mac: $*" >&2; }
+
+# persist is mounted from /etc/fstab; wait up to 30 s for it.
+wait_for() {
+    i=0
+    while [ ! -r "$1" ] && [ $i -lt 30 ]; do sleep 1; i=$((i + 1)); done
+    [ -r "$1" ] || { say "$1 not readable, keeping the default address on $dev"; exit 0; }
+}
+
+case "$dev" in
+hci*)
+    f=/mnt/persist/bluetooth/.bt_nv.bin
+    wait_for "$f"
+    addr=$(od -An -tx1 "$f" | awk '$1 == "01" && $2 == "01" && $3 == "06" {
+        printf "%s:%s:%s:%s:%s:%s", $9, $8, $7, $6, $5, $4 }' | tr 'a-f' 'A-F')
+    [ -n "$addr" ] || { say "no address in $f"; exit 0; }
+    if btmgmt --index "${dev#hci}" public-addr "$addr" >/dev/null 2>&1; then
+        say "set $dev address"
+    else
+        say "failed to set $dev address"
+    fi
+    exit 0
+    ;;
+esac
+
+f=/mnt/persist/wlan_mac.bin
+# The interface may have been renamed by the time RUN executes; fall back to ifindex.
+if [ ! -e "/sys/class/net/$dev" ] && [ -n "${IFINDEX:-}" ]; then
+    for n in /sys/class/net/*; do
+        [ "$(cat "$n/ifindex" 2>/dev/null)" = "$IFINDEX" ] && dev=${n##*/}
+    done
+fi
+wait_for "$f"
+
+mac=$(sed -n 's/^Intf0MacAddress=\([0-9A-Fa-f]\{12\}\)[[:space:]]*$/\1/p' "$f" | head -n 1)
+if [ -z "$mac" ]; then
+    say "no Intf0MacAddress line in $f"
+    exit 0
+fi
+mac=$(echo "$mac" | tr 'A-F' 'a-f' | sed 's/\(..\)/\1:/g; s/:$//')
+
+if ip link set dev "$dev" address "$mac"; then
+    say "set $dev MAC to $mac"
+else
+    say "failed to set $dev MAC"
+fi
+exit 0

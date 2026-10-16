@@ -1,0 +1,69 @@
+diff --git a/router/diag_cntl.c b/router/diag_cntl.c
+index 7c94ac9..622e931 100644
+--- a/router/diag_cntl.c
++++ b/router/diag_cntl.c
+@@ -387,8 +387,14 @@ void diag_cntl_send_msg_mask(struct peripheral *peripheral, struct diag_ssid_ran
+ 		range = &DUMMY_RANGE;
+ 		num_items = 0;
+ 	} else if (status == DIAG_CTRL_MASK_ALL_ENABLED) {
+-		diag_cmd_get_msg_mask(range, &mask);
+-		num_items = 1;
++		if (range) {
++			diag_cmd_get_msg_mask(range, &mask);
++			num_items = 1;
++		} else {
++			/* "set all" request: the status alone enables all */
++			range = &DUMMY_RANGE;
++			num_items = 0;
++		}
+ 	}
+ 	mask_size = num_items * sizeof(*mask);
+ 	len += mask_size;
+diff --git a/router/dm.c b/router/dm.c
+index 94e174c..7e601d5 100644
+--- a/router/dm.c
++++ b/router/dm.c
+@@ -94,6 +94,24 @@ struct diag_client *dm_add(const char *name, int in_fd, int out_fd, bool is_enco
+ 	return dm;
+ }
+ 
++/*
++ * dm_del() - drop a client whose socket has gone away. Without this a closed
++ * unix-socket client stayed in diag_clients, every broadcast queued to its dead
++ * fd and peripheral flow control stalled all DIAG traffic.
++ */
++static void dm_del(struct diag_client *dm)
++{
++	watch_remove_fd(dm->in_fd);
++	watch_remove_writeq(dm->out_fd);
++	list_del(&dm->node);
++	close(dm->in_fd);
++	if (dm->out_fd != dm->in_fd)
++		close(dm->out_fd);
++	/* queued messages are leaked rather than freed under the write watch */
++	free((void *)dm->name);
++	free(dm);
++}
++
+ static int dm_recv_hdlc(struct diag_client *dm, struct circ_buf *buf)
+ {
+ 	struct hdlc_decoder recv_decoder = {0};
+@@ -120,14 +138,15 @@ static int dm_recv_raw(struct diag_client *dm)
+ 	for (;;) {
+ 		n = read(dm->in_fd, buf, sizeof(buf));
+ 		if (!n) {
+-			watch_remove_fd(dm->in_fd);
+-			break;
++			dm_del(dm);
++			return 0;
+ 		} else if (n < 0 && errno == EAGAIN) {
+ 			break;
+ 		} else if (n < 0) {
+ 			saved_errno = -errno;
+ 			warn("Failed to read from %s\n", dm->name);
+-			return saved_errno;
++			dm_del(dm);
++			return 0;
+ 		}
+ 
+ 		diag_client_handle_command(dm, buf, n);

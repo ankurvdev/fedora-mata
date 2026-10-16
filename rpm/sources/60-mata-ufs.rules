@@ -1,0 +1,2 @@
+# Keep the UFS device out of runtime suspend: its resume failed under write load.
+ACTION=="add|change", SUBSYSTEM=="scsi", KERNEL=="*:49488", ATTR{power/control}="on"

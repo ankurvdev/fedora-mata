@@ -1,0 +1,11 @@
+[Unit]
+Description=Qualcomm protection domain mapper
+After=local-fs.target
+
+[Service]
+ExecStart=/usr/bin/pd-mapper
+Restart=always
+RestartSec=1
+
+[Install]
+WantedBy=multi-user.target

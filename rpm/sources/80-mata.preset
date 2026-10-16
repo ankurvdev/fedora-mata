@@ -1,0 +1,8 @@
+enable pd-mapper.service
+enable diag-router.service
+enable tqftpserv.service
+enable rmtfs.service
+enable mata-ipa.service
+enable mata-adsp.service
+enable mata-touchd.service
+enable mata-gps-unlock.service

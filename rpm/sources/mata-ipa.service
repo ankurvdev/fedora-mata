@@ -1,0 +1,14 @@
+# IPA (mobile data) probes before its firmware partition is mounted; bind it again.
+[Unit]
+Description=Bind the IPA device once its firmware is mounted
+After=local-fs.target
+Before=rmtfs.service
+ConditionPathExists=/sys/bus/platform/devices/1e40000.ipa
+ConditionPathExists=!/sys/bus/platform/devices/1e40000.ipa/driver
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c 'echo 1e40000.ipa > /sys/bus/platform/drivers/ipa/bind'
+
+[Install]
+WantedBy=multi-user.target
