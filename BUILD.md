@@ -39,7 +39,7 @@ Run all following blocks in that shell.
 ```sh
 dnf -y install git make gcc bc flex bison perl python3 openssl-devel elfutils-libelf-devel \
   gcc-aarch64-linux-gnu binutils-aarch64-linux-gnu android-tools e2fsprogs xz \
-  rpm-build rpmdevtools
+  rpm-build rpmdevtools systemd
 mkdir -p $W/out
 ```
 
@@ -100,6 +100,7 @@ PARTLABEL=persist   /mnt/persist  ext4  ro,noload                          0 0
 EOF
 echo ph1 > $W/rootfs/etc/hostname
 : > $W/rootfs/etc/machine-id
+rm -f $W/rootfs/etc/.updated $W/rootfs/var/.updated
 systemctl --root=$W/rootfs set-default graphical.target
 systemctl --root=$W/rootfs enable gdm.service
 systemctl --root=$W/rootfs mask systemd-firstboot.service
