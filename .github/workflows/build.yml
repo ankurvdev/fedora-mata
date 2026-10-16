@@ -35,7 +35,7 @@ jobs:
 
       - name: Build
         run: |
-          docker run --rm --privileged -v "$PWD/work:/work" -e W=/work \
+          docker run --rm --privileged --platform linux/amd64 -v "$PWD/work:/work" -e W=/work \
             registry.fedoraproject.org/fedora:44 bash -euxo pipefail /work/build.sh
 
       - name: Check asset sizes (GitHub limit 2 GiB)

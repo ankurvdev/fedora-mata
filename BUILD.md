@@ -8,8 +8,8 @@ step 1 (option A).
 
 ## 0. Host prerequisites
 
-- podman, git.
-- On non-aarch64 hosts: aarch64 emulation for package scripts (one-time, needs root).
+- An x86_64 PC with podman and git.
+- aarch64 emulation for the phone's package scripts (one-time, needs root).
   Fedora: `sudo dnf install qemu-user-static`.
 
 ## 1. Build shell
@@ -22,10 +22,11 @@ git clone https://github.com/ankurvdev/fedora-mata $W/fedora-mata
 **A. Podman (recommended)**: a root shell inside a container, no root on the host.
 
 ```console
-podman run -it --rm --privileged -v $W:/work:Z -e W=/work registry.fedoraproject.org/fedora:44 bash
+podman run -it --rm --privileged --arch amd64 -v $W:/work:Z -e W=/work \
+  registry.fedoraproject.org/fedora:44 bash
 ```
 
-**B. Host root shell** (Fedora 44 host):
+**B. Host root shell** (Fedora 44 x86_64 host):
 
 ```console
 sudo W=$W -s
