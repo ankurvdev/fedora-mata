@@ -1,0 +1,4072 @@
+#16 SMP PREEMPT Sat Oct  3 17:09:41 UTC 2026
+[    0.904860] arm-smmu cd00000.iommu: 	(IDR0.CTTW overridden by FW configuration)
+[    0.904977] arm-smmu cd00000.iommu: 	stream matching with 54 register groups
+[    0.905131] arm-smmu cd00000.iommu: 	17 context banks (0 stage-2 only)
+[    0.906375] arm-smmu cd00000.iommu: 	Supported page sizes: 0x63315000
+[    0.906507] arm-smmu cd00000.iommu: 	Stage-1: 32-bit VA -> 36-bit IPA
+[    0.906666] arm-smmu cd00000.iommu: 	preserved 0 boot mappings
+[    0.910646] platform c900000.display-subsystem: Adding to iommu group 2
+[    0.913492] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d400000, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    0.913831] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[    0.913878] arm-smmu cd00000.iommu: FSYNR0 = 00000021 [S1CBNDX=0 PNU PLVL=1]
+[    0.913944] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d4f5600, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    0.914002] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[    0.914047] arm-smmu cd00000.iommu: FSYNR0 = 00000021 [S1CBNDX=0 PNU PLVL=1]
+[    0.914115] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d52bd00, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    0.914172] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[    0.914220] arm-smmu cd00000.iommu: FSYNR0 = 00000021 [S1CBNDX=0 PNU PLVL=1]
+[    0.914280] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d563500, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    0.914336] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[    0.914382] arm-smmu cd00000.iommu: FSYNR0 = 00000021 [S1CBNDX=0 PNU PLVL=1]
+[    0.914443] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d596d00, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    0.914499] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[    0.914545] arm-smmu cd00000.iommu: FSYNR0 = 00000021 [S1CBNDX=0 PNU PLVL=1]
+[    0.914615] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d5ca900, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    0.914671] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[    0.914718] arm-smmu cd00000.iommu: FSYNR0 = 00000021 [S1CBNDX=0 PNU PLVL=1]
+[    0.914779] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d600800, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    0.914836] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[    0.914882] arm-smmu cd00000.iommu: FSYNR0 = 00000021 [S1CBNDX=0 PNU PLVL=1]
+[    0.914944] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d635000, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    0.915001] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[    0.915047] arm-smmu cd00000.iommu: FSYNR0 = 00000021 [S1CBNDX=0 PNU PLVL=1]
+[    0.915117] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d669400, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    0.915174] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[    0.915223] arm-smmu cd00000.iommu: FSYNR0 = 00000021 [S1CBNDX=0 PNU PLVL=1]
+[    0.915300] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d6a1200, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    0.915363] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[    0.915408] arm-smmu cd00000.iommu: FSYNR0 = 00000021 [S1CBNDX=0 PNU PLVL=1]
+[    0.929641] spmi spmi-0: cleanup_irq apid=76 sid=0x3 per=0xd8 irq=1
+[    0.929742] irq 34, desc: (____ptrval____), depth: 0, count: 0, unhandled: 0
+[    0.929792] ->handle_irq():  (____ptrval____), pmic_arb_chained_irq+0x0/0x36c
+[    0.929844] ->irq_data.chip(): (____ptrval____), gic_chip+0x0/0x118
+[    0.929888] ->action(): (____ptrval____)
+[    0.929915] ->action->handler(): (____ptrval____), bad_chained_irq+0x0/0x54
+[    0.929959]      IRQ_LEVEL set
+[    0.929984]    IRQ_NOPROBE set
+[    0.930007]  IRQ_NOREQUEST set
+[    0.930030]   IRQ_NOTHREAD set
+[    0.938653] ipa 1e40000.ipa: IPA driver initialized
+[    0.939011] ipa 1e40000.ipa: Direct firmware load for ipa_fws.mdt failed with error -2
+[    0.939169] ipa 1e40000.ipa: error -2 requesting "ipa_fws.mdt"
+[    0.941974] ipa 1e40000.ipa: probe with driver ipa failed with error -2
+[    0.977647] ufshcd-qcom 1da4000.ufshc: Disabling inline encryption support
+[    0.997001] scsi host0: ufshcd
+[    1.349489] scsi 0:0:0:49488: Well-known LUN    SKhynix  H28U88301AMR     D003 PQ: 0 ANSI: 6
+[    1.352910] remoteproc remoteproc0: 4080000.remoteproc is available
+[    1.358127] scsi 0:0:0:49476: Well-known LUN    SKhynix  H28U88301AMR     D003 PQ: 0 ANSI: 6
+[    1.359146] remoteproc remoteproc1: slpi is available
+[    1.359920] remoteproc remoteproc1: Direct firmware load for slpi_v2.mdt failed with error -2
+[    1.360085] remoteproc remoteproc1: powering up slpi
+[    1.360254] remoteproc remoteproc1: Direct firmware load for slpi_v2.mdt failed with error -2
+[    1.360393] remoteproc remoteproc1: request_firmware failed: -2
+[    1.362757] scsi 0:0:0:49456: Well-known LUN    SKhynix  H28U88301AMR     D003 PQ: 0 ANSI: 6
+[    1.368225] remoteproc remoteproc2: adsp is available
+[    1.370404] scsi 0:0:0:0: Direct-Access     SKhynix  H28U88301AMR     D003 PQ: 0 ANSI: 6
+[    1.373584] remoteproc remoteproc2: Direct firmware load for adsp.mdt failed with error -2
+[    1.373837] remoteproc remoteproc2: powering up adsp
+[    1.374058] remoteproc remoteproc2: Direct firmware load for adsp.mdt failed with error -2
+[    1.374226] remoteproc remoteproc2: request_firmware failed: -2
+[    1.375340] sd 0:0:0:0: [sda] 30482432 4096-byte logical blocks: (125 GB/116 GiB)
+[    1.375592] scsi 0:0:0:1: Direct-Access     SKhynix  H28U88301AMR     D003 PQ: 0 ANSI: 6
+[    1.375608] sd 0:0:0:0: [sda] Write Protect is off
+[    1.375837] sd 0:0:0:0: [sda] Mode Sense: 00 32 00 10
+[    1.376153] sd 0:0:0:0: [sda] Write cache: enabled, read cache: enabled, supports DPO and FUA
+[    1.376393] sd 0:0:0:0: [sda] Preferred minimum I/O size 524288 bytes
+[    1.376512] sd 0:0:0:0: [sda] Optimal transfer size 524288 bytes
+[    1.378482] sd 0:0:0:1: [sdb] 1024 4096-byte logical blocks: (4.19 MB/4.00 MiB)
+[    1.378835] sd 0:0:0:1: [sdb] Write Protect is off
+[    1.378878] sd 0:0:0:1: [sdb] Mode Sense: 00 32 00 10
+[    1.379022] scsi 0:0:0:2: Direct-Access     SKhynix  H28U88301AMR     D003 PQ: 0 ANSI: 6
+[    1.379246] sd 0:0:0:1: [sdb] Write cache: enabled, read cache: enabled, supports DPO and FUA
+[    1.379415] sd 0:0:0:1: [sdb] Preferred minimum I/O size 524288 bytes
+[    1.379457] sd 0:0:0:1: [sdb] Optimal transfer size 524288 bytes
+[    1.387999] msm_dpu c901000.display-controller: bound c994000.dsi (ops dsi_ops)
+[    1.393929] sd 0:0:0:2: [sdc] 1024 4096-byte logical blocks: (4.19 MB/4.00 MiB)
+[    1.394718] scsi 0:0:0:3: Direct-Access     SKhynix  H28U88301AMR     D003 PQ: 0 ANSI: 6
+[    1.397812] sd 0:0:0:3: [sdd] 32768 4096-byte logical blocks: (134 MB/128 MiB)
+[    1.397974] sd 0:0:0:3: [sdd] Write Protect is off
+[    1.397983] sd 0:0:0:3: [sdd] Mode Sense: 00 32 00 10
+[    1.398245] scsi 0:0:0:4: Direct-Access     SKhynix  H28U88301AMR     D003 PQ: 0 ANSI: 6
+[    1.398249] sd 0:0:0:3: [sdd] Write cache: enabled, read cache: enabled, supports DPO and FUA
+[    1.398377] sd 0:0:0:3: [sdd] Preferred minimum I/O size 524288 bytes
+[    1.398384] sd 0:0:0:3: [sdd] Optimal transfer size 524288 bytes
+[    1.401364] sd 0:0:0:4: [sde] 720896 4096-byte logical blocks: (2.95 GB/2.75 GiB)
+[    1.404344] sd 0:0:0:2: [sdc] Write Protect is off
+[    1.407768]  sda: sda1 sda2 sda3 sda4 sda5 sda6 sda7 sda8 sda9 sda10 sda11 sda12 sda13 sda14 sda15 sda16
+[    1.408323] sd 0:0:0:4: [sde] Write Protect is off
+[    1.408348] sd 0:0:0:4: [sde] Mode Sense: 00 32 00 10
+[    1.409527] scsi 0:0:0:5: Direct-Access     SKhynix  H28U88301AMR     D003 PQ: 0 ANSI: 6
+[    1.410897] sd 0:0:0:4: [sde] Write cache: enabled, read cache: enabled, supports DPO and FUA
+[    1.410980] sd 0:0:0:2: [sdc] Mode Sense: 00 32 00 10
+[    1.411013] sd 0:0:0:4: [sde] Preferred minimum I/O size 524288 bytes
+[    1.411020] sd 0:0:0:4: [sde] Optimal transfer size 524288 bytes
+[    1.413078] sd 0:0:0:5: [sdf] 4096 4096-byte logical blocks: (16.8 MB/16.0 MiB)
+[    1.413216] sd 0:0:0:5: [sdf] Write Protect is off
+[    1.413237] sd 0:0:0:5: [sdf] Mode Sense: 00 32 00 10
+[    1.413527] sd 0:0:0:5: [sdf] Write cache: enabled, read cache: enabled, supports DPO and FUA
+[    1.413646] sd 0:0:0:5: [sdf] Preferred minimum I/O size 524288 bytes
+[    1.413666] sd 0:0:0:5: [sdf] Optimal transfer size 524288 bytes
+[    1.426989] sd 0:0:0:0: [sda] Attached SCSI disk
+[    1.430981] sd 0:0:0:2: [sdc] Write cache: enabled, read cache: enabled, supports DPO and FUA
+[    1.431999]  sdb: sdb1
+[    1.432290] sd 0:0:0:1: [sdb] Attached SCSI disk
+[    1.444998]  sdd: sdd1 sdd2
+[    1.448568] sd 0:0:0:2: [sdc] Preferred minimum I/O size 524288 bytes
+[    1.450610]  sdf: sdf1 sdf2 sdf3
+[    1.451558] sd 0:0:0:5: [sdf] Attached SCSI disk
+[    1.463582] sd 0:0:0:3: [sdd] Attached SCSI disk
+[    1.467546] sd 0:0:0:2: [sdc] Optimal transfer size 524288 bytes
+[    1.471183]  sde: sde1 sde2 sde3 sde4 sde5 sde6 sde7 sde8 sde9 sde10 sde11 sde12 sde13 sde14 sde15 sde16 sde17 sde18 sde19 sde20 sde21 sde22 sde23 sde24 sde25 sde26 sde27 sde28 sde29 sde30 sde31 sde32 sde33 sde34 sde35 sde36 sde37 sde38 sde39 sde40 sde41 sde42 sde43 sde44 sde45 sde46 sde47 sde48
+[    1.476135] sd 0:0:0:4: [sde] Attached SCSI disk
+[    1.582849] Console: switching to colour dummy device 80x25
+[    1.594652] [drm:dpu_kms_hw_init:1168] dpu hardware revision:0x30000000
+[    1.601414] [drm] Initialized msm 1.13.0 for c901000.display-controller on minor 1
+[    1.601585] msm_dpu c901000.display-controller: no GPU device was found
+[    1.605055]  sdc: sdc1
+[    1.606375] sd 0:0:0:2: [sdc] Attached SCSI disk
+[    1.660885] ------------[ cut here ]------------
+[    1.660925] pclk0_clk_src: rcg didn't update its configuration.
+[    1.661051] WARNING: drivers/clk/qcom/clk-rcg2.c:136 at update_config+0xd4/0xe4, CPU#7: kworker/u34:2/72
+[    1.661129] Modules linked in:
+[    1.661158] CPU: 7 UID: 0 PID: 72 Comm: kworker/u34:2 Not tainted 7.3.0-rc5-g9449cf6490d6-dirty #16 PREEMPT 
+[    1.661185] Hardware name: Essential PH-1 (DT)
+[    1.661202] Workqueue: events_unbound deferred_probe_work_func
+[    1.661239] pstate: 60000005 (nZCv daif -PAN -UAO -TCO -DIT -SSBS BTYPE=--)
+[    1.661260] pc : update_config+0xd4/0xe4
+[    1.661287] lr : update_config+0xd4/0xe4
+[    1.661312] sp : ffff800080a5a7c0
+[    1.661321] x29: ffff800080a5a7d0 x28: ffff000085011ec0 x27: 0000000000000000
+[    1.661354] x26: ffff000085011ec0 x25: 0000000000000000 x24: 00000000067dc650
+[    1.661383] x23: ffffc617db6e3ac0 x22: 00000000067dc647 x21: ffffc617db03d608
+[    1.661411] x20: ffffc617db6e3aa8 x19: 0000000000000000 x18: fffffffffffe8ab8
+[    1.661439] x17: 000000000000ea5f x16: 0000000000000006 x15: fffffffffffe8a78
+[    1.661467] x14: 0000000000000040 x13: 2e6e6f6974617275 x12: 6769666e6f632073
+[    1.661495] x11: 7469206574616470 x10: 752074276e646964 x9 : 72756769666e6f63
+[    1.661523] x8 : 0000000000000004 x7 : ffffc617db49e2c0 x6 : ffff800080a5a580
+[    1.661550] x5 : 0000000000000000 x4 : 0000000000000000 x3 : 00000000ffffffff
+[    1.661577] x2 : 0000000000000000 x1 : 0000000000000000 x0 : ffff000080a830c0
+[    1.661606] Call trace:
+[    1.661616]  update_config+0xd4/0xe4 (P)
+[    1.661648]  clk_rcg2_configure+0xb8/0xc0
+[    1.661678]  clk_pixel_set_rate+0x130/0x180
+[    1.661708]  clk_change_rate+0x550/0x59c
+[    1.661730]  clk_change_rate+0x130/0x59c
+[    1.661747]  clk_change_rate+0x130/0x59c
+[    1.661765]  clk_change_rate+0x130/0x59c
+[    1.661781]  clk_change_rate+0x130/0x59c
+[    1.661799]  clk_change_rate+0x130/0x59c
+[    1.661816]  clk_change_rate+0x130/0x59c
+[    1.661833]  clk_core_set_rate_nolock+0x1d0/0x444
+[    1.661853]  clk_set_rate+0x38/0x14c
+[    1.661870]  _set_opp+0x140/0x5c0
+[    1.661899]  dev_pm_opp_set_rate+0x134/0x2c4
+[    1.661923]  dsi_link_clk_set_rate_6g+0x58/0x144
+[    1.661953]  msm_dsi_host_power_on+0xa8/0x968
+[    1.661983]  dsi_mgr_bridge_pre_enable+0x19c/0x3c0
+[    1.662013]  drm_atomic_bridge_chain_pre_enable+0x15c/0x1c0
+[    1.662045]  drm_atomic_helper_commit_encoder_bridge_pre_enable+0xb4/0xfc
+[    1.662071]  drm_atomic_helper_commit_modeset_enables+0x28/0x58
+[    1.662091]  msm_atomic_commit_tail+0x1b8/0xe00
+[    1.662122]  commit_tail+0xa4/0x1a0
+[    1.662142]  drm_atomic_helper_commit+0x178/0x1a0
+[    1.662162]  drm_atomic_commit+0x8c/0xd0
+[    1.662186]  drm_client_modeset_commit_atomic+0x214/0x280
+[    1.662208]  drm_client_modeset_commit_locked+0x60/0x178
+[    1.662229]  drm_client_modeset_commit+0x2c/0x60
+[    1.662248]  __drm_fb_helper_restore_fbdev_mode_unlocked.part.0+0x84/0x8c
+[    1.662275]  drm_fb_helper_set_par+0x58/0x74
+[    1.662295]  fbcon_init+0x4c0/0x4e4
+[    1.662320]  visual_init+0xb4/0x104
+[    1.662346]  do_bind_con_driver.isra.0+0x1c4/0x360
+[    1.662373]  do_take_over_console+0x1c0/0x214
+[    1.662399]  do_fbcon_takeover+0x78/0xf4
+[    1.662422]  fbcon_fb_registered+0x17c/0x1e8
+[    1.662447]  do_register_framebuffer+0x19c/0x250
+[    1.662479]  register_framebuffer+0x28/0x50
+[    1.662508]  __drm_fb_helper_initial_config_and_unlock+0x324/0x5a0
+[    1.662530]  drm_fb_helper_initial_config+0x38/0x44
+[    1.662550]  drm_fbdev_client_hotplug+0x7c/0xd4
+[    1.662575]  drm_client_register+0x58/0x9c
+[    1.662607]  drm_fbdev_client_setup+0xa4/0x1c0
+[    1.662632]  drm_client_setup+0xac/0xe0
+[    1.662655]  msm_drm_kms_post_init+0x28/0x40
+[    1.662685]  msm_drm_init+0x15c/0x1d0
+[    1.662709]  msm_drm_bind+0x48/0x60
+[    1.662731]  try_to_bring_up_aggregate_device+0x16c/0x1e0
+[    1.662758]  __component_add+0xa4/0x170
+[    1.662783]  component_add+0x14/0x20
+[    1.662806]  dsi_dev_attach+0x20/0x38
+[    1.662832]  dsi_host_attach+0xec/0x178
+[    1.662858]  mipi_dsi_attach+0x2c/0x50
+[    1.662877]  essential_nt35597_probe+0x120/0x1fc
+[    1.662900]  mipi_dsi_drv_probe+0x1c/0x28
+[    1.662921]  really_probe+0xbc/0x2c0
+[    1.662944]  __driver_probe_device+0x11c/0x17c
+[    1.662968]  driver_probe_device+0xb4/0x118
+[    1.662991]  __device_attach_driver+0xa4/0x108
+[    1.663015]  bus_for_each_drv+0x84/0xe4
+[    1.663036]  __device_attach+0x9c/0x1a0
+[    1.663059]  device_initial_probe+0x54/0x5c
+[    1.663083]  bus_probe_device+0x34/0x98
+[    1.663104]  device_add+0x608/0x828
+[    1.663122]  mipi_dsi_device_register_full+0xd8/0x168
+[    1.663145]  mipi_dsi_host_register+0xb8/0x178
+[    1.663167]  msm_dsi_host_register+0x3c/0x58
+[    1.663195]  msm_dsi_manager_register+0x148/0x220
+[    1.663225]  dsi_dev_probe+0x18c/0x220
+[    1.663250]  platform_probe+0x80/0xb8
+[    1.663280]  really_probe+0xbc/0x2c0
+[    1.663303]  __driver_probe_device+0x11c/0x17c
+[    1.663326]  driver_probe_device+0xb4/0x118
+[    1.663350]  __device_attach_driver+0xa4/0x108
+[    1.663374]  bus_for_each_drv+0x84/0xe4
+[    1.663394]  __device_attach+0x9c/0x1a0
+[    1.663416]  device_initial_probe+0x54/0x5c
+[    1.663440]  bus_probe_device+0x34/0x98
+[    1.663461]  deferred_probe_work_func+0x88/0xc0
+[    1.663485]  process_one_work+0x18c/0x4f0
+[    1.663519]  worker_thread+0x18c/0x2e8
+[    1.663546]  kthread+0x12c/0x140
+[    1.663572]  ret_from_fork+0x10/0x20
+[    1.663600] ---[ end trace 0000000000000000 ]---
+[    1.664745] ------------[ cut here ]------------
+[    1.664753] byte0_clk_src: rcg didn't update its configuration.
+[    1.664847] WARNING: drivers/clk/qcom/clk-rcg2.c:136 at update_config+0xd4/0xe4, CPU#7: kworker/u34:2/72
+[    1.664889] Modules linked in:
+[    1.664904] CPU: 7 UID: 0 PID: 72 Comm: kworker/u34:2 Tainted: G        W           7.3.0-rc5-g9449cf6490d6-dirty #16 PREEMPT 
+[    1.664932] Tainted: [W]=WARN
+[    1.664940] Hardware name: Essential PH-1 (DT)
+[    1.664949] Workqueue: events_unbound deferred_probe_work_func
+[    1.664975] pstate: 60000005 (nZCv daif -PAN -UAO -TCO -DIT -SSBS BTYPE=--)
+[    1.664994] pc : update_config+0xd4/0xe4
+[    1.665018] lr : update_config+0xd4/0xe4
+[    1.665041] sp : ffff800080a5a880
+[    1.665049] x29: ffff800080a5a890 x28: ffff000085011ec0 x27: 0000000000000000
+[    1.665078] x26: ffff000085011ec0 x25: 0000000000000000 x24: 0000000004de4ca9
+[    1.665106] x23: 0000000004de54b5 x22: 0000000004de54bc x21: ffffc617db03d638
+[    1.665134] x20: ffffc617db6e4c18 x19: 0000000000000000 x18: fffffffffffe9f48
+[    1.665161] x17: 000000000000ea5f x16: 0000000000000006 x15: fffffffffffe9f08
+[    1.665188] x14: 0000000000000040 x13: 2e6e6f6974617275 x12: 6769666e6f632073
+[    1.665216] x11: 7469206574616470 x10: 752074276e646964 x9 : 72756769666e6f63
+[    1.665244] x8 : 0000000000000004 x7 : ffffc617db49e2c0 x6 : ffff800080a5a640
+[    1.665271] x5 : 0000000000000000 x4 : 0000000000000000 x3 : 00000000ffffffff
+[    1.665297] x2 : 0000000000000000 x1 : 0000000000000000 x0 : ffff000080a830c0
+[    1.665324] Call trace:
+[    1.665331]  update_config+0xd4/0xe4 (P)
+[    1.665360]  clk_rcg2_configure+0xb8/0xc0
+[    1.665388]  clk_byte2_set_rate+0xdc/0x120
+[    1.665416]  clk_change_rate+0x550/0x59c
+[    1.665435]  clk_change_rate+0x130/0x59c
+[    1.665452]  clk_change_rate+0x130/0x59c
+[    1.665468]  clk_change_rate+0x130/0x59c
+[    1.665485]  clk_change_rate+0x130/0x59c
+[    1.665502]  clk_core_set_rate_nolock+0x1d0/0x444
+[    1.665522]  clk_set_rate+0x38/0x14c
+[    1.665539]  _set_opp+0x140/0x5c0
+[    1.665562]  dev_pm_opp_set_rate+0x134/0x2c4
+[    1.665585]  dsi_link_clk_set_rate_6g+0x58/0x144
+[    1.665613]  msm_dsi_host_power_on+0xa8/0x968
+[    1.665641]  dsi_mgr_bridge_pre_enable+0x19c/0x3c0
+[    1.665671]  drm_atomic_bridge_chain_pre_enable+0x15c/0x1c0
+[    1.665701]  drm_atomic_helper_commit_encoder_bridge_pre_enable+0xb4/0xfc
+[    1.665723]  drm_atomic_helper_commit_modeset_enables+0x28/0x58
+[    1.665743]  msm_atomic_commit_tail+0x1b8/0xe00
+[    1.665770]  commit_tail+0xa4/0x1a0
+[    1.665790]  drm_atomic_helper_commit+0x178/0x1a0
+[    1.665810]  drm_atomic_commit+0x8c/0xd0
+[    1.665834]  drm_client_modeset_commit_atomic+0x214/0x280
+[    1.665855]  drm_client_modeset_commit_locked+0x60/0x178
+[    1.665874]  drm_client_modeset_commit+0x2c/0x60
+[    1.665892]  __drm_fb_helper_restore_fbdev_mode_unlocked.part.0+0x84/0x8c
+[    1.665916]  drm_fb_helper_set_par+0x58/0x74
+[    1.665936]  fbcon_init+0x4c0/0x4e4
+[    1.665959]  visual_init+0xb4/0x104
+[    1.665983]  do_bind_con_driver.isra.0+0x1c4/0x360
+[    1.666010]  do_take_over_console+0x1c0/0x214
+[    1.666036]  do_fbcon_takeover+0x78/0xf4
+[    1.666058]  fbcon_fb_registered+0x17c/0x1e8
+[    1.666082]  do_register_framebuffer+0x19c/0x250
+[    1.666112]  register_framebuffer+0x28/0x50
+[    1.666141]  __drm_fb_helper_initial_config_and_unlock+0x324/0x5a0
+[    1.666163]  drm_fb_helper_initial_config+0x38/0x44
+[    1.666183]  drm_fbdev_client_hotplug+0x7c/0xd4
+[    1.666208]  drm_client_register+0x58/0x9c
+[    1.666238]  drm_fbdev_client_setup+0xa4/0x1c0
+[    1.666262]  drm_client_setup+0xac/0xe0
+[    1.666285]  msm_drm_kms_post_init+0x28/0x40
+[    1.666315]  msm_drm_init+0x15c/0x1d0
+[    1.666337]  msm_drm_bind+0x48/0x60
+[    1.666358]  try_to_bring_up_aggregate_device+0x16c/0x1e0
+[    1.666385]  __component_add+0xa4/0x170
+[    1.666409]  component_add+0x14/0x20
+[    1.666432]  dsi_dev_attach+0x20/0x38
+[    1.666458]  dsi_host_attach+0xec/0x178
+[    1.666484]  mipi_dsi_attach+0x2c/0x50
+[    1.666504]  essential_nt35597_probe+0x120/0x1fc
+[    1.666527]  mipi_dsi_drv_probe+0x1c/0x28
+[    1.666547]  really_probe+0xbc/0x2c0
+[    1.666571]  __driver_probe_device+0x11c/0x17c
+[    1.666594]  driver_probe_device+0xb4/0x118
+[    1.666617]  __device_attach_driver+0xa4/0x108
+[    1.666641]  bus_for_each_drv+0x84/0xe4
+[    1.666662]  __device_attach+0x9c/0x1a0
+[    1.666686]  device_initial_probe+0x54/0x5c
+[    1.666709]  bus_probe_device+0x34/0x98
+[    1.666732]  device_add+0x608/0x828
+[    1.666749]  mipi_dsi_device_register_full+0xd8/0x168
+[    1.666772]  mipi_dsi_host_register+0xb8/0x178
+[    1.666794]  msm_dsi_host_register+0x3c/0x58
+[    1.666822]  msm_dsi_manager_register+0x148/0x220
+[    1.666851]  dsi_dev_probe+0x18c/0x220
+[    1.666876]  platform_probe+0x80/0xb8
+[    1.666903]  really_probe+0xbc/0x2c0
+[    1.666925]  __driver_probe_device+0x11c/0x17c
+[    1.666948]  driver_probe_device+0xb4/0x118
+[    1.666972]  __device_attach_driver+0xa4/0x108
+[    1.666995]  bus_for_each_drv+0x84/0xe4
+[    1.667015]  __device_attach+0x9c/0x1a0
+[    1.667039]  device_initial_probe+0x54/0x5c
+[    1.667063]  bus_probe_device+0x34/0x98
+[    1.667084]  deferred_probe_work_func+0x88/0xc0
+[    1.667107]  process_one_work+0x18c/0x4f0
+[    1.667135]  worker_thread+0x18c/0x2e8
+[    1.667162]  kthread+0x12c/0x140
+[    1.667186]  ret_from_fork+0x10/0x20
+[    1.667209] ---[ end trace 0000000000000000 ]---
+[    1.668558] ------------[ cut here ]------------
+[    1.668567] pclk0_clk_src: rcg didn't update its configuration.
+[    1.668659] WARNING: drivers/clk/qcom/clk-rcg2.c:136 at update_config+0xd4/0xe4, CPU#7: kworker/u34:2/72
+[    1.668700] Modules linked in:
+[    1.668715] CPU: 7 UID: 0 PID: 72 Comm: kworker/u34:2 Tainted: G        W           7.3.0-rc5-g9449cf6490d6-dirty #16 PREEMPT 
+[    1.668741] Tainted: [W]=WARN
+[    1.668748] Hardware name: Essential PH-1 (DT)
+[    1.668757] Workqueue: events_unbound deferred_probe_work_func
+[    1.668782] pstate: 60000005 (nZCv daif -PAN -UAO -TCO -DIT -SSBS BTYPE=--)
+[    1.668802] pc : update_config+0xd4/0xe4
+[    1.668826] lr : update_config+0xd4/0xe4
+[    1.668849] sp : ffff800080a5a880
+[    1.668856] x29: ffff800080a5a890 x28: ffff000085011ec0 x27: 0000000000000000
+[    1.668886] x26: ffff000085011ec0 x25: 0000000000000000 x24: 00000000033ee328
+[    1.668915] x23: ffffc617db6e3ac0 x22: 00000000033ee324 x21: ffffc617db03d608
+[    1.668942] x20: ffffc617db6e3aa8 x19: 0000000000000000 x18: fffffffffffeb3b0
+[    1.668970] x17: 000000000000ea5f x16: 0000000000000006 x15: fffffffffffeb370
+[    1.668997] x14: 0000000000000040 x13: 2e6e6f6974617275 x12: 6769666e6f632073
+[    1.669024] x11: 7469206574616470 x10: 752074276e646964 x9 : 72756769666e6f63
+[    1.669052] x8 : 0000000000000004 x7 : ffffc617db49e2c0 x6 : ffff800080a5a640
+[    1.669079] x5 : 0000000000000000 x4 : 0000000000000000 x3 : 00000000ffffffff
+[    1.669105] x2 : 0000000000000000 x1 : 0000000000000000 x0 : ffff000080a830c0
+[    1.669132] Call trace:
+[    1.669139]  update_config+0xd4/0xe4 (P)
+[    1.669168]  clk_rcg2_configure+0xb8/0xc0
+[    1.669196]  clk_pixel_set_rate+0x130/0x180
+[    1.669224]  clk_change_rate+0x550/0x59c
+[    1.669243]  clk_change_rate+0x130/0x59c
+[    1.669260]  clk_change_rate+0x130/0x59c
+[    1.669277]  clk_change_rate+0x130/0x59c
+[    1.669294]  clk_change_rate+0x130/0x59c
+[    1.669311]  clk_change_rate+0x130/0x59c
+[    1.669328]  clk_change_rate+0x130/0x59c
+[    1.669345]  clk_core_set_rate_nolock+0x1d0/0x444
+[    1.669364]  clk_set_rate+0x38/0x14c
+[    1.669382]  dsi_link_clk_set_rate_6g+0x94/0x144
+[    1.669410]  msm_dsi_host_power_on+0xa8/0x968
+[    1.669439]  dsi_mgr_bridge_pre_enable+0x19c/0x3c0
+[    1.669469]  drm_atomic_bridge_chain_pre_enable+0x15c/0x1c0
+[    1.669498]  drm_atomic_helper_commit_encoder_bridge_pre_enable+0xb4/0xfc
+[    1.669521]  drm_atomic_helper_commit_modeset_enables+0x28/0x58
+[    1.669541]  msm_atomic_commit_tail+0x1b8/0xe00
+[    1.669568]  commit_tail+0xa4/0x1a0
+[    1.669587]  drm_atomic_helper_commit+0x178/0x1a0
+[    1.669607]  drm_atomic_commit+0x8c/0xd0
+[    1.669630]  drm_client_modeset_commit_atomic+0x214/0x280
+[    1.669651]  drm_client_modeset_commit_locked+0x60/0x178
+[    1.669670]  drm_client_modeset_commit+0x2c/0x60
+[    1.669689]  __drm_fb_helper_restore_fbdev_mode_unlocked.part.0+0x84/0x8c
+[    1.669712]  drm_fb_helper_set_par+0x58/0x74
+[    1.669732]  fbcon_init+0x4c0/0x4e4
+[    1.669756]  visual_init+0xb4/0x104
+[    1.669781]  do_bind_con_driver.isra.0+0x1c4/0x360
+[    1.669809]  do_take_over_console+0x1c0/0x214
+[    1.669835]  do_fbcon_takeover+0x78/0xf4
+[    1.669858]  fbcon_fb_registered+0x17c/0x1e8
+[    1.669883]  do_register_framebuffer+0x19c/0x250
+[    1.669914]  register_framebuffer+0x28/0x50
+[    1.669943]  __drm_fb_helper_initial_config_and_unlock+0x324/0x5a0
+[    1.669966]  drm_fb_helper_initial_config+0x38/0x44
+[    1.669986]  drm_fbdev_client_hotplug+0x7c/0xd4
+[    1.670012]  drm_client_register+0x58/0x9c
+[    1.670042]  drm_fbdev_client_setup+0xa4/0x1c0
+[    1.670066]  drm_client_setup+0xac/0xe0
+[    1.670090]  msm_drm_kms_post_init+0x28/0x40
+[    1.670120]  msm_drm_init+0x15c/0x1d0
+[    1.670143]  msm_drm_bind+0x48/0x60
+[    1.670164]  try_to_bring_up_aggregate_device+0x16c/0x1e0
+[    1.670191]  __component_add+0xa4/0x170
+[    1.670215]  component_add+0x14/0x20
+[    1.670239]  dsi_dev_attach+0x20/0x38
+[    1.670265]  dsi_host_attach+0xec/0x178
+[    1.670291]  mipi_dsi_attach+0x2c/0x50
+[    1.670312]  essential_nt35597_probe+0x120/0x1fc
+[    1.670335]  mipi_dsi_drv_probe+0x1c/0x28
+[    1.670356]  really_probe+0xbc/0x2c0
+[    1.670379]  __driver_probe_device+0x11c/0x17c
+[    1.670403]  driver_probe_device+0xb4/0x118
+[    1.670426]  __device_attach_driver+0xa4/0x108
+[    1.670449]  bus_for_each_drv+0x84/0xe4
+[    1.670470]  __device_attach+0x9c/0x1a0
+[    1.670492]  device_initial_probe+0x54/0x5c
+[    1.670516]  bus_probe_device+0x34/0x98
+[    1.670538]  device_add+0x608/0x828
+[    1.670555]  mipi_dsi_device_register_full+0xd8/0x168
+[    1.670578]  mipi_dsi_host_register+0xb8/0x178
+[    1.670600]  msm_dsi_host_register+0x3c/0x58
+[    1.670628]  msm_dsi_manager_register+0x148/0x220
+[    1.670658]  dsi_dev_probe+0x18c/0x220
+[    1.670683]  platform_probe+0x80/0xb8
+[    1.670710]  really_probe+0xbc/0x2c0
+[    1.670732]  __driver_probe_device+0x11c/0x17c
+[    1.670756]  driver_probe_device+0xb4/0x118
+[    1.670779]  __device_attach_driver+0xa4/0x108
+[    1.670802]  bus_for_each_drv+0x84/0xe4
+[    1.670822]  __device_attach+0x9c/0x1a0
+[    1.670845]  device_initial_probe+0x54/0x5c
+[    1.670869]  bus_probe_device+0x34/0x98
+[    1.670890]  deferred_probe_work_func+0x88/0xc0
+[    1.670913]  process_one_work+0x18c/0x4f0
+[    1.670942]  worker_thread+0x18c/0x2e8
+[    1.670969]  kthread+0x12c/0x140
+[    1.670992]  ret_from_fork+0x10/0x20
+[    1.671015] ---[ end trace 0000000000000000 ]---
+[    1.672150] ------------[ cut here ]------------
+[    1.672158] byte0_clk_src: rcg didn't update its configuration.
+[    1.672250] WARNING: drivers/clk/qcom/clk-rcg2.c:136 at update_config+0xd4/0xe4, CPU#7: kworker/u34:2/72
+[    1.672291] Modules linked in:
+[    1.672305] CPU: 7 UID: 0 PID: 72 Comm: kworker/u34:2 Tainted: G        W           7.3.0-rc5-g9449cf6490d6-dirty #16 PREEMPT 
+[    1.672331] Tainted: [W]=WARN
+[    1.672338] Hardware name: Essential PH-1 (DT)
+[    1.672347] Workqueue: events_unbound deferred_probe_work_func
+[    1.672372] pstate: 60000005 (nZCv daif -PAN -UAO -TCO -DIT -SSBS BTYPE=--)
+[    1.672391] pc : update_config+0xd4/0xe4
+[    1.672416] lr : update_config+0xd4/0xe4
+[    1.672438] sp : ffff800080a5a940
+[    1.672446] x29: ffff800080a5a950 x28: ffff000085011ec0 x27: 0000000000000000
+[    1.672475] x26: ffff000085011ec0 x25: 0000000000000000 x24: 0000000004de54b5
+[    1.672503] x23: 00000000026f2a5a x22: 00000000026f2a5e x21: ffffc617db03d638
+[    1.672530] x20: ffffc617db6e4c18 x19: 0000000000000000 x18: fffffffffffec820
+[    1.672557] x17: 000000000000ea5f x16: 0000000000000006 x15: fffffffffffec7e0
+[    1.672584] x14: 0000000000000040 x13: 2e6e6f6974617275 x12: 6769666e6f632073
+[    1.672612] x11: 7469206574616470 x10: 752074276e646964 x9 : 72756769666e6f63
+[    1.672640] x8 : 0000000000000004 x7 : ffffc617db49e2c0 x6 : ffff800080a5a700
+[    1.672667] x5 : 0000000000000000 x4 : 0000000000000000 x3 : 00000000ffffffff
+[    1.672693] x2 : 0000000000000000 x1 : 0000000000000000 x0 : ffff000080a830c0
+[    1.672720] Call trace:
+[    1.672726]  update_config+0xd4/0xe4 (P)
+[    1.672755]  clk_rcg2_configure+0xb8/0xc0
+[    1.672783]  clk_byte2_set_rate+0xdc/0x120
+[    1.672811]  clk_change_rate+0x550/0x59c
+[    1.672829]  clk_change_rate+0x130/0x59c
+[    1.672846]  clk_change_rate+0x130/0x59c
+[    1.672863]  clk_change_rate+0x130/0x59c
+[    1.672880]  clk_change_rate+0x130/0x59c
+[    1.672897]  clk_core_set_rate_nolock+0x1d0/0x444
+[    1.672916]  clk_set_rate+0x38/0x14c
+[    1.672933]  dsi_link_clk_set_rate_6g+0x94/0x144
+[    1.672961]  msm_dsi_host_power_on+0xa8/0x968
+[    1.672990]  dsi_mgr_bridge_pre_enable+0x19c/0x3c0
+[    1.673019]  drm_atomic_bridge_chain_pre_enable+0x15c/0x1c0
+[    1.673049]  drm_atomic_helper_commit_encoder_bridge_pre_enable+0xb4/0xfc
+[    1.673072]  drm_atomic_helper_commit_modeset_enables+0x28/0x58
+[    1.673092]  msm_atomic_commit_tail+0x1b8/0xe00
+[    1.673119]  commit_tail+0xa4/0x1a0
+[    1.673138]  drm_atomic_helper_commit+0x178/0x1a0
+[    1.673159]  drm_atomic_commit+0x8c/0xd0
+[    1.673182]  drm_client_modeset_commit_atomic+0x214/0x280
+[    1.673202]  drm_client_modeset_commit_locked+0x60/0x178
+[    1.673222]  drm_client_modeset_commit+0x2c/0x60
+[    1.673240]  __drm_fb_helper_restore_fbdev_mode_unlocked.part.0+0x84/0x8c
+[    1.673264]  drm_fb_helper_set_par+0x58/0x74
+[    1.673284]  fbcon_init+0x4c0/0x4e4
+[    1.673307]  visual_init+0xb4/0x104
+[    1.673331]  do_bind_con_driver.isra.0+0x1c4/0x360
+[    1.673358]  do_take_over_console+0x1c0/0x214
+[    1.673384]  do_fbcon_takeover+0x78/0xf4
+[    1.673406]  fbcon_fb_registered+0x17c/0x1e8
+[    1.673430]  do_register_framebuffer+0x19c/0x250
+[    1.673460]  register_framebuffer+0x28/0x50
+[    1.673489]  __drm_fb_helper_initial_config_and_unlock+0x324/0x5a0
+[    1.673512]  drm_fb_helper_initial_config+0x38/0x44
+[    1.673531]  drm_fbdev_client_hotplug+0x7c/0xd4
+[    1.673556]  drm_client_register+0x58/0x9c
+[    1.673586]  drm_fbdev_client_setup+0xa4/0x1c0
+[    1.673610]  drm_client_setup+0xac/0xe0
+[    1.673634]  msm_drm_kms_post_init+0x28/0x40
+[    1.673663]  msm_drm_init+0x15c/0x1d0
+[    1.673686]  msm_drm_bind+0x48/0x60
+[    1.673708]  try_to_bring_up_aggregate_device+0x16c/0x1e0
+[    1.673733]  __component_add+0xa4/0x170
+[    1.673757]  component_add+0x14/0x20
+[    1.673780]  dsi_dev_attach+0x20/0x38
+[    1.673806]  dsi_host_attach+0xec/0x178
+[    1.673832]  mipi_dsi_attach+0x2c/0x50
+[    1.673852]  essential_nt35597_probe+0x120/0x1fc
+[    1.673875]  mipi_dsi_drv_probe+0x1c/0x28
+[    1.673895]  really_probe+0xbc/0x2c0
+[    1.673918]  __driver_probe_device+0x11c/0x17c
+[    1.673942]  driver_probe_device+0xb4/0x118
+[    1.673965]  __device_attach_driver+0xa4/0x108
+[    1.673989]  bus_for_each_drv+0x84/0xe4
+[    1.674010]  __device_attach+0x9c/0x1a0
+[    1.674032]  device_initial_probe+0x54/0x5c
+[    1.674057]  bus_probe_device+0x34/0x98
+[    1.674079]  device_add+0x608/0x828
+[    1.674096]  mipi_dsi_device_register_full+0xd8/0x168
+[    1.674118]  mipi_dsi_host_register+0xb8/0x178
+[    1.674140]  msm_dsi_host_register+0x3c/0x58
+[    1.674168]  msm_dsi_manager_register+0x148/0x220
+[    1.674198]  dsi_dev_probe+0x18c/0x220
+[    1.674222]  platform_probe+0x80/0xb8
+[    1.674250]  really_probe+0xbc/0x2c0
+[    1.674272]  __driver_probe_device+0x11c/0x17c
+[    1.674296]  driver_probe_device+0xb4/0x118
+[    1.674318]  __device_attach_driver+0xa4/0x108
+[    1.674341]  bus_for_each_drv+0x84/0xe4
+[    1.674362]  __device_attach+0x9c/0x1a0
+[    1.674384]  device_initial_probe+0x54/0x5c
+[    1.674408]  bus_probe_device+0x34/0x98
+[    1.674429]  deferred_probe_work_func+0x88/0xc0
+[    1.674453]  process_one_work+0x18c/0x4f0
+[    1.674481]  worker_thread+0x18c/0x2e8
+[    1.674508]  kthread+0x12c/0x140
+[    1.674531]  ret_from_fork+0x10/0x20
+[    1.674553] ---[ end trace 0000000000000000 ]---
+[    1.697971] dsi_err_worker: status=4
+[    1.720334] dsi_err_worker: status=c
+[    1.897984] random: crng init done
+[    2.025421] ------------[ cut here ]------------
+[    2.025434] Unbalanced enable for IRQ 87
+[    2.025476] WARNING: kernel/irq/manage.c:775 at __enable_irq+0x4c/0x80, CPU#5: kworker/5:1/120
+[    2.025522] Modules linked in:
+[    2.025540] CPU: 5 UID: 0 PID: 120 Comm: kworker/5:1 Tainted: G        W           7.3.0-rc5-g9449cf6490d6-dirty #16 PREEMPT 
+[    2.025570] Tainted: [W]=WARN
+[    2.025577] Hardware name: Essential PH-1 (DT)
+[    2.025588] Workqueue: events wled_ovp_work
+[    2.025623] pstate: 600000c5 (nZCv daIF -PAN -UAO -TCO -DIT -SSBS BTYPE=--)
+[    2.025644] pc : __enable_irq+0x4c/0x80
+[    2.025668] lr : __enable_irq+0x4c/0x80
+[    2.025690] sp : ffff800080ff3d20
+[    2.025699] x29: ffff800080ff3d20 x28: 0000000000000000 x27: 0000000000000000
+[    2.025731] x26: 0000000000000000 x25: 0000000000000000 x24: ffff00008005dc05
+[    2.025760] x23: ffff000082d5c328 x22: ffff0000f9baec40 x21: ffff00008005dc00
+[    2.025788] x20: ffff000082d5c320 x19: 0000000000000057 x18: 000000000000000a
+[    2.025816] x17: ffff39e91e820000 x16: 0000008394185964 x15: 0000000000000000
+[    2.025845] x14: 0000000000000000 x13: 3738205152492072 x12: 6f6620656c62616e
+[    2.025872] x11: ffffc617db49e340 x10: 000000000000038b x9 : ffffc617db49e340
+[    2.025900] x8 : 3fffffffffffefff x7 : ffffc617db4f6340 x6 : 0000000000000000
+[    2.025927] x5 : 0000000000000000 x4 : 0000000000000000 x3 : 00000000ffffffff
+[    2.025953] x2 : 0000000000000000 x1 : 0000000000000000 x0 : ffff000084a9a080
+[    2.025981] Call trace:
+[    2.025989]  __enable_irq+0x4c/0x80 (P)
+[    2.026018]  enable_irq+0x74/0xe4
+[    2.026043]  wled_ovp_work+0x14/0x20
+[    2.026071]  process_one_work+0x18c/0x4f0
+[    2.026100]  worker_thread+0x18c/0x2e8
+[    2.026127]  kthread+0x12c/0x140
+[    2.026151]  ret_from_fork+0x10/0x20
+[    2.026176] ---[ end trace 0000000000000000 ]---
+[    2.124093] Console: switching to colour frame buffer device 180x160
+[    4.314148] msm_dpu c901000.display-controller: [drm] fb0: msmdrmfb frame buffer device
+[    4.328610] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[    4.344175] Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[    4.354220] Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+[    4.361685] clk: Not disabling unused clocks
+[    4.369500] PM: genpd: Not disabling unused power domains
+[    4.394550] Freeing unused kernel memory: 2368K
+[    4.402797] Run /init as init process
+[    4.410352]   with arguments:
+[    4.417920]     /init
+[    4.425280]   with environment:
+[    4.432760]     HOME=/
+[    4.440151]     TERM=linux
+[    4.447519]     dm=system none ro,0 1 android-verity /dev/sda8
+[    4.493013] + 
+[    4.493043] mount
+[    4.500590]  -t
+[    4.507730]  configfs
+[    4.514766]  none
+[    4.521793]  /sys/kernel/config
+[    4.528780] 
+[    4.545169] + 
+[    4.545198] echo
+[    4.552061]  'initramfs: setting up USB gadget'
+[    4.558793] 
+[    4.572365] initramfs: setting up USB gadget
+[    4.579156] + 
+[    4.579182] G=/sys/kernel/config/usb_gadget/g1
+[    4.585836] 
+[    4.599305] + 
+[    4.599327] mkdir
+[    4.605988]  -p
+[    4.612605]  /sys/kernel/config/usb_gadget/g1/strings/0x409
+[    4.619160]  /sys/kernel/config/usb_gadget/g1/configs/c.1
+[    4.625766]  /sys/kernel/config/usb_gadget/g1/functions/acm.usb0
+[    4.632334] 
+[    4.648392] + 
+[    4.648422] echo
+[    4.654959]  0x1d6b
+[    4.661409] 
+[    4.674322] + 
+[    4.674346] echo
+[    4.680679]  0x0104
+[    4.686981] 
+[    4.699735] + 
+[    4.699759] echo
+[    4.706044]  Essential
+[    4.712319] 
+[    4.725115] + 
+[    4.725139] echo
+[    4.731467]  'PH-1 mainline'
+[    4.737759] 
+[    4.750415] + 
+[    4.750439] echo
+[    4.756684]  mata0001
+[    4.762946] 
+[    4.775464] + 
+[    4.775487] ln
+[    4.781661]  -s
+[    4.787746]  /sys/kernel/config/usb_gadget/g1/functions/acm.usb0
+[    4.793777]  /sys/kernel/config/usb_gadget/g1/configs/c.1/
+[    4.799848] 
+[    4.815388] + 
+[    4.815434] mkdir
+[    4.822184]  -p
+[    4.828591]  /sys/kernel/config/usb_gadget/g1/functions/ncm.usb0
+[    4.834851] 
+[    4.852389] + 
+[    4.852455] echo
+[    4.859482]  02:00:00:4d:41:01
+[    4.866047] 
+[    4.879361] + 
+[    4.879384] echo
+[    4.885941]  02:00:00:4d:41:02
+[    4.892352] 
+[    4.905256] + 
+[    4.905298] ln
+[    4.911644]  -s
+[    4.917947]  /sys/kernel/config/usb_gadget/g1/functions/ncm.usb0
+[    4.924198]  /sys/kernel/config/usb_gadget/g1/configs/c.1/
+[    4.930479] 
+[    4.948853] + 
+[    4.948948] sleep
+[    4.956163]  2
+[    4.963408] 
+[    6.984660] + 
+[    6.984693] ls
+[    6.991128]  /sys/class/udc
+[    6.997286] 
+[    7.017913] configfs-gadget.g1 gadget.0: HOST MAC 02:00:00:4d:41:01
+[    7.024673] configfs-gadget.g1 gadget.0: MAC 02:00:00:4d:41:02
+[    7.040668] + 
+[    7.040685] cat
+[    7.043177]  /sys/kernel/config/usb_gadget/g1/UDC
+[    7.044992] 
+[    7.052503] + 
+[    7.052552] echo
+[    7.058973]  'initramfs: UDC=a800000.usb'
+[    7.065215] 
+[    7.077354] initramfs: UDC=a800000.usb
+[    7.083615] + 
+[    7.083642] sleep
+[    7.089439]  1
+[    7.095569] 
+[    8.111479] + 
+[    8.111509] ip
+[    8.117219]  addr
+[    8.122829]  add
+[    8.128342]  172.16.42.1/24
+[    8.134159]  dev
+[    8.139678]  usb0
+[    8.145155] 
+[    8.159248] + 
+[    8.159277] ip
+[    8.164780]  link
+[    8.170325]  set
+[    8.175830]  usb0
+[    8.181476]  up
+[    8.186824] 
+[    8.201721] + 
+[    8.201763] echo
+[    8.207590]  'initramfs: usb0 up at 172.16.42.1'
+[    8.213160] 
+[    8.224286] initramfs: usb0 up at 172.16.42.1
+[    8.229950] + 
+[    8.229985] /usr/sbin/dropbear
+[    8.235489]  -R
+[    8.240969]  -E
+[    8.246361]  -p
+[    8.251632]  22
+[    8.256887] 
+[    8.275540] + 
+[    8.275570] echo
+[    8.275757] [184] Jan 01 00:00:08 Running in background
+[    8.281123]  'initramfs: dropbear started'
+[    8.291617] 
+[    8.302903] initramfs: dropbear started
+[    8.308434] + 
+[    8.308462] hostname
+[    8.313449]  mata
+[    8.318772] 
+[    8.333884] + 
+[    8.333952] mkdir
+[    8.339659]  -p
+[    8.344903]  /dev/disk/by-partlabel
+[    8.350012] 
+[    8.369188] + 
+[    8.369240] cut
+[    8.369356] + 
+[    8.371756]  '-d='
+[    8.377120] grep
+[    8.378164]  -f2
+[    8.378172] 
+[    8.398513]  PARTNAME
+[    8.398565]  /sys/class/block/sda1/uevent
+[    8.403646] 
+[    8.421778] + 
+[    8.421840] n=bspdata
+[    8.427055] 
+[    8.436874] + 
+[    8.436898] '['
+[    8.441430]  -n
+[    8.446165]  bspdata
+[    8.451091]  ]
+[    8.455769] 
+[    8.467148] + 
+[    8.467174] basename
+[    8.469113]  /sys/class/block/sda1
+[    8.470646] 
+[    8.476157] + 
+[    8.476214] ln
+[    8.481095]  -sf
+[    8.485438]  /dev/sda1
+[    8.489705]  /dev/disk/by-partlabel/bspdata
+[    8.494070] 
+[    8.508235] + 
+[    8.508268] cut
+[    8.508467] + 
+[    8.509784]  '-d='
+[    8.509791]  -f2
+[    8.509797] 
+[    8.530752] grep
+[    8.530779]  PARTNAME
+[    8.534969]  /sys/class/block/sda10/uevent
+[    8.539026] 
+[    8.556367] + 
+[    8.556410] n=box
+[    8.560815] 
+[    8.569411] + 
+[    8.569435] '['
+[    8.573403]  -n
+[    8.577249]  box
+[    8.581233]  ]
+[    8.585289] 
+[    8.594994] + 
+[    8.595013] basename
+[    8.596774]  /sys/class/block/sda10
+[    8.598149] 
+[    8.603988] + 
+[    8.604051] ln
+[    8.608601]  -sf
+[    8.613071]  /dev/sda10
+[    8.617234]  /dev/disk/by-partlabel/box
+[    8.621402] 
+[    8.637014] + 
+[    8.637041] cut
+[    8.637059] + 
+[    8.638502]  '-d='
+[    8.638509]  -f2
+[    8.638514] 
+[    8.658999] grep
+[    8.659023]  PARTNAME
+[    8.663156]  /sys/class/block/sda11/uevent
+[    8.667190] 
+[    8.683943] + 
+[    8.683993] n=logbk
+[    8.688439] 
+[    8.696690] + 
+[    8.696723] '['
+[    8.700840]  -n
+[    8.705011]  logbk
+[    8.709433]  ]
+[    8.713314] 
+[    8.723011] + 
+[    8.723072] basename
+[    8.726189]  /sys/class/block/sda11
+[    8.727275] 
+[    8.732904] + 
+[    8.732954] ln
+[    8.737247]  -sf
+[    8.741297]  /dev/sda11
+[    8.745353]  /dev/disk/by-partlabel/logbk
+[    8.749406] 
+[    8.766124] + 
+[    8.766195] grep
+[    8.767488] + 
+[    8.767643]  PARTNAME
+[    8.768708] cut
+[    8.770016]  /sys/class/block/sda12/uevent
+[    8.771066]  '-d='
+[    8.772111] 
+[    8.773181]  -f2
+[    8.775542] 
+[    8.786265] + 
+[    8.786338] n=ftmboot
+[    8.790491] 
+[    8.798518] + 
+[    8.798542] '['
+[    8.802588]  -n
+[    8.806402]  ftmboot
+[    8.810417]  ]
+[    8.814364] 
+[    8.824356] + 
+[    8.824372] basename
+[    8.825589]  /sys/class/block/sda12
+[    8.826597] 
+[    8.831392] + 
+[    8.831433] ln
+[    8.835533]  -sf
+[    8.839380]  /dev/sda12
+[    8.843281]  /dev/disk/by-partlabel/ftmboot
+[    8.847252] 
+[    8.861738] + 
+[    8.861835] cut
+[    8.862345] + 
+[    8.863563]  '-d='
+[    8.863571]  -f2
+[    8.863576] 
+[    8.868628] grep
+[    8.881448]  PARTNAME
+[    8.886573]  /sys/class/block/sda13/uevent
+[    8.891072] 
+[    8.908704] + 
+[    8.908754] n=ftmsys
+[    8.913438] 
+[    8.921332] + 
+[    8.921362] '['
+[    8.925051]  -n
+[    8.928984]  ftmsys
+[    8.932732]  ]
+[    8.936412] 
+[    8.945833] + 
+[    8.945855] basename
+[    8.947453]  /sys/class/block/sda13
+[    8.948449] 
+[    8.953228] + 
+[    8.953268] ln
+[    8.957446]  -sf
+[    8.961067]  /dev/sda13
+[    8.965416]  /dev/disk/by-partlabel/ftmsys
+[    8.968966] 
+[    8.986405] + 
+[    8.986429] grep
+[    8.987673]  PARTNAME
+[    8.987991] + 
+[    8.988649]  /sys/class/block/sda14/uevent
+[    8.988656] 
+[    9.003075] cut
+[    9.003102]  '-d='
+[    9.006752]  -f2
+[    9.010383] 
+[    9.023199] + 
+[    9.023235] n=ftmdata
+[    9.026901] 
+[    9.034235] + 
+[    9.034258] '['
+[    9.037875]  -n
+[    9.041304]  ftmdata
+[    9.044912]  ]
+[    9.048473] 
+[    9.056980] + 
+[    9.056999] basename
+[    9.058339]  /sys/class/block/sda14
+[    9.059316] 
+[    9.063887] + 
+[    9.063928] ln
+[    9.067626]  -sf
+[    9.071298]  /dev/sda14
+[    9.074863]  /dev/disk/by-partlabel/ftmdata
+[    9.078415] 
+[    9.091304] + 
+[    9.091361] grep
+[    9.091565] + 
+[    9.095011]  PARTNAME
+[    9.095972] cut
+[    9.099630]  /sys/class/block/sda15/uevent
+[    9.100347]  '-d='
+[    9.103955] 
+[    9.104990]  -f2
+[    9.109448] 
+[    9.116539] + 
+[    9.116570] n=raw
+[    9.120392] 
+[    9.127798] + 
+[    9.127832] '['
+[    9.131534]  -n
+[    9.135155]  raw
+[    9.138812]  ]
+[    9.142414] 
+[    9.151166] + 
+[    9.151179] basename
+[    9.152586]  /sys/class/block/sda15
+[    9.153922] 
+[    9.159616] + 
+[    9.159673] ln
+[    9.164245]  -sf
+[    9.168306]  /dev/sda15
+[    9.172225]  /dev/disk/by-partlabel/raw
+[    9.176016] 
+[    9.192016] + 
+[    9.192065] grep
+[    9.192113] + 
+[    9.196144]  PARTNAME
+[    9.197146] cut
+[    9.200834]  /sys/class/block/sda16/uevent
+[    9.201743]  '-d='
+[    9.201751]  -f2
+[    9.201757] 
+[    9.205245] 
+[    9.228954] + 
+[    9.229002] n=userdata
+[    9.233009] 
+[    9.240647] + 
+[    9.240681] '['
+[    9.244446]  -n
+[    9.248262]  userdata
+[    9.252028]  ]
+[    9.255731] 
+[    9.264744] + 
+[    9.264758] basename
+[    9.266334]  /sys/class/block/sda16
+[    9.267343] 
+[    9.272228] + 
+[    9.272294] ln
+[    9.276386]  -sf
+[    9.280199]  /dev/sda16
+[    9.283990]  /dev/disk/by-partlabel/userdata
+[    9.287784] 
+[    9.303798] + 
+[    9.303836] cut
+[    9.303847] + 
+[    9.305038]  '-d='
+[    9.305045]  -f2
+[    9.305050] 
+[    9.324518] grep
+[    9.324546]  PARTNAME
+[    9.329130]  /sys/class/block/sda2/uevent
+[    9.333237] 
+[    9.349446] + 
+[    9.349475] n=nvrf
+[    9.353131] 
+[    9.360924] + 
+[    9.360951] '['
+[    9.364838]  -n
+[    9.368488]  nvrf
+[    9.372562]  ]
+[    9.376249] 
+[    9.383908] + 
+[    9.383925] basename
+[    9.384987]  /sys/class/block/sda2
+[    9.386111] 
+[    9.389854] + 
+[    9.389884] ln
+[    9.393187]  -sf
+[    9.396545]  /dev/sda2
+[    9.399858]  /dev/disk/by-partlabel/nvrf
+[    9.403192] 
+[    9.414287] + 
+[    9.414316] grep
+[    9.415259] + 
+[    9.415599]  PARTNAME
+[    9.419323] cut
+[    9.420126]  /sys/class/block/sda3/uevent
+[    9.423722]  '-d='
+[    9.424482] 
+[    9.428029]  -f2
+[    9.432576] 
+[    9.445048] + 
+[    9.445078] n=ssd
+[    9.448794] 
+[    9.456090] + 
+[    9.456124] '['
+[    9.459890]  -n
+[    9.463697]  ssd
+[    9.467079]  ]
+[    9.470640] 
+[    9.478330] + 
+[    9.478355] basename
+[    9.479776]  /sys/class/block/sda3
+[    9.480741] 
+[    9.484678] + 
+[    9.484707] ln
+[    9.488094]  -sf
+[    9.491410]  /dev/sda3
+[    9.494689]  /dev/disk/by-partlabel/ssd
+[    9.497985] 
+[    9.508456] + 
+[    9.508493] grep
+[    9.508829] + 
+[    9.511947]  PARTNAME
+[    9.512977] cut
+[    9.516274]  /sys/class/block/sda4/uevent
+[    9.517240]  '-d='
+[    9.520781] 
+[    9.521576]  -f2
+[    9.521582] 
+[    9.541331] + 
+[    9.541363] n=persist
+[    9.544984] 
+[    9.552546] + 
+[    9.552580] '['
+[    9.556287]  -n
+[    9.559994]  persist
+[    9.563647]  ]
+[    9.567076] 
+[    9.576077] + 
+[    9.576093] basename
+[    9.577555]  /sys/class/block/sda4
+[    9.578515] 
+[    9.583995] + 
+[    9.584059] ln
+[    9.588165]  -sf
+[    9.592241]  /dev/sda4
+[    9.596128]  /dev/disk/by-partlabel/persist
+[    9.600000] 
+[    9.615717] + 
+[    9.615726] + 
+[    9.615756] cut
+[    9.615787] grep
+[    9.617021]  '-d='
+[    9.617028]  -f2
+[    9.617033] 
+[    9.639350]  PARTNAME
+[    9.639403]  /sys/class/block/sda5/uevent
+[    9.643976] 
+[    9.660946] + 
+[    9.660994] n=misc
+[    9.664895] 
+[    9.672983] + 
+[    9.673027] '['
+[    9.677029]  -n
+[    9.681216]  misc
+[    9.685287]  ]
+[    9.689233] 
+[    9.698694] + 
+[    9.698725] basename
+[    9.700371]  /sys/class/block/sda5
+[    9.701331] 
+[    9.706113] + 
+[    9.706175] ln
+[    9.709772]  -sf
+[    9.713135]  /dev/sda5
+[    9.716695]  /dev/disk/by-partlabel/misc
+[    9.720374] 
+[    9.734546] + 
+[    9.734619] grep
+[    9.734830] + 
+[    9.738639]  PARTNAME
+[    9.739505] cut
+[    9.743136]  /sys/class/block/sda6/uevent
+[    9.743924]  '-d='
+[    9.743931]  -f2
+[    9.743937] 
+[    9.761779] 
+[    9.772951] + 
+[    9.773005] n=keystore
+[    9.777015] 
+[    9.784517] + 
+[    9.784546] '['
+[    9.788254]  -n
+[    9.791958]  keystore
+[    9.795668]  ]
+[    9.799272] 
+[    9.808234] + 
+[    9.808249] basename
+[    9.809277]  /sys/class/block/sda6
+[    9.810559] 
+[    9.815667] + 
+[    9.815721] ln
+[    9.819948]  -sf
+[    9.823979]  /dev/sda6
+[    9.828284]  /dev/disk/by-partlabel/keystore
+[    9.832357] 
+[    9.848347] + 
+[    9.848385] cut
+[    9.848471] + 
+[    9.849751]  '-d='
+[    9.849758]  -f2
+[    9.849764] 
+[    9.868237] grep
+[    9.868260]  PARTNAME
+[    9.872269]  /sys/class/block/sda7/uevent
+[    9.876120] 
+[    9.893528] + 
+[    9.893559] n=frp
+[    9.897114] 
+[    9.904578] + 
+[    9.904607] '['
+[    9.908337]  -n
+[    9.911992]  frp
+[    9.915686]  ]
+[    9.919293] 
+[    9.927965] + 
+[    9.927986] basename
+[    9.929580]  /sys/class/block/sda7
+[    9.930532] 
+[    9.935851] + 
+[    9.935932] ln
+[    9.940018]  -sf
+[    9.944141]  /dev/sda7
+[    9.948079]  /dev/disk/by-partlabel/frp
+[    9.952074] 
+[    9.969955] + 
+[    9.969982] grep
+[    9.971259]  PARTNAME
+[    9.972227]  /sys/class/block/sda8/uevent
+[    9.972561] + 
+[    9.973185] 
+[    9.985106] cut
+[    9.985151]  '-d='
+[    9.988997]  -f2
+[    9.992775] 
+[   10.009557] + 
+[   10.009628] n=system_a
+[   10.013277] 
+[   10.021444] + 
+[   10.021471] '['
+[   10.025729]  -n
+[   10.029354]  system_a
+[   10.032938]  ]
+[   10.036935] 
+[   10.047013] + 
+[   10.047035] basename
+[   10.048493]  /sys/class/block/sda8
+[   10.049557] 
+[   10.053829] + 
+[   10.053859] ln
+[   10.057319]  -sf
+[   10.061097]  /dev/sda8
+[   10.064812]  /dev/disk/by-partlabel/system_a
+[   10.068579] 
+[   10.081562] + 
+[   10.081591] cut
+[   10.081833] + 
+[   10.082666]  '-d='
+[   10.082673]  -f2
+[   10.086312] grep
+[   10.087018] 
+[   10.090623]  PARTNAME
+[   10.098503]  /sys/class/block/sda9/uevent
+[   10.102093] 
+[   10.117212] + 
+[   10.117250] n=system_b
+[   10.121132] 
+[   10.128740] + 
+[   10.128773] '['
+[   10.132447]  -n
+[   10.136255]  system_b
+[   10.139918]  ]
+[   10.143552] 
+[   10.153083] + 
+[   10.153098] basename
+[   10.154986]  /sys/class/block/sda9
+[   10.155952] 
+[   10.162314] + 
+[   10.162393] ln
+[   10.166944]  -sf
+[   10.171587]  /dev/sda9
+[   10.175563]  /dev/disk/by-partlabel/system_b
+[   10.179501] 
+[   10.193402] + 
+[   10.193428] cut
+[   10.193711] + 
+[   10.194661]  '-d='
+[   10.198617] grep
+[   10.199223]  -f2
+[   10.202858]  PARTNAME
+[   10.203638] 
+[   10.207292]  /sys/class/block/sdb1/uevent
+[   10.211931] 
+[   10.223591] + 
+[   10.223635] n=xbl_a
+[   10.227365] 
+[   10.234581] + 
+[   10.234606] '['
+[   10.237973]  -n
+[   10.241253]  xbl_a
+[   10.244640]  ]
+[   10.248000] 
+[   10.255823] + 
+[   10.255841] basename
+[   10.256897]  /sys/class/block/sdb1
+[   10.258006] 
+[   10.262168] + 
+[   10.262198] ln
+[   10.265653]  -sf
+[   10.269288]  /dev/sdb1
+[   10.272754]  /dev/disk/by-partlabel/xbl_a
+[   10.276200] 
+[   10.287299] + 
+[   10.287336] grep
+[   10.287604] + 
+[   10.290762]  PARTNAME
+[   10.291883] cut
+[   10.295194]  /sys/class/block/sdc1/uevent
+[   10.296163]  '-d='
+[   10.299461] 
+[   10.300433]  -f2
+[   10.304926] 
+[   10.309486] + 
+[   10.309516] n=xbl_b
+[   10.313029] 
+[   10.320208] + 
+[   10.320232] '['
+[   10.323815]  -n
+[   10.327348]  xbl_b
+[   10.330845]  ]
+[   10.334322] 
+[   10.342714] + 
+[   10.342751] basename
+[   10.344365]  /sys/class/block/sdc1
+[   10.345329] 
+[   10.350577] + 
+[   10.350627] ln
+[   10.354689]  -sf
+[   10.358787]  /dev/sdc1
+[   10.362749]  /dev/disk/by-partlabel/xbl_b
+[   10.366529] 
+[   10.380678] + 
+[   10.380741] grep
+[   10.380977] + 
+[   10.384654]  PARTNAME
+[   10.385800] cut
+[   10.385809]  '-d='
+[   10.385813]  -f2
+[   10.385819] 
+[   10.408101]  /sys/class/block/sdd1/uevent
+[   10.408136] 
+[   10.428116] + 
+[   10.428174] n=cdt
+[   10.432061] 
+[   10.439452] + 
+[   10.439484] '['
+[   10.443163]  -n
+[   10.446780]  cdt
+[   10.450466]  ]
+[   10.454126] 
+[   10.462245] + 
+[   10.462273] basename
+[   10.463968]  /sys/class/block/sdd1
+[   10.465006] 
+[   10.470701] + 
+[   10.470757] ln
+[   10.474952]  -sf
+[   10.479018]  /dev/sdd1
+[   10.482998]  /dev/disk/by-partlabel/cdt
+[   10.487080] 
+[   10.502430] + 
+[   10.502474] grep
+[   10.502765] + 
+[   10.506876]  PARTNAME
+[   10.507560] cut
+[   10.511570]  /sys/class/block/sdd2/uevent
+[   10.512119]  '-d='
+[   10.516423] 
+[   10.516594]  -f2
+[   10.516601] 
+[   10.529534] + 
+[   10.529591] n=ddr
+[   10.533170] 
+[   10.540643] + 
+[   10.540677] '['
+[   10.544313]  -n
+[   10.547954]  ddr
+[   10.551569]  ]
+[   10.555253] 
+[   10.563965] + 
+[   10.563984] basename
+[   10.565426]  /sys/class/block/sdd2
+[   10.566386] 
+[   10.571124] + 
+[   10.571193] ln
+[   10.575062]  -sf
+[   10.578884]  /dev/sdd2
+[   10.582441]  /dev/disk/by-partlabel/ddr
+[   10.585954] 
+[   10.598298] + 
+[   10.598357] grep
+[   10.598575] + 
+[   10.601767]  PARTNAME
+[   10.601791]  /sys/class/block/sde1/uevent
+[   10.602952] cut
+[   10.606400] 
+[   10.607246]  '-d='
+[   10.612673]  -f2
+[   10.613719] 
+[   10.618140] + 
+[   10.618170] n=rpm_a
+[   10.621584] 
+[   10.628665] + 
+[   10.628688] '['
+[   10.632219]  -n
+[   10.635833]  rpm_a
+[   10.639346]  ]
+[   10.642906] 
+[   10.652499] + 
+[   10.652541] basename
+[   10.656677]  /sys/class/block/sde1
+[   10.660393] 
+[   10.672768] + 
+[   10.672803] ln
+[   10.676602]  -sf
+[   10.680277]  /dev/sde1
+[   10.684029]  /dev/disk/by-partlabel/rpm_a
+[   10.687678] 
+[   10.704055] + 
+[   10.704118] + 
+[   10.704152] grep
+[   10.704178]  PARTNAME
+[   10.705351] cut
+[   10.709395]  /sys/class/block/sde10/uevent
+[   10.710131]  '-d='
+[   10.710137]  -f2
+[   10.710143] 
+[   10.732058] 
+[   10.745192] + 
+[   10.745247] n=keymaster_a
+[   10.749354] 
+[   10.756614] + 
+[   10.756647] '['
+[   10.760380]  -n
+[   10.764142]  keymaster_a
+[   10.767993]  ]
+[   10.772003] 
+[   10.781726] + 
+[   10.781747] basename
+[   10.783093]  /sys/class/block/sde10
+[   10.784041] 
+[   10.789104] + 
+[   10.789140] ln
+[   10.793055]  -sf
+[   10.796766]  /dev/sde10
+[   10.800240]  /dev/disk/by-partlabel/keymaster_a
+[   10.803765] 
+[   10.815747] + 
+[   10.815793] grep
+[   10.815869] + 
+[   10.819646]  PARTNAME
+[   10.820494] cut
+[   10.824364]  /sys/class/block/sde11/uevent
+[   10.824792]  '-d='
+[   10.828342] 
+[   10.829147]  -f2
+[   10.833642] 
+[   10.841176] + 
+[   10.841208] n=boot_a
+[   10.845105] 
+[   10.852508] + 
+[   10.852542] '['
+[   10.856248]  -n
+[   10.859973]  boot_a
+[   10.863355]  ]
+[   10.867068] 
+[   10.876005] + 
+[   10.876025] basename
+[   10.877511]  /sys/class/block/sde11
+[   10.878472] 
+[   10.884064] + 
+[   10.884125] ln
+[   10.888205]  -sf
+[   10.892310]  /dev/sde11
+[   10.896235]  /dev/disk/by-partlabel/boot_a
+[   10.900079] 
+[   10.914989] + 
+[   10.915065] grep
+[   10.915070] + 
+[   10.919255]  PARTNAME
+[   10.920124] cut
+[   10.924366]  /sys/class/block/sde12/uevent
+[   10.924720]  '-d='
+[   10.928444] 
+[   10.929331]  -f2
+[   10.933964] 
+[   10.944188] + 
+[   10.944225] n=cmnlib_a
+[   10.948019] 
+[   10.955650] + 
+[   10.955691] '['
+[   10.959432]  -n
+[   10.963124]  cmnlib_a
+[   10.966825]  ]
+[   10.970487] 
+[   10.979198] + 
+[   10.979216] basename
+[   10.980733]  /sys/class/block/sde12
+[   10.981889] 
+[   10.987395] + 
+[   10.987454] ln
+[   10.991582]  -sf
+[   10.995567]  /dev/sde12
+[   10.999445]  /dev/disk/by-partlabel/cmnlib_a
+[   11.003318] 
+[   11.017223] + 
+[   11.017270] + 
+[   11.017287] grep
+[   11.018977] cut
+[   11.018985]  '-d='
+[   11.018990]  -f2
+[   11.018996] 
+[   11.040299]  PARTNAME
+[   11.040327]  /sys/class/block/sde13/uevent
+[   11.043958] 
+[   11.061001] + 
+[   11.061063] n=cmnlib64_a
+[   11.065313] 
+[   11.073491] + 
+[   11.073518] '['
+[   11.077041]  -n
+[   11.081039]  cmnlib64_a
+[   11.084802]  ]
+[   11.088538] 
+[   11.097830] + 
+[   11.097863] basename
+[   11.099680]  /sys/class/block/sde13
+[   11.100657] 
+[   11.105722] + 
+[   11.105768] ln
+[   11.109689]  -sf
+[   11.113240]  /dev/sde13
+[   11.117009]  /dev/disk/by-partlabel/cmnlib64_a
+[   11.121257] 
+[   11.136073] + 
+[   11.136124] grep
+[   11.136220] + 
+[   11.139983]  PARTNAME
+[   11.140772] cut
+[   11.144537]  /sys/class/block/sde14/uevent
+[   11.145166]  '-d='
+[   11.148867] 
+[   11.149734]  -f2
+[   11.149741] 
+[   11.173762] + 
+[   11.173815] n=devcfg_a
+[   11.177476] 
+[   11.184785] + 
+[   11.184819] '['
+[   11.188504]  -n
+[   11.192204]  devcfg_a
+[   11.195806]  ]
+[   11.199503] 
+[   11.208366] + 
+[   11.208386] basename
+[   11.209454]  /sys/class/block/sde14
+[   11.210448] 
+[   11.216173] + 
+[   11.216232] ln
+[   11.221203]  -sf
+[   11.225340]  /dev/sde14
+[   11.229340]  /dev/disk/by-partlabel/devcfg_a
+[   11.233274] 
+[   11.247254] + 
+[   11.247285] cut
+[   11.247412] + 
+[   11.248495]  '-d='
+[   11.248502]  -f2
+[   11.252499] grep
+[   11.253208] 
+[   11.257175]  PARTNAME
+[   11.265491]  /sys/class/block/sde15/uevent
+[   11.269067] 
+[   11.284928] + 
+[   11.284977] n=dsp_a
+[   11.288984] 
+[   11.296432] + 
+[   11.296470] '['
+[   11.300197]  -n
+[   11.303911]  dsp_a
+[   11.307579]  ]
+[   11.311251] 
+[   11.320290] + 
+[   11.320306] basename
+[   11.321360]  /sys/class/block/sde15
+[   11.322548] 
+[   11.327776] + 
+[   11.327817] ln
+[   11.331881]  -sf
+[   11.335855]  /dev/sde15
+[   11.339788]  /dev/disk/by-partlabel/dsp_a
+[   11.343705] 
+[   11.359907] + 
+[   11.359963] grep
+[   11.360003] + 
+[   11.364739]  PARTNAME
+[   11.365050] cut
+[   11.369054]  /sys/class/block/sde16/uevent
+[   11.369710]  '-d='
+[   11.369717]  -f2
+[   11.369724] 
+[   11.388625] 
+[   11.401090] + 
+[   11.401122] n=nvdef_a
+[   11.405095] 
+[   11.412514] + 
+[   11.412543] '['
+[   11.416287]  -n
+[   11.419986]  nvdef_a
+[   11.423625]  ]
+[   11.427298] 
+[   11.436369] + 
+[   11.436396] basename
+[   11.437463]  /sys/class/block/sde16
+[   11.438444] 
+[   11.444031] + 
+[   11.444087] ln
+[   11.448092]  -sf
+[   11.452163]  /dev/sde16
+[   11.456342]  /dev/disk/by-partlabel/nvdef_a
+[   11.460264] 
+[   11.474309] + 
+[   11.474371] grep
+[   11.474591] + 
+[   11.478110]  PARTNAME
+[   11.479095] cut
+[   11.482886]  /sys/class/block/sde17/uevent
+[   11.483576]  '-d='
+[   11.487244] 
+[   11.488049]  -f2
+[   11.492623] 
+[   11.500722] + 
+[   11.500755] n=vendor_a
+[   11.504639] 
+[   11.512244] + 
+[   11.512273] '['
+[   11.516027]  -n
+[   11.519811]  vendor_a
+[   11.523476]  ]
+[   11.527126] 
+[   11.536423] + 
+[   11.536447] basename
+[   11.537667]  /sys/class/block/sde17
+[   11.538650] 
+[   11.544300] + 
+[   11.544366] ln
+[   11.548473]  -sf
+[   11.552984]  /dev/sde17
+[   11.557269]  /dev/disk/by-partlabel/vendor_a
+[   11.561821] 
+[   11.575726] + 
+[   11.575760] cut
+[   11.576147] + 
+[   11.576931]  '-d='
+[   11.580879] grep
+[   11.581669]  -f2
+[   11.585185]  PARTNAME
+[   11.586176] 
+[   11.597156]  /sys/class/block/sde18/uevent
+[   11.597175] 
+[   11.613302] + 
+[   11.613352] n=rpm_b
+[   11.617242] 
+[   11.624690] + 
+[   11.624713] '['
+[   11.628444]  -n
+[   11.632143]  rpm_b
+[   11.635839]  ]
+[   11.639518] 
+[   11.648459] + 
+[   11.648478] basename
+[   11.649949]  /sys/class/block/sde18
+[   11.650942] 
+[   11.656153] + 
+[   11.656202] ln
+[   11.660758]  -sf
+[   11.664782]  /dev/sde18
+[   11.668717]  /dev/disk/by-partlabel/rpm_b
+[   11.672830] 
+[   11.688022] + 
+[   11.688061] grep
+[   11.688202] + 
+[   11.692257]  PARTNAME
+[   11.692972] cut
+[   11.697304]  /sys/class/block/sde19/uevent
+[   11.698026]  '-d='
+[   11.698033]  -f2
+[   11.698045] 
+[   11.717639] 
+[   11.731922] + 
+[   11.731961] n=tz_b
+[   11.735894] 
+[   11.743805] + 
+[   11.743829] '['
+[   11.747947]  -n
+[   11.752044]  tz_b
+[   11.756233]  ]
+[   11.760068] 
+[   11.769483] + 
+[   11.769497] basename
+[   11.771053]  /sys/class/block/sde19
+[   11.772045] 
+[   11.779595] + 
+[   11.779629] ln
+[   11.783515]  -sf
+[   11.787194]  /dev/sde19
+[   11.790903]  /dev/disk/by-partlabel/tz_b
+[   11.794633] 
+[   11.807741] + 
+[   11.807779] grep
+[   11.808065] + 
+[   11.811228]  PARTNAME
+[   11.812291] cut
+[   11.815596]  /sys/class/block/sde2/uevent
+[   11.816573]  '-d='
+[   11.819911] 
+[   11.820920]  -f2
+[   11.825263] 
+[   11.829251] + 
+[   11.829281] n=tz_a
+[   11.832940] 
+[   11.840172] + 
+[   11.840195] '['
+[   11.843750]  -n
+[   11.847327]  tz_a
+[   11.850906]  ]
+[   11.854519] 
+[   11.862710] + 
+[   11.862730] basename
+[   11.864201]  /sys/class/block/sde2
+[   11.865174] 
+[   11.872297] + 
+[   11.872331] ln
+[   11.876316]  -sf
+[   11.880198]  /dev/sde2
+[   11.883980]  /dev/disk/by-partlabel/tz_a
+[   11.887632] 
+[   11.902788] + 
+[   11.902812] cut
+[   11.903342] + 
+[   11.903967]  '-d='
+[   11.907793] grep
+[   11.908580]  -f2
+[   11.912232]  PARTNAME
+[   11.913154] 
+[   11.916804]  /sys/class/block/sde20/uevent
+[   11.921411] 
+[   11.938636] + 
+[   11.938671] n=hyp_b
+[   11.942528] 
+[   11.949950] + 
+[   11.949980] '['
+[   11.953426]  -n
+[   11.956843]  hyp_b
+[   11.960456]  ]
+[   11.964035] 
+[   11.972930] + 
+[   11.972950] basename
+[   11.974577]  /sys/class/block/sde20
+[   11.975543] 
+[   11.981164] + 
+[   11.981240] ln
+[   11.985348]  -sf
+[   11.989404]  /dev/sde20
+[   11.993435]  /dev/disk/by-partlabel/hyp_b
+[   11.997262] 
+[   12.013635] + 
+[   12.013663] cut
+[   12.013847] + 
+[   12.014861]  '-d='
+[   12.018630] grep
+[   12.019679]  -f2
+[   12.023435]  PARTNAME
+[   12.024131] 
+[   12.027806]  /sys/class/block/sde21/uevent
+[   12.032294] 
+[   12.046487] + 
+[   12.046540] n=pmic_b
+[   12.050460] 
+[   12.057899] + 
+[   12.057936] '['
+[   12.061424]  -n
+[   12.064902]  pmic_b
+[   12.068581]  ]
+[   12.072260] 
+[   12.081443] + 
+[   12.081457] basename
+[   12.082972]  /sys/class/block/sde21
+[   12.083935] 
+[   12.089606] + 
+[   12.089650] ln
+[   12.093509]  -sf
+[   12.097113]  /dev/sde21
+[   12.101277]  /dev/disk/by-partlabel/pmic_b
+[   12.105094] 
+[   12.118820] + 
+[   12.118868] + 
+[   12.118894] grep
+[   12.120210] cut
+[   12.123917]  PARTNAME
+[   12.124777]  '-d='
+[   12.128393]  /sys/class/block/sde22/uevent
+[   12.129189]  -f2
+[   12.132688] 
+[   12.133617] 
+[   12.146103] + 
+[   12.146148] n=modem_b
+[   12.150725] 
+[   12.158423] + 
+[   12.158452] '['
+[   12.162277]  -n
+[   12.165810]  modem_b
+[   12.169242]  ]
+[   12.172847] 
+[   12.180456] + 
+[   12.180471] basename
+[   12.181506]  /sys/class/block/sde22
+[   12.182468] 
+[   12.187220] + 
+[   12.187278] ln
+[   12.191140]  -sf
+[   12.194851]  /dev/sde22
+[   12.198364]  /dev/disk/by-partlabel/modem_b
+[   12.201966] 
+[   12.214230] + 
+[   12.214288] grep
+[   12.214521] + 
+[   12.218173]  PARTNAME
+[   12.219095] cut
+[   12.222739]  /sys/class/block/sde23/uevent
+[   12.223537]  '-d='
+[   12.227185] 
+[   12.227981]  -f2
+[   12.232564] 
+[   12.240939] + 
+[   12.240980] n=bluetooth_b
+[   12.245489] 
+[   12.252783] + 
+[   12.252817] '['
+[   12.256621]  -n
+[   12.260494]  bluetooth_b
+[   12.264289]  ]
+[   12.267992] 
+[   12.277421] + 
+[   12.277446] basename
+[   12.278807]  /sys/class/block/sde23
+[   12.279779] 
+[   12.284885] + 
+[   12.284921] ln
+[   12.288935]  -sf
+[   12.292729]  /dev/sde23
+[   12.296590]  /dev/disk/by-partlabel/bluetooth_b
+[   12.300326] 
+[   12.316224] + 
+[   12.316285] grep
+[   12.316364] + 
+[   12.320181]  PARTNAME
+[   12.321104] cut
+[   12.324833]  /sys/class/block/sde24/uevent
+[   12.325757]  '-d='
+[   12.329266] 
+[   12.330311]  -f2
+[   12.330318] 
+[   12.355924] + 
+[   12.355980] n=mdtpsecapp_b
+[   12.359871] 
+[   12.367423] + 
+[   12.367466] '['
+[   12.371253]  -n
+[   12.374936]  mdtpsecapp_b
+[   12.378737]  ]
+[   12.382708] 
+[   12.392451] + 
+[   12.392470] basename
+[   12.393705]  /sys/class/block/sde24
+[   12.394691] 
+[   12.399409] + 
+[   12.399443] ln
+[   12.403360]  -sf
+[   12.407222]  /dev/sde24
+[   12.411041]  /dev/disk/by-partlabel/mdtpsecapp_b
+[   12.414741] 
+[   12.429102] + 
+[   12.429118] + 
+[   12.429148] cut
+[   12.429221] grep
+[   12.430451]  '-d='
+[   12.430458]  -f2
+[   12.430463] 
+[   12.453450]  PARTNAME
+[   12.453479]  /sys/class/block/sde25/uevent
+[   12.457796] 
+[   12.473428] + 
+[   12.473462] n=mdtp_b
+[   12.476932] 
+[   12.484263] + 
+[   12.484287] '['
+[   12.487873]  -n
+[   12.491539]  mdtp_b
+[   12.495160]  ]
+[   12.498911] 
+[   12.508737] + 
+[   12.508795] basename
+[   12.511354]  /sys/class/block/sde25
+[   12.512349] 
+[   12.517631] + 
+[   12.517675] ln
+[   12.521232]  -sf
+[   12.524935]  /dev/sde25
+[   12.528314]  /dev/disk/by-partlabel/mdtp_b
+[   12.531699] 
+[   12.543300] + 
+[   12.543336] grep
+[   12.543523] + 
+[   12.546934]  PARTNAME
+[   12.547947] cut
+[   12.551322]  /sys/class/block/sde26/uevent
+[   12.552304]  '-d='
+[   12.555967] 
+[   12.556731]  -f2
+[   12.561324] 
+[   12.565361] + 
+[   12.565444] n=abl_b
+[   12.568876] 
+[   12.575736] + 
+[   12.575761] '['
+[   12.579138]  -n
+[   12.582535]  abl_b
+[   12.585936]  ]
+[   12.589264] 
+[   12.596953] + 
+[   12.596968] basename
+[   12.598387]  /sys/class/block/sde26
+[   12.599374] 
+[   12.603107] + 
+[   12.603137] ln
+[   12.606867]  -sf
+[   12.610311]  /dev/sde26
+[   12.613720]  /dev/disk/by-partlabel/abl_b
+[   12.617052] 
+[   12.628795] + 
+[   12.628858] grep
+[   12.629110] + 
+[   12.632366]  PARTNAME
+[   12.632388]  /sys/class/block/sde27/uevent
+[   12.632402] 
+[   12.633541] cut
+[   12.633549]  '-d='
+[   12.633554]  -f2
+[   12.642244] 
+[   12.647007] + 
+[   12.647040] n=keymaster_b
+[   12.650553] 
+[   12.657516] + 
+[   12.657543] '['
+[   12.660983]  -n
+[   12.664612]  keymaster_b
+[   12.668032]  ]
+[   12.671458] 
+[   12.679230] + 
+[   12.679245] basename
+[   12.680313]  /sys/class/block/sde27
+[   12.681301] 
+[   12.685604] + 
+[   12.685634] ln
+[   12.689007]  -sf
+[   12.692527]  /dev/sde27
+[   12.695977]  /dev/disk/by-partlabel/keymaster_b
+[   12.699411] 
+[   12.711963] + 
+[   12.711986] cut
+[   12.711997] + 
+[   12.713218]  '-d='
+[   12.717005] grep
+[   12.717886]  -f2
+[   12.717895] 
+[   12.731995]  PARTNAME
+[   12.732026]  /sys/class/block/sde28/uevent
+[   12.735635] 
+[   12.752498] + 
+[   12.752557] n=boot_b
+[   12.756594] 
+[   12.764529] + 
+[   12.764558] '['
+[   12.768454]  -n
+[   12.772476]  boot_b
+[   12.776481]  ]
+[   12.780393] 
+[   12.789727] + 
+[   12.789748] basename
+[   12.791310]  /sys/class/block/sde28
+[   12.792305] 
+[   12.797294] + 
+[   12.797334] ln
+[   12.801737]  -sf
+[   12.805431]  /dev/sde28
+[   12.808920]  /dev/disk/by-partlabel/boot_b
+[   12.812715] 
+[   12.825171] + 
+[   12.825239] grep
+[   12.825447] + 
+[   12.829018]  PARTNAME
+[   12.829974] cut
+[   12.833361]  /sys/class/block/sde29/uevent
+[   12.834434]  '-d='
+[   12.837982] 
+[   12.838745]  -f2
+[   12.838752] 
+[   12.850626] + 
+[   12.850677] n=cmnlib_b
+[   12.854589] 
+[   12.862153] + 
+[   12.862192] '['
+[   12.865931]  -n
+[   12.869428]  cmnlib_b
+[   12.872913]  ]
+[   12.876625] 
+[   12.885817] + 
+[   12.885846] basename
+[   12.887481]  /sys/class/block/sde29
+[   12.888558] 
+[   12.896719] + 
+[   12.896754] ln
+[   12.900609]  -sf
+[   12.904361]  /dev/sde29
+[   12.908087]  /dev/disk/by-partlabel/cmnlib_b
+[   12.911727] 
+[   12.926311] + 
+[   12.926362] grep
+[   12.926681] + 
+[   12.930162]  PARTNAME
+[   12.931221] cut
+[   12.934914]  /sys/class/block/sde3/uevent
+[   12.935703]  '-d='
+[   12.935710]  -f2
+[   12.939404] 
+[   12.940233] 
+[   12.963525] + 
+[   12.963564] n=hyp_a
+[   12.967509] 
+[   12.975136] + 
+[   12.975160] '['
+[   12.978953]  -n
+[   12.982792]  hyp_a
+[   12.986535]  ]
+[   12.990328] 
+[   12.998836] + 
+[   12.998849] basename
+[   13.000338]  /sys/class/block/sde3
+[   13.001316] 
+[   13.008388] + 
+[   13.008439] ln
+[   13.012500]  -sf
+[   13.016402]  /dev/sde3
+[   13.020254]  /dev/disk/by-partlabel/hyp_a
+[   13.024142] 
+[   13.041480] + 
+[   13.041520] grep
+[   13.041754] + 
+[   13.045460]  PARTNAME
+[   13.046927] cut
+[   13.051212]  /sys/class/block/sde30/uevent
+[   13.051446]  '-d='
+[   13.051453]  -f2
+[   13.055348] 
+[   13.056118] 
+[   13.070690] + 
+[   13.070742] n=cmnlib64_b
+[   13.074661] 
+[   13.082409] + 
+[   13.082441] '['
+[   13.086293]  -n
+[   13.090136]  cmnlib64_b
+[   13.093567]  ]
+[   13.097070] 
+[   13.106047] + 
+[   13.106076] basename
+[   13.107530]  /sys/class/block/sde30
+[   13.108504] 
+[   13.113965] + 
+[   13.114041] ln
+[   13.118052]  -sf
+[   13.121943]  /dev/sde30
+[   13.125439]  /dev/disk/by-partlabel/cmnlib64_b
+[   13.129094] 
+[   13.144423] + 
+[   13.144459] grep
+[   13.145729] + 
+[   13.145903]  PARTNAME
+[   13.149464] cut
+[   13.150401]  /sys/class/block/sde31/uevent
+[   13.150409] 
+[   13.154193]  '-d='
+[   13.162909]  -f2
+[   13.166728] 
+[   13.180701] + 
+[   13.180732] n=devcfg_b
+[   13.184372] 
+[   13.191950] + 
+[   13.191983] '['
+[   13.195760]  -n
+[   13.199531]  devcfg_b
+[   13.203301]  ]
+[   13.207036] 
+[   13.216111] + 
+[   13.216132] basename
+[   13.217200]  /sys/class/block/sde31
+[   13.218329] 
+[   13.223833] + 
+[   13.223890] ln
+[   13.227879]  -sf
+[   13.232106]  /dev/sde31
+[   13.236185]  /dev/disk/by-partlabel/devcfg_b
+[   13.239953] 
+[   13.255887] + 
+[   13.255934] grep
+[   13.256056] + 
+[   13.260053]  PARTNAME
+[   13.260767] cut
+[   13.264560]  /sys/class/block/sde32/uevent
+[   13.265340]  '-d='
+[   13.265347]  -f2
+[   13.269128] 
+[   13.270038] 
+[   13.283444] + 
+[   13.283490] n=dsp_b
+[   13.287487] 
+[   13.295030] + 
+[   13.295064] '['
+[   13.298900]  -n
+[   13.302647]  dsp_b
+[   13.306455]  ]
+[   13.310305] 
+[   13.319408] + 
+[   13.319427] basename
+[   13.320957]  /sys/class/block/sde32
+[   13.322138] 
+[   13.327650] + 
+[   13.327710] ln
+[   13.332124]  -sf
+[   13.336229]  /dev/sde32
+[   13.340470]  /dev/disk/by-partlabel/dsp_b
+[   13.344419] 
+[   13.358307] + 
+[   13.358366] grep
+[   13.359763] + 
+[   13.360380]  PARTNAME
+[   13.360388]  /sys/class/block/sde33/uevent
+[   13.360394] 
+[   13.364458] cut
+[   13.377065]  '-d='
+[   13.380833]  -f2
+[   13.384668] 
+[   13.396917] + 
+[   13.396946] n=nvdef_b
+[   13.400557] 
+[   13.407801] + 
+[   13.407826] '['
+[   13.411459]  -n
+[   13.415026]  nvdef_b
+[   13.418579]  ]
+[   13.422120] 
+[   13.430276] + 
+[   13.430294] basename
+[   13.431651]  /sys/class/block/sde33
+[   13.432633] 
+[   13.437319] + 
+[   13.437350] ln
+[   13.441349]  -sf
+[   13.445069]  /dev/sde33
+[   13.448625]  /dev/disk/by-partlabel/nvdef_b
+[   13.452167] 
+[   13.463882] + 
+[   13.463921] grep
+[   13.464233] + 
+[   13.467357]  PARTNAME
+[   13.468461] cut
+[   13.471808]  /sys/class/block/sde34/uevent
+[   13.471825] 
+[   13.476014]  '-d='
+[   13.476022]  -f2
+[   13.477025] 
+[   13.481713] + 
+[   13.481759] n=vendor_b
+[   13.485111] 
+[   13.492265] + 
+[   13.492293] '['
+[   13.495693]  -n
+[   13.499130]  vendor_b
+[   13.502437]  ]
+[   13.505743] 
+[   13.513032] + 
+[   13.513048] basename
+[   13.514394]  /sys/class/block/sde34
+[   13.515376] 
+[   13.519184] + 
+[   13.519214] ln
+[   13.522641]  -sf
+[   13.526134]  /dev/sde34
+[   13.529591]  /dev/disk/by-partlabel/vendor_b
+[   13.532905] 
+[   13.544235] + 
+[   13.544274] grep
+[   13.544608] + 
+[   13.547688]  PARTNAME
+[   13.547710]  /sys/class/block/sde35/uevent
+[   13.547724] 
+[   13.553000] cut
+[   13.553008]  '-d='
+[   13.554115]  -f2
+[   13.555110] 
+[   13.560285] + 
+[   13.560334] n=fsg
+[   13.564032] 
+[   13.571173] + 
+[   13.571197] '['
+[   13.575007]  -n
+[   13.578730]  fsg
+[   13.582213]  ]
+[   13.585832] 
+[   13.593111] + 
+[   13.593127] basename
+[   13.594643]  /sys/class/block/sde35
+[   13.595617] 
+[   13.599544] + 
+[   13.599575] ln
+[   13.603007]  -sf
+[   13.606358]  /dev/sde35
+[   13.609696]  /dev/disk/by-partlabel/fsg
+[   13.612980] 
+[   13.623964] + 
+[   13.624002] grep
+[   13.624317] + 
+[   13.627481]  PARTNAME
+[   13.630835] cut
+[   13.634343]  /sys/class/block/sde36/uevent
+[   13.637392]  '-d='
+[   13.640692] 
+[   13.643985]  -f2
+[   13.651105] 
+[   13.666692] + 
+[   13.666747] n=sec
+[   13.670718] 
+[   13.678282] + 
+[   13.678320] '['
+[   13.682196]  -n
+[   13.685948]  sec
+[   13.689417]  ]
+[   13.692912] 
+[   13.702103] + 
+[   13.702138] basename
+[   13.703954]  /sys/class/block/sde36
+[   13.704924] 
+[   13.710784] + 
+[   13.710842] ln
+[   13.714932]  -sf
+[   13.718935]  /dev/sde36
+[   13.722974]  /dev/disk/by-partlabel/sec
+[   13.727049] 
+[   13.740565] + 
+[   13.740624] grep
+[   13.740647] + 
+[   13.744486]  PARTNAME
+[   13.745448] cut
+[   13.745458]  '-d='
+[   13.749000]  /sys/class/block/sde37/uevent
+[   13.749947]  -f2
+[   13.749955] 
+[   13.767614] 
+[   13.781204] + 
+[   13.781234] n=devinfo
+[   13.785442] 
+[   13.793021] + 
+[   13.793050] '['
+[   13.797145]  -n
+[   13.800892]  devinfo
+[   13.804510]  ]
+[   13.807859] 
+[   13.815248] + 
+[   13.815279] basename
+[   13.816911]  /sys/class/block/sde37
+[   13.817985] 
+[   13.821762] + 
+[   13.821793] ln
+[   13.825083]  -sf
+[   13.828408]  /dev/sde37
+[   13.832003]  /dev/disk/by-partlabel/devinfo
+[   13.835350] 
+[   13.846507] + 
+[   13.846532] grep
+[   13.847329] + 
+[   13.847700]  PARTNAME
+[   13.851081] cut
+[   13.852066]  /sys/class/block/sde38/uevent
+[   13.855398]  '-d='
+[   13.856374] 
+[   13.859715]  -f2
+[   13.864109] 
+[   13.875293] + 
+[   13.875337] n=dip
+[   13.879674] 
+[   13.887076] + 
+[   13.887100] '['
+[   13.890669]  -n
+[   13.894208]  dip
+[   13.897569]  ]
+[   13.900901] 
+[   13.910092] + 
+[   13.910127] basename
+[   13.911684]  /sys/class/block/sde38
+[   13.912645] 
+[   13.917338] + 
+[   13.917420] ln
+[   13.920991]  -sf
+[   13.924618]  /dev/sde38
+[   13.928535]  /dev/disk/by-partlabel/dip
+[   13.932389] 
+[   13.945453] + 
+[   13.945491] grep
+[   13.945814] + 
+[   13.948977]  PARTNAME
+[   13.950091] cut
+[   13.950099]  '-d='
+[   13.950104]  -f2
+[   13.950110] 
+[   13.970615]  /sys/class/block/sde39/uevent
+[   13.970636] 
+[   13.986342] + 
+[   13.986386] n=apdp
+[   13.990110] 
+[   13.997027] + 
+[   13.997061] '['
+[   14.000692]  -n
+[   14.004269]  apdp
+[   14.007769]  ]
+[   14.011296] 
+[   14.020190] + 
+[   14.020205] basename
+[   14.021256]  /sys/class/block/sde39
+[   14.022436] 
+[   14.027008] + 
+[   14.027053] ln
+[   14.030874]  -sf
+[   14.034649]  /dev/sde39
+[   14.038270]  /dev/disk/by-partlabel/apdp
+[   14.041700] 
+[   14.053606] + 
+[   14.053627] + 
+[   14.053650] grep
+[   14.054711] cut
+[   14.058212]  PARTNAME
+[   14.059061]  '-d='
+[   14.062531]  /sys/class/block/sde4/uevent
+[   14.063344]  -f2
+[   14.067004] 
+[   14.067823] 
+[   14.089257] + 
+[   14.089309] n=pmic_a
+[   14.093297] 
+[   14.100965] + 
+[   14.100998] '['
+[   14.104726]  -n
+[   14.108419]  pmic_a
+[   14.112074]  ]
+[   14.115892] 
+[   14.125760] + 
+[   14.125775] basename
+[   14.127034]  /sys/class/block/sde4
+[   14.127995] 
+[   14.132968] + 
+[   14.133017] ln
+[   14.136724]  -sf
+[   14.140311]  /dev/sde4
+[   14.143848]  /dev/disk/by-partlabel/pmic_a
+[   14.147359] 
+[   14.159725] + 
+[   14.159746] cut
+[   14.159746] + 
+[   14.160808]  '-d='
+[   14.160815]  -f2
+[   14.164639] grep
+[   14.165271] 
+[   14.180121]  PARTNAME
+[   14.180151]  /sys/class/block/sde40/uevent
+[   14.183490] 
+[   14.196814] + 
+[   14.196863] n=msadp
+[   14.200719] 
+[   14.207928] + 
+[   14.207958] '['
+[   14.211719]  -n
+[   14.215476]  msadp
+[   14.219113]  ]
+[   14.223007] 
+[   14.231451] + 
+[   14.231468] basename
+[   14.232484]  /sys/class/block/sde40
+[   14.233454] 
+[   14.238238] + 
+[   14.238283] ln
+[   14.241683]  -sf
+[   14.244910]  /dev/sde40
+[   14.248227]  /dev/disk/by-partlabel/msadp
+[   14.251494] 
+[   14.263082] + 
+[   14.263119] grep
+[   14.263375] + 
+[   14.266532]  PARTNAME
+[   14.267568] cut
+[   14.270858]  /sys/class/block/sde41/uevent
+[   14.271855]  '-d='
+[   14.275354] 
+[   14.276126]  -f2
+[   14.280495] 
+[   14.284785] + 
+[   14.284816] n=dpo
+[   14.288457] 
+[   14.295427] + 
+[   14.295452] '['
+[   14.298904]  -n
+[   14.302189]  dpo
+[   14.305423]  ]
+[   14.308612] 
+[   14.316908] + 
+[   14.316923] basename
+[   14.318453]  /sys/class/block/sde41
+[   14.319412] 
+[   14.323105] + 
+[   14.323135] ln
+[   14.326570]  -sf
+[   14.329868]  /dev/sde41
+[   14.333095]  /dev/disk/by-partlabel/dpo
+[   14.336359] 
+[   14.346559] + 
+[   14.346593] grep
+[   14.347285] + 
+[   14.347711]  PARTNAME
+[   14.351060] cut
+[   14.352041]  /sys/class/block/sde42/uevent
+[   14.355330]  '-d='
+[   14.356286] 
+[   14.359579]  -f2
+[   14.359594] 
+[   14.369131] + 
+[   14.369160] n=splash
+[   14.372950] 
+[   14.380339] + 
+[   14.380368] '['
+[   14.384038]  -n
+[   14.387602]  splash
+[   14.391050]  ]
+[   14.394485] 
+[   14.403101] + 
+[   14.403120] basename
+[   14.404670]  /sys/class/block/sde42
+[   14.406003] 
+[   14.412560] + 
+[   14.412590] ln
+[   14.416421]  -sf
+[   14.420153]  /dev/sde42
+[   14.423786]  /dev/disk/by-partlabel/splash
+[   14.427255] 
+[   14.441089] + 
+[   14.441138] + 
+[   14.441154] grep
+[   14.442353] cut
+[   14.442361]  '-d='
+[   14.442366]  -f2
+[   14.442371] 
+[   14.463144]  PARTNAME
+[   14.463177]  /sys/class/block/sde43/uevent
+[   14.466941] 
+[   14.482635] + 
+[   14.482681] n=limits
+[   14.486586] 
+[   14.493547] + 
+[   14.493575] '['
+[   14.497008]  -n
+[   14.500770]  limits
+[   14.504371]  ]
+[   14.508268] 
+[   14.518105] + 
+[   14.518120] basename
+[   14.519520]  /sys/class/block/sde43
+[   14.520477] 
+[   14.525205] + 
+[   14.525271] ln
+[   14.528977]  -sf
+[   14.532583]  /dev/sde43
+[   14.536068]  /dev/disk/by-partlabel/limits
+[   14.539622] 
+[   14.553153] + 
+[   14.553203] grep
+[   14.553314] + 
+[   14.557113]  PARTNAME
+[   14.557955] cut
+[   14.557964]  '-d='
+[   14.557970]  -f2
+[   14.557976] 
+[   14.578989]  /sys/class/block/sde44/uevent
+[   14.579029] 
+[   14.595937] + 
+[   14.595977] n=toolsfv
+[   14.599908] 
+[   14.607730] + 
+[   14.607796] '['
+[   14.612079]  -n
+[   14.616574]  toolsfv
+[   14.620612]  ]
+[   14.624646] 
+[   14.633248] + 
+[   14.633266] basename
+[   14.634742]  /sys/class/block/sde44
+[   14.635702] 
+[   14.640146] + 
+[   14.640195] ln
+[   14.643923]  -sf
+[   14.647568]  /dev/sde44
+[   14.651269]  /dev/disk/by-partlabel/toolsfv
+[   14.655027] 
+[   14.669928] + 
+[   14.669970] cut
+[   14.670067] + 
+[   14.672297]  '-d='
+[   14.672305]  -f2
+[   14.672311] 
+[   14.676624] grep
+[   14.688544]  PARTNAME
+[   14.692367]  /sys/class/block/sde45/uevent
+[   14.696206] 
+[   14.713023] + 
+[   14.713062] n=logfs
+[   14.717084] 
+[   14.724443] + 
+[   14.724471] '['
+[   14.728254]  -n
+[   14.731959]  logfs
+[   14.735747]  ]
+[   14.739435] 
+[   14.748698] + 
+[   14.748714] basename
+[   14.750192]  /sys/class/block/sde45
+[   14.751192] 
+[   14.756223] + 
+[   14.756269] ln
+[   14.760546]  -sf
+[   14.764500]  /dev/sde45
+[   14.768251]  /dev/disk/by-partlabel/logfs
+[   14.772050] 
+[   14.786552] + 
+[   14.786602] grep
+[   14.786850] + 
+[   14.790423]  PARTNAME
+[   14.791161] cut
+[   14.794962]  /sys/class/block/sde46/uevent
+[   14.795512]  '-d='
+[   14.795519]  -f2
+[   14.799256] 
+[   14.799987] 
+[   14.813595] + 
+[   14.813626] n=sti
+[   14.817163] 
+[   14.824652] + 
+[   14.824685] '['
+[   14.828458]  -n
+[   14.832202]  sti
+[   14.835804]  ]
+[   14.839377] 
+[   14.848575] + 
+[   14.848590] basename
+[   14.849977]  /sys/class/block/sde46
+[   14.850941] 
+[   14.856271] + 
+[   14.856337] ln
+[   14.861113]  -sf
+[   14.865441]  /dev/sde46
+[   14.868966]  /dev/disk/by-partlabel/sti
+[   14.873035] 
+[   14.888534] + 
+[   14.888595] grep
+[   14.888795] + 
+[   14.892620]  PARTNAME
+[   14.893442] cut
+[   14.893450]  '-d='
+[   14.893454]  -f2
+[   14.893460] 
+[   14.916309]  /sys/class/block/sde47/uevent
+[   14.916347] 
+[   14.935404] + 
+[   14.935475] n=storsec
+[   14.940108] 
+[   14.948236] + 
+[   14.948275] '['
+[   14.952434]  -n
+[   14.956451]  storsec
+[   14.960474]  ]
+[   14.964378] 
+[   14.973861] + 
+[   14.973908] basename
+[   14.975717]  /sys/class/block/sde47
+[   14.976677] 
+[   14.982823] + 
+[   14.982895] ln
+[   14.987133]  -sf
+[   14.991327]  /dev/sde47
+[   14.995135]  /dev/disk/by-partlabel/storsec
+[   14.998907] 
+[   15.013846] + 
+[   15.013874] grep
+[   15.015152]  PARTNAME
+[   15.016136]  /sys/class/block/sde48/uevent
+[   15.017109] 
+[   15.017468] + 
+[   15.022819] cut
+[   15.026710]  '-d='
+[   15.030501]  -f2
+[   15.034250] 
+[   15.050388] + 
+[   15.050436] n=nvcust
+[   15.054530] 
+[   15.062725] + 
+[   15.062770] '['
+[   15.067061]  -n
+[   15.071014]  nvcust
+[   15.074708]  ]
+[   15.078462] 
+[   15.087330] + 
+[   15.087349] basename
+[   15.088833]  /sys/class/block/sde48
+[   15.089955] 
+[   15.093981] + 
+[   15.094027] ln
+[   15.097464]  -sf
+[   15.100805]  /dev/sde48
+[   15.104347]  /dev/disk/by-partlabel/nvcust
+[   15.107959] 
+[   15.119714] + 
+[   15.119751] grep
+[   15.120488] + 
+[   15.120927]  PARTNAME
+[   15.124622] cut
+[   15.125405]  /sys/class/block/sde5/uevent
+[   15.125413] 
+[   15.139424]  '-d='
+[   15.139447]  -f2
+[   15.142980] 
+[   15.155526] + 
+[   15.155562] n=modem_a
+[   15.159479] 
+[   15.167089] + 
+[   15.167115] '['
+[   15.171146]  -n
+[   15.175044]  modem_a
+[   15.178648]  ]
+[   15.182030] 
+[   15.189408] + 
+[   15.189424] basename
+[   15.190791]  /sys/class/block/sde5
+[   15.191764] 
+[   15.195667] + 
+[   15.195697] ln
+[   15.199131]  -sf
+[   15.202501]  /dev/sde5
+[   15.205856]  /dev/disk/by-partlabel/modem_a
+[   15.209236] 
+[   15.220389] + 
+[   15.220427] grep
+[   15.220768] + 
+[   15.223842]  PARTNAME
+[   15.224903] cut
+[   15.228232]  /sys/class/block/sde6/uevent
+[   15.229168]  '-d='
+[   15.232480] 
+[   15.233530]  -f2
+[   15.237940] 
+[   15.242112] + 
+[   15.242144] n=bluetooth_a
+[   15.245537] 
+[   15.252239] + 
+[   15.252264] '['
+[   15.255627]  -n
+[   15.259145]  bluetooth_a
+[   15.262655]  ]
+[   15.266038] 
+[   15.274141] + 
+[   15.274166] basename
+[   15.275509]  /sys/class/block/sde6
+[   15.276479] 
+[   15.280407] + 
+[   15.280438] ln
+[   15.283897]  -sf
+[   15.287303]  /dev/sde6
+[   15.290671]  /dev/disk/by-partlabel/bluetooth_a
+[   15.294044] 
+[   15.304792] + 
+[   15.304830] grep
+[   15.305406] + 
+[   15.308417]  PARTNAME
+[   15.309259] cut
+[   15.312655]  /sys/class/block/sde7/uevent
+[   15.313857]  '-d='
+[   15.317275] 
+[   15.318145]  -f2
+[   15.322583] 
+[   15.327949] + 
+[   15.327982] n=mdtpsecapp_a
+[   15.331760] 
+[   15.339088] + 
+[   15.339123] '['
+[   15.342713]  -n
+[   15.346277]  mdtpsecapp_a
+[   15.349811]  ]
+[   15.353233] 
+[   15.361990] + 
+[   15.362012] basename
+[   15.363756]  /sys/class/block/sde7
+[   15.364749] 
+[   15.370304] + 
+[   15.370364] ln
+[   15.374521]  -sf
+[   15.378582]  /dev/sde7
+[   15.382438]  /dev/disk/by-partlabel/mdtpsecapp_a
+[   15.386327] 
+[   15.400202] + 
+[   15.400240] cut
+[   15.400417] + 
+[   15.401478]  '-d='
+[   15.401485]  -f2
+[   15.401491] 
+[   15.420452] grep
+[   15.420476]  PARTNAME
+[   15.424544]  /sys/class/block/sde8/uevent
+[   15.428357] 
+[   15.432448] + 
+[   15.435677] n=mdtp_a
+[   15.441143] 
+[   15.449141] + 
+[   15.449169] '['
+[   15.452915]  -n
+[   15.456547]  mdtp_a
+[   15.460199]  ]
+[   15.463851] 
+[   15.472772] + 
+[   15.472801] basename
+[   15.474428]  /sys/class/block/sde8
+[   15.475424] 
+[   15.481041] + 
+[   15.481098] ln
+[   15.485249]  -sf
+[   15.489209]  /dev/sde8
+[   15.493141]  /dev/disk/by-partlabel/mdtp_a
+[   15.496983] 
+[   15.510692] + 
+[   15.510719] cut
+[   15.511117] + 
+[   15.511866]  '-d='
+[   15.515932] grep
+[   15.516535]  -f2
+[   15.520556]  PARTNAME
+[   15.521101] 
+[   15.525007]  /sys/class/block/sde9/uevent
+[   15.529861] 
+[   15.544965] + 
+[   15.544995] n=abl_a
+[   15.548923] 
+[   15.556522] + 
+[   15.556553] '['
+[   15.560237]  -n
+[   15.563924]  abl_a
+[   15.567666]  ]
+[   15.571414] 
+[   15.581008] + 
+[   15.581035] basename
+[   15.582574]  /sys/class/block/sde9
+[   15.583560] 
+[   15.589803] + 
+[   15.589879] ln
+[   15.594288]  -sf
+[   15.598416]  /dev/sde9
+[   15.602342]  /dev/disk/by-partlabel/abl_a
+[   15.606151] 
+[   15.619096] + 
+[   15.619139] cut
+[   15.619350] + 
+[   15.620306]  '-d='
+[   15.620314]  -f2
+[   15.620319] 
+[   15.624269] grep
+[   15.636637]  PARTNAME
+[   15.640562]  /sys/class/block/sdf1/uevent
+[   15.644266] 
+[   15.659867] + 
+[   15.659926] n=modemst1
+[   15.664066] 
+[   15.672030] + 
+[   15.672056] '['
+[   15.676350]  -n
+[   15.680188]  modemst1
+[   15.684049]  ]
+[   15.687795] 
+[   15.696191] + 
+[   15.696208] basename
+[   15.697260]  /sys/class/block/sdf1
+[   15.698411] 
+[   15.702819] + 
+[   15.702863] ln
+[   15.706712]  -sf
+[   15.710466]  /dev/sdf1
+[   15.714450]  /dev/disk/by-partlabel/modemst1
+[   15.718285] 
+[   15.731563] + 
+[   15.731616] grep
+[   15.731649] + 
+[   15.735381]  PARTNAME
+[   15.736258] cut
+[   15.740000]  /sys/class/block/sdf2/uevent
+[   15.740697]  '-d='
+[   15.740704]  -f2
+[   15.744372] 
+[   15.745172] 
+[   15.755024] + 
+[   15.755077] n=modemst2
+[   15.758882] 
+[   15.766133] + 
+[   15.766157] '['
+[   15.769633]  -n
+[   15.772976]  modemst2
+[   15.776696]  ]
+[   15.780406] 
+[   15.789414] + 
+[   15.789429] basename
+[   15.791066]  /sys/class/block/sdf2
+[   15.792049] 
+[   15.797446] + 
+[   15.797499] ln
+[   15.801248]  -sf
+[   15.805042]  /dev/sdf2
+[   15.808955]  /dev/disk/by-partlabel/modemst2
+[   15.812899] 
+[   15.827549] + 
+[   15.827603] cut
+[   15.827656] + 
+[   15.829148]  '-d='
+[   15.829155]  -f2
+[   15.829161] 
+[   15.847833] grep
+[   15.847871]  PARTNAME
+[   15.851570]  /sys/class/block/sdf3/uevent
+[   15.855246] 
+[   15.871276] + 
+[   15.871340] n=fsc
+[   15.875566] 
+[   15.883417] + 
+[   15.883447] '['
+[   15.887217]  -n
+[   15.890981]  fsc
+[   15.894543]  ]
+[   15.898127] 
+[   15.906230] + 
+[   15.906244] basename
+[   15.907899]  /sys/class/block/sdf3
+[   15.908875] 
+[   15.914363] + 
+[   15.914409] ln
+[   15.918476]  -sf
+[   15.922693]  /dev/sdf3
+[   15.926708]  /dev/disk/by-partlabel/fsc
+[   15.930559] 
+[   15.941709] + 
+[   15.941747] mkdir
+[   15.945429]  -p
+[   15.949112]  /mnt/modem
+[   15.952978] 
+[   15.965348] + 
+[   15.965463] mount
+[   15.969188]  -o
+[   15.973283]  ro
+[   15.977392]  /dev/disk/by-partlabel/modem_a
+[   15.981119]  /mnt/modem
+[   15.985110] 
+[   16.018422] + 
+[   16.018487] ln
+[   16.022431]  -sf
+[   16.026037]  /mnt/modem/image/a540_zap.b00
+[   16.029433]  /lib/firmware/
+[   16.032927] 
+[   16.044404] + 
+[   16.044438] ln
+[   16.048112]  -sf
+[   16.051823]  /mnt/modem/image/a540_zap.b01
+[   16.055427]  /lib/firmware/
+[   16.059009] 
+[   16.069530] + 
+[   16.069564] ln
+[   16.073055]  -sf
+[   16.076728]  /mnt/modem/image/a540_zap.b02
+[   16.080361]  /lib/firmware/
+[   16.083949] 
+[   16.093514] + 
+[   16.093547] ln
+[   16.096995]  -sf
+[   16.100669]  /mnt/modem/image/a540_zap.mdt
+[   16.104307]  /lib/firmware/
+[   16.107970] 
+[   16.117562] + 
+[   16.117597] ln
+[   16.121232]  -sf
+[   16.125170]  /mnt/modem/image/adsp.b00
+[   16.128932]  /lib/firmware/
+[   16.132570] 
+[   16.142778] + 
+[   16.142828] ln
+[   16.146905]  -sf
+[   16.150809]  /mnt/modem/image/adsp.b01
+[   16.154686]  /lib/firmware/
+[   16.158650] 
+[   16.169999] + 
+[   16.170051] ln
+[   16.174716]  -sf
+[   16.178869]  /mnt/modem/image/adsp.b02
+[   16.182954]  /lib/firmware/
+[   16.187042] 
+[   16.200092] + 
+[   16.200178] ln
+[   16.204656]  -sf
+[   16.209178]  /mnt/modem/image/adsp.b03
+[   16.213428]  /lib/firmware/
+[   16.217416] 
+[   16.230983] + 
+[   16.231043] ln
+[   16.235772]  -sf
+[   16.240258]  /mnt/modem/image/adsp.b04
+[   16.244501]  /lib/firmware/
+[   16.249031] 
+[   16.262202] + 
+[   16.262301] ln
+[   16.267145]  -sf
+[   16.271316]  /mnt/modem/image/adsp.b05
+[   16.275508]  /lib/firmware/
+[   16.279587] 
+[   16.291824] + 
+[   16.291879] ln
+[   16.295956]  -sf
+[   16.299807]  /mnt/modem/image/adsp.b06
+[   16.303557]  /lib/firmware/
+[   16.307379] 
+[   16.317151] + 
+[   16.317183] ln
+[   16.321248]  -sf
+[   16.325032]  /mnt/modem/image/adsp.b08
+[   16.328807]  /lib/firmware/
+[   16.332678] 
+[   16.343747] + 
+[   16.343786] ln
+[   16.348101]  -sf
+[   16.352152]  /mnt/modem/image/adsp.b09
+[   16.356069]  /lib/firmware/
+[   16.359997] 
+[   16.371912] + 
+[   16.371975] ln
+[   16.376562]  -sf
+[   16.380720]  /mnt/modem/image/adsp.b11
+[   16.384906]  /lib/firmware/
+[   16.389026] 
+[   16.400876] + 
+[   16.400960] ln
+[   16.405423]  -sf
+[   16.409829]  /mnt/modem/image/adsp.mdt
+[   16.414125]  /lib/firmware/
+[   16.418216] 
+[   16.432092] + 
+[   16.432157] ln
+[   16.436737]  -sf
+[   16.440968]  /mnt/modem/image/adspr.jsn
+[   16.445019]  /lib/firmware/
+[   16.448950] 
+[   16.461230] + 
+[   16.461270] ln
+[   16.465469]  -sf
+[   16.469261]  /mnt/modem/image/adspua.jsn
+[   16.473253]  /lib/firmware/
+[   16.477179] 
+[   16.488299] + 
+[   16.488344] ln
+[   16.492547]  -sf
+[   16.496709]  /mnt/modem/image/bdwlan.102
+[   16.500433]  /lib/firmware/
+[   16.504090] 
+[   16.513029] + 
+[   16.513057] ln
+[   16.516778]  -sf
+[   16.520460]  /mnt/modem/image/bdwlan.104
+[   16.524105]  /lib/firmware/
+[   16.527746] 
+[   16.537502] + 
+[   16.537532] ln
+[   16.541176]  -sf
+[   16.544856]  /mnt/modem/image/bdwlan.105
+[   16.548510]  /lib/firmware/
+[   16.552178] 
+[   16.561698] + 
+[   16.561751] ln
+[   16.566001]  -sf
+[   16.570065]  /mnt/modem/image/bdwlan.106
+[   16.574070]  /lib/firmware/
+[   16.578247] 
+[   16.590874] + 
+[   16.590933] ln
+[   16.595459]  -sf
+[   16.599782]  /mnt/modem/image/bdwlan.108
+[   16.604032]  /lib/firmware/
+[   16.608231] 
+[   16.620351] + 
+[   16.620391] ln
+[   16.624805]  -sf
+[   16.629213]  /mnt/modem/image/bdwlan.b04
+[   16.633411]  /lib/firmware/
+[   16.637422] 
+[   16.649431] + 
+[   16.649461] ln
+[   16.654055]  -sf
+[   16.658899]  /mnt/modem/image/bdwlan.b07
+[   16.663390]  /lib/firmware/
+[   16.667592] 
+[   16.680257] + 
+[   16.680336] ln
+[   16.685145]  -sf
+[   16.689426]  /mnt/modem/image/bdwlan.b09
+[   16.693472]  /lib/firmware/
+[   16.697493] 
+[   16.709878] + 
+[   16.709920] ln
+[   16.714476]  -sf
+[   16.718888]  /mnt/modem/image/bdwlan.b0a
+[   16.723240]  /lib/firmware/
+[   16.727547] 
+[   16.740328] + 
+[   16.740367] ln
+[   16.744908]  -sf
+[   16.749192]  /mnt/modem/image/bdwlan.b0b
+[   16.753314]  /lib/firmware/
+[   16.757422] 
+[   16.769001] + 
+[   16.769056] ln
+[   16.773501]  -sf
+[   16.777443]  /mnt/modem/image/bdwlan.bin
+[   16.781372]  /lib/firmware/
+[   16.785344] 
+[   16.796968] + 
+[   16.797027] ln
+[   16.801423]  -sf
+[   16.805428]  /mnt/modem/image/cmnlib.b00
+[   16.809355]  /lib/firmware/
+[   16.813421] 
+[   16.825100] + 
+[   16.825167] ln
+[   16.829516]  -sf
+[   16.833444]  /mnt/modem/image/cmnlib.b01
+[   16.837410]  /lib/firmware/
+[   16.841344] 
+[   16.853000] + 
+[   16.853041] ln
+[   16.857433]  -sf
+[   16.861444]  /mnt/modem/image/cmnlib.b02
+[   16.865427]  /lib/firmware/
+[   16.869165] 
+[   16.880630] + 
+[   16.880685] ln
+[   16.885339]  -sf
+[   16.889644]  /mnt/modem/image/cmnlib.b03
+[   16.893928]  /lib/firmware/
+[   16.898026] 
+[   16.911176] + 
+[   16.911221] ln
+[   16.915903]  -sf
+[   16.920247]  /mnt/modem/image/cmnlib.b04
+[   16.924583]  /lib/firmware/
+[   16.928828] 
+[   16.940956] + 
+[   16.941006] ln
+[   16.945480]  -sf
+[   16.949467]  /mnt/modem/image/cmnlib.b05
+[   16.953435]  /lib/firmware/
+[   16.957431] 
+[   16.969304] + 
+[   16.969353] ln
+[   16.973479]  -sf
+[   16.977444]  /mnt/modem/image/cmnlib.b06
+[   16.981437]  /lib/firmware/
+[   16.985435] 
+[   16.997496] + 
+[   16.997526] ln
+[   17.001848]  -sf
+[   17.006044]  /mnt/modem/image/cmnlib.mdt
+[   17.010144]  /lib/firmware/
+[   17.014246] 
+[   17.025629] + 
+[   17.025676] ln
+[   17.029950]  -sf
+[   17.034143]  /mnt/modem/image/cmnlib64.b00
+[   17.038215]  /lib/firmware/
+[   17.042457] 
+[   17.053899] + 
+[   17.053946] ln
+[   17.058258]  -sf
+[   17.062418]  /mnt/modem/image/cmnlib64.b01
+[   17.066493]  /lib/firmware/
+[   17.070654] 
+[   17.082606] + 
+[   17.082650] ln
+[   17.087119]  -sf
+[   17.091328]  /mnt/modem/image/cmnlib64.b02
+[   17.095401]  /lib/firmware/
+[   17.099588] 
+[   17.111587] + 
+[   17.111664] ln
+[   17.116632]  -sf
+[   17.120865]  /mnt/modem/image/cmnlib64.b03
+[   17.120941] platform 800f000.spmi:pmic@0:temp-alarm@2400: deferred probe pending: (reason unknown)
+[   17.124711]  /lib/firmware/
+[   17.124726] 
+[   17.148056] + 
+[   17.148120] ln
+[   17.153409]  -sf
+[   17.158404]  /mnt/modem/image/cmnlib64.b04
+[   17.163317]  /lib/firmware/
+[   17.168206] 
+[   17.183042] + 
+[   17.183081] ln
+[   17.188486]  -sf
+[   17.193199]  /mnt/modem/image/cmnlib64.b05
+[   17.198080]  /lib/firmware/
+[   17.202944] 
+[   17.222943] + 
+[   17.223025] ln
+[   17.227948]  -sf
+[   17.232337]  /mnt/modem/image/cmnlib64.b06
+[   17.237009]  /lib/firmware/
+[   17.241415] 
+[   17.256700] + 
+[   17.256755] ln
+[   17.261698]  -sf
+[   17.266484]  /mnt/modem/image/cmnlib64.mdt
+[   17.271125]  /lib/firmware/
+[   17.275763] 
+[   17.289593] + 
+[   17.289653] ln
+[   17.294608]  -sf
+[   17.299042]  /mnt/modem/image/cpe_9335.b08
+[   17.303434]  /lib/firmware/
+[   17.307836] 
+[   17.320199] + 
+[   17.320253] ln
+[   17.325027]  -sf
+[   17.329427]  /mnt/modem/image/cpe_9335.b09
+[   17.333857]  /lib/firmware/
+[   17.338289] 
+[   17.350881] + 
+[   17.350971] ln
+[   17.355932]  -sf
+[   17.360562]  /mnt/modem/image/cpe_9335.b11
+[   17.365052]  /lib/firmware/
+[   17.369428] 
+[   17.382888] + 
+[   17.382969] ln
+[   17.388020]  -sf
+[   17.392626]  /mnt/modem/image/cpe_9335.b14
+[   17.397183]  /lib/firmware/
+[   17.401439] 
+[   17.414914] + 
+[   17.414974] ln
+[   17.419934]  -sf
+[   17.424644]  /mnt/modem/image/cpe_9335.b16
+[   17.429112]  /lib/firmware/
+[   17.433427] 
+[   17.447307] + 
+[   17.447388] ln
+[   17.452632]  -sf
+[   17.457407]  /mnt/modem/image/cpe_9335.b18
+[   17.462150]  /lib/firmware/
+[   17.466888] 
+[   17.481552] + 
+[   17.481614] ln
+[   17.486685]  -sf
+[   17.491860]  /mnt/modem/image/cpe_9335.b19
+[   17.496536]  /lib/firmware/
+[   17.501175] 
+[   17.512934] + 
+[   17.512968] ln
+[   17.517438]  -sf
+[   17.521568]  /mnt/modem/image/cpe_9335.b20
+[   17.525887]  /lib/firmware/
+[   17.530213] 
+[   17.543640] + 
+[   17.543721] ln
+[   17.548917]  -sf
+[   17.553410]  /mnt/modem/image/cpe_9335.b22
+[   17.557860]  /lib/firmware/
+[   17.562346] 
+[   17.573302] + 
+[   17.573359] ln
+[   17.577930]  -sf
+[   17.582367]  /mnt/modem/image/cpe_9335.b24
+[   17.586740]  /lib/firmware/
+[   17.591167] 
+[   17.604759] + 
+[   17.604852] ln
+[   17.609500]  -sf
+[   17.614207]  /mnt/modem/image/cpe_9335.b26
+[   17.618781]  /lib/firmware/
+[   17.623431] 
+[   17.636835] + 
+[   17.636916] ln
+[   17.641491]  -sf
+[   17.646214]  /mnt/modem/image/cpe_9335.b28
+[   17.650829]  /lib/firmware/
+[   17.655426] 
+[   17.669628] + 
+[   17.669692] ln
+[   17.675039]  -sf
+[   17.679948]  /mnt/modem/image/cpe_9335.b29
+[   17.684796]  /lib/firmware/
+[   17.689418] 
+[   17.702804] + 
+[   17.702875] ln
+[   17.707913]  -sf
+[   17.712571]  /mnt/modem/image/cpe_9335.mdt
+[   17.717177]  /lib/firmware/
+[   17.721448] 
+[   17.734826] + 
+[   17.734903] ln
+[   17.739940]  -sf
+[   17.744643]  /mnt/modem/image/cpe_9340.b01
+[   17.749363]  /lib/firmware/
+[   17.754028] 
+[   17.768713] + 
+[   17.768797] ln
+[   17.773885]  -sf
+[   17.778801]  /mnt/modem/image/cpe_9340.b03
+[   17.784844]  /lib/firmware/
+[   17.790464] 
+[   17.804768] + 
+[   17.804819] ln
+[   17.809619]  -sf
+[   17.814492]  /mnt/modem/image/cpe_9340.b05
+[   17.819316]  /lib/firmware/
+[   17.824057] 
+[   17.837010] + 
+[   17.837064] ln
+[   17.841677]  -sf
+[   17.846350]  /mnt/modem/image/cpe_9340.b06
+[   17.850951]  /lib/firmware/
+[   17.855619] 
+[   17.869095] + 
+[   17.869138] ln
+[   17.874218]  -sf
+[   17.878954]  /mnt/modem/image/cpe_9340.b07
+[   17.883613]  /lib/firmware/
+[   17.888333] 
+[   17.901630] + 
+[   17.901698] ln
+[   17.906735]  -sf
+[   17.911464]  /mnt/modem/image/cpe_9340.b09
+[   17.916121]  /lib/firmware/
+[   17.920905] 
+[   17.936059] + 
+[   17.936134] ln
+[   17.941290]  -sf
+[   17.946102]  /mnt/modem/image/cpe_9340.b11
+[   17.950880]  /lib/firmware/
+[   17.955575] 
+[   17.970618] + 
+[   17.970696] ln
+[   17.975887]  -sf
+[   17.980589]  /mnt/modem/image/cpe_9340.b13
+[   17.985250]  /lib/firmware/
+[   17.989426] 
+[   18.003440] + 
+[   18.003495] ln
+[   18.008445]  -sf
+[   18.012999]  /mnt/modem/image/cpe_9340.b15
+[   18.017321]  /lib/firmware/
+[   18.021429] 
+[   18.034923] + 
+[   18.034980] ln
+[   18.039962]  -sf
+[   18.044614]  /mnt/modem/image/cpe_9340.b16
+[   18.049370]  /lib/firmware/
+[   18.053639] 
+[   18.069305] + 
+[   18.069431] ln
+[   18.074525]  -sf
+[   18.079653]  /mnt/modem/image/cpe_9340.b18
+[   18.084452]  /lib/firmware/
+[   18.089222] 
+[   18.101944] + 
+[   18.102023] ln
+[   18.106897]  -sf
+[   18.111399]  /mnt/modem/image/cpe_9340.b20
+[   18.115856]  /lib/firmware/
+[   18.120367] 
+[   18.133024] + 
+[   18.133094] ln
+[   18.137471]  -sf
+[   18.142031]  /mnt/modem/image/cpe_9340.mdt
+[   18.146429]  /lib/firmware/
+[   18.150803] 
+[   18.163696] + 
+[   18.163751] ln
+[   18.168674]  -sf
+[   18.173258]  /mnt/modem/image/cppf.b00
+[   18.177441]  /lib/firmware/
+[   18.181902] 
+[   18.196356] + 
+[   18.196430] ln
+[   18.201435]  -sf
+[   18.206087]  /mnt/modem/image/cppf.b01
+[   18.210513]  /lib/firmware/
+[   18.215222] 
+[   18.229735] + 
+[   18.229811] ln
+[   18.234959]  -sf
+[   18.239655]  /mnt/modem/image/cppf.b02
+[   18.244352]  /lib/firmware/
+[   18.248947] 
+[   18.263183] + 
+[   18.263255] ln
+[   18.268228]  -sf
+[   18.272933]  /mnt/modem/image/cppf.b03
+[   18.277408]  /lib/firmware/
+[   18.281427] 
+[   18.294877] + 
+[   18.294956] ln
+[   18.300060]  -sf
+[   18.304846]  /mnt/modem/image/cppf.b04
+[   18.309434]  /lib/firmware/
+[   18.314278] 
+[   18.328498] + 
+[   18.328578] ln
+[   18.333480]  -sf
+[   18.338274]  /mnt/modem/image/cppf.b05
+[   18.342930]  /lib/firmware/
+[   18.347591] 
+[   18.362109] + 
+[   18.362162] ln
+[   18.367288]  -sf
+[   18.371957]  /mnt/modem/image/cppf.b06
+[   18.376581]  /lib/firmware/
+[   18.381119] 
+[   18.393334] + 
+[   18.393441] ln
+[   18.398115]  -sf
+[   18.402503]  /mnt/modem/image/cppf.b07
+[   18.406849]  /lib/firmware/
+[   18.411204] 
+[   18.425003] + 
+[   18.425057] ln
+[   18.429508]  -sf
+[   18.433984]  /mnt/modem/image/cppf.mdt
+[   18.438407]  /lib/firmware/
+[   18.442805] 
+[   18.455613] + 
+[   18.455651] ln
+[   18.460310]  -sf
+[   18.464700]  /mnt/modem/image/crypt_h.sig
+[   18.469079]  /lib/firmware/
+[   18.473407] 
+[   18.484538] + 
+[   18.484573] ln
+[   18.488901]  -sf
+[   18.493053]  /mnt/modem/image/crypt_p.sig
+[   18.497162]  /lib/firmware/
+[   18.501391] 
+[   18.516447] + 
+[   18.516488] ln
+[   18.521022]  -sf
+[   18.525395]  /mnt/modem/image/data.msc
+[   18.529413]  /lib/firmware/
+[   18.533415] 
+[   18.546543] + 
+[   18.546606] ln
+[   18.551276]  -sf
+[   18.555591]  /mnt/modem/image/dhsecapp.b00
+[   18.560082]  /lib/firmware/
+[   18.564379] 
+[   18.577144] + 
+[   18.577193] ln
+[   18.581474]  -sf
+[   18.585447]  /mnt/modem/image/dhsecapp.b01
+[   18.589435]  /lib/firmware/
+[   18.593430] 
+[   18.605459] + 
+[   18.605490] ln
+[   18.609995]  -sf
+[   18.614262]  /mnt/modem/image/dhsecapp.b02
+[   18.618508]  /lib/firmware/
+[   18.622711] 
+[   18.635277] + 
+[   18.635343] ln
+[   18.640073]  -sf
+[   18.644657]  /mnt/modem/image/dhsecapp.b03
+[   18.649054]  /lib/firmware/
+[   18.653405] 
+[   18.665836] + 
+[   18.665901] ln
+[   18.670859]  -sf
+[   18.675394]  /mnt/modem/image/dhsecapp.b04
+[   18.679859]  /lib/firmware/
+[   18.684293] 
+[   18.697005] + 
+[   18.697074] ln
+[   18.701480]  -sf
+[   18.706098]  /mnt/modem/image/dhsecapp.b05
+[   18.710421]  /lib/firmware/
+[   18.714754] 
+[   18.727495] + 
+[   18.727586] ln
+[   18.732389]  -sf
+[   18.736903]  /mnt/modem/image/dhsecapp.b06
+[   18.741333]  /lib/firmware/
+[   18.745428] 
+[   18.757810] + 
+[   18.757869] ln
+[   18.762498]  -sf
+[   18.766999]  /mnt/modem/image/dhsecapp.b07
+[   18.771365]  /lib/firmware/
+[   18.775648] 
+[   18.788452] + 
+[   18.788514] ln
+[   18.793321]  -sf
+[   18.797447]  /mnt/modem/image/dhsecapp.mdt
+[   18.801713]  /lib/firmware/
+[   18.806124] 
+[   18.820204] + 
+[   18.820294] ln
+[   18.825462]  -sf
+[   18.830170]  /mnt/modem/image/fpctzapp.b00
+[   18.834838]  /lib/firmware/
+[   18.839440] 
+[   18.853084] + 
+[   18.853144] ln
+[   18.857541]  -sf
+[   18.862650]  /mnt/modem/image/fpctzapp.b01
+[   18.867281]  /lib/firmware/
+[   18.871832] 
+[   18.885084] + 
+[   18.885176] ln
+[   18.890229]  -sf
+[   18.894837]  /mnt/modem/image/fpctzapp.b02
+[   18.899158]  /lib/firmware/
+[   18.903505] 
+[   18.915965] + 
+[   18.916043] ln
+[   18.920836]  -sf
+[   18.925389]  /mnt/modem/image/fpctzapp.b03
+[   18.929430]  /lib/firmware/
+[   18.933447] 
+[   18.945315] + 
+[   18.945435] ln
+[   18.949865]  -sf
+[   18.954354]  /mnt/modem/image/fpctzapp.b04
+[   18.958709]  /lib/firmware/
+[   18.963069] 
+[   18.976295] + 
+[   18.976360] ln
+[   18.981126]  -sf
+[   18.985409]  /mnt/modem/image/fpctzapp.b05
+[   18.989441]  /lib/firmware/
+[   18.993436] 
+[   19.006084] + 
+[   19.006128] ln
+[   19.011086]  -sf
+[   19.015724]  /mnt/modem/image/fpctzapp.b06
+[   19.020226]  /lib/firmware/
+[   19.024702] 
+[   19.037940] + 
+[   19.037995] ln
+[   19.042763]  -sf
+[   19.047308]  /mnt/modem/image/fpctzapp.b07
+[   19.051746]  /lib/firmware/
+[   19.056303] 
+[   19.070316] + 
+[   19.070401] ln
+[   19.075492]  -sf
+[   19.080117]  /mnt/modem/image/fpctzapp.mdt
+[   19.084796]  /lib/firmware/
+[   19.089251] 
+[   19.102530] + 
+[   19.102591] ln
+[   19.107595]  -sf
+[   19.112182]  /mnt/modem/image/hdcp1.b00
+[   19.116883]  /lib/firmware/
+[   19.121415] 
+[   19.135905] + 
+[   19.135975] ln
+[   19.141038]  -sf
+[   19.145449]  /mnt/modem/image/hdcp1.b01
+[   19.149719]  /lib/firmware/
+[   19.154923] 
+[   19.168574] + 
+[   19.168644] ln
+[   19.173358]  -sf
+[   19.177463]  /mnt/modem/image/hdcp1.b02
+[   19.181637]  /lib/firmware/
+[   19.186205] 
+[   19.199611] + 
+[   19.199669] ln
+[   19.204300]  -sf
+[   19.208760]  /mnt/modem/image/hdcp1.b03
+[   19.213092]  /lib/firmware/
+[   19.217422] 
+[   19.229978] + 
+[   19.230034] ln
+[   19.234614]  -sf
+[   19.239068]  /mnt/modem/image/hdcp1.b04
+[   19.243413]  /lib/firmware/
+[   19.247662] 
+[   19.259798] + 
+[   19.259853] ln
+[   19.264606]  -sf
+[   19.269048]  /mnt/modem/image/hdcp1.b05
+[   19.273420]  /lib/firmware/
+[   19.277440] 
+[   19.289489] + 
+[   19.289520] ln
+[   19.294344]  -sf
+[   19.298830]  /mnt/modem/image/hdcp1.b06
+[   19.303143]  /lib/firmware/
+[   19.307559] 
+[   19.320245] + 
+[   19.320304] ln
+[   19.325064]  -sf
+[   19.329442]  /mnt/modem/image/hdcp1.b07
+[   19.333426]  /lib/firmware/
+[   19.337413] 
+[   19.348641] + 
+[   19.348670] ln
+[   19.353231]  -sf
+[   19.357438]  /mnt/modem/image/hdcp1.mdt
+[   19.361428]  /lib/firmware/
+[   19.365424] 
+[   19.376565] + 
+[   19.376620] ln
+[   19.381205]  -sf
+[   19.385408]  /mnt/modem/image/hdcp2p2.b00
+[   19.389599]  /lib/firmware/
+[   19.394104] 
+[   19.406260] + 
+[   19.406307] ln
+[   19.410961]  -sf
+[   19.415365]  /mnt/modem/image/hdcp2p2.b01
+[   19.419725]  /lib/firmware/
+[   19.424116] 
+[   19.437482] + 
+[   19.437518] ln
+[   19.442180]  -sf
+[   19.446606]  /mnt/modem/image/hdcp2p2.b02
+[   19.451035]  /lib/firmware/
+[   19.455496] 
+[   19.469432] + 
+[   19.469466] ln
+[   19.474253]  -sf
+[   19.478852]  /mnt/modem/image/hdcp2p2.b03
+[   19.483403]  /lib/firmware/
+[   19.488014] 
+[   19.501672] + 
+[   19.501739] ln
+[   19.506758]  -sf
+[   19.511544]  /mnt/modem/image/hdcp2p2.b04
+[   19.515847]  /lib/firmware/
+[   19.520162] 
+[   19.532801] + 
+[   19.532854] ln
+[   19.537483]  -sf
+[   19.542080]  /mnt/modem/image/hdcp2p2.b05
+[   19.546679]  /lib/firmware/
+[   19.551234] 
+[   19.564087] + 
+[   19.564158] ln
+[   19.568981]  -sf
+[   19.573425]  /mnt/modem/image/hdcp2p2.b06
+[   19.577594]  /lib/firmware/
+[   19.582080] 
+[   19.594154] + 
+[   19.594246] ln
+[   19.599693]  -sf
+[   19.604363]  /mnt/modem/image/hdcp2p2.b07
+[   19.608702]  /lib/firmware/
+[   19.613216] 
+[   19.624698] + 
+[   19.624742] ln
+[   19.629096]  -sf
+[   19.633428]  /mnt/modem/image/hdcp2p2.mdt
+[   19.637459]  /lib/firmware/
+[   19.641437] 
+[   19.653596] + 
+[   19.653655] ln
+[   19.658780]  -sf
+[   19.663335]  /mnt/modem/image/ipa_fws.b00
+[   19.667746]  /lib/firmware/
+[   19.672206] 
+[   19.685192] + 
+[   19.685253] ln
+[   19.690165]  -sf
+[   19.694654]  /mnt/modem/image/ipa_fws.b01
+[   19.699242]  /lib/firmware/
+[   19.703709] 
+[   19.716186] + 
+[   19.716248] ln
+[   19.721036]  -sf
+[   19.725424]  /mnt/modem/image/ipa_fws.b02
+[   19.729718]  /lib/firmware/
+[   19.733904] 
+[   19.745334] + 
+[   19.745435] ln
+[   19.750041]  -sf
+[   19.754461]  /mnt/modem/image/ipa_fws.b03
+[   19.758802]  /lib/firmware/
+[   19.763117] 
+[   19.776210] + 
+[   19.776281] ln
+[   19.781477]  -sf
+[   19.786185]  /mnt/modem/image/ipa_fws.b04
+[   19.791251]  /lib/firmware/
+[   19.795988] 
+[   19.809463] + 
+[   19.809496] ln
+[   19.814432]  -sf
+[   19.818881]  /mnt/modem/image/ipa_fws.mdt
+[   19.823275]  /lib/firmware/
+[   19.827539] 
+[   19.840280] + 
+[   19.840336] ln
+[   19.845054]  -sf
+[   19.849302]  /mnt/modem/image/keym_h.sig
+[   19.853410]  /lib/firmware/
+[   19.857332] 
+[   19.868287] + 
+[   19.868333] ln
+[   19.872667]  -sf
+[   19.876868]  /mnt/modem/image/keym_p.sig
+[   19.880958]  /lib/firmware/
+[   19.885053] 
+[   19.896401] + 
+[   19.896440] ln
+[   19.900727]  -sf
+[   19.904875]  /mnt/modem/image/mba.mbn
+[   19.909169]  /lib/firmware/
+[   19.913367] 
+[   19.923304] + 
+[   19.923334] ln
+[   19.927206]  -sf
+[   19.931030]  /mnt/modem/image/modem.b00
+[   19.934814]  /lib/firmware/
+[   19.938641] 
+[   19.949492] + 
+[   19.949522] ln
+[   19.953891]  -sf
+[   19.958132]  /mnt/modem/image/modem.b01
+[   19.962257]  /lib/firmware/
+[   19.966422] 
+[   19.977502] + 
+[   19.977530] ln
+[   19.981621]  -sf
+[   19.985569]  /mnt/modem/image/modem.b02
+[   19.989467]  /lib/firmware/
+[   19.993421] 
+[   20.004310] + 
+[   20.004354] ln
+[   20.008685]  -sf
+[   20.012862]  /mnt/modem/image/modem.b03
+[   20.016944]  /lib/firmware/
+[   20.021038] 
+[   20.032192] + 
+[   20.032245] ln
+[   20.036643]  -sf
+[   20.040851]  /mnt/modem/image/modem.b04
+[   20.044976]  /lib/firmware/
+[   20.049088] 
+[   20.061516] + 
+[   20.061560] ln
+[   20.066428]  -sf
+[   20.070969]  /mnt/modem/image/modem.b05
+[   20.075525]  /lib/firmware/
+[   20.079924] 
+[   20.092767] + 
+[   20.092821] ln
+[   20.097444]  -sf
+[   20.101494]  /mnt/modem/image/modem.b06
+[   20.105570]  /lib/firmware/
+[   20.109961] 
+[   20.122852] + 
+[   20.122910] ln
+[   20.127823]  -sf
+[   20.132385]  /mnt/modem/image/modem.b07
+[   20.136718]  /lib/firmware/
+[   20.141106] 
+[   20.153307] + 
+[   20.153432] ln
+[   20.158112]  -sf
+[   20.162755]  /mnt/modem/image/modem.b08
+[   20.167191]  /lib/firmware/
+[   20.171677] 
+[   20.184931] + 
+[   20.184995] ln
+[   20.189481]  -sf
+[   20.193656]  /mnt/modem/image/modem.b09
+[   20.198150]  /lib/firmware/
+[   20.202523] 
+[   20.215580] + 
+[   20.215634] ln
+[   20.220456]  -sf
+[   20.225013]  /mnt/modem/image/modem.b10
+[   20.229439]  /lib/firmware/
+[   20.233336] 
+[   20.245614] + 
+[   20.245669] ln
+[   20.250353]  -sf
+[   20.254774]  /mnt/modem/image/modem.b11
+[   20.259204]  /lib/firmware/
+[   20.263522] 
+[   20.276754] + 
+[   20.276790] ln
+[   20.281982]  -sf
+[   20.286435]  /mnt/modem/image/modem.b12
+[   20.290784]  /lib/firmware/
+[   20.295190] 
+[   20.309256] + 
+[   20.309318] ln
+[   20.314274]  -sf
+[   20.318835]  /mnt/modem/image/modem.b13
+[   20.323344]  /lib/firmware/
+[   20.327861] 
+[   20.340645] + 
+[   20.340696] ln
+[   20.345259]  -sf
+[   20.349425]  /mnt/modem/image/modem.b14
+[   20.353432]  /lib/firmware/
+[   20.357455] 
+[   20.370334] + 
+[   20.370385] ln
+[   20.375086]  -sf
+[   20.379409]  /mnt/modem/image/modem.b16
+[   20.383715]  /lib/firmware/
+[   20.387833] 
+[   20.400639] + 
+[   20.400733] ln
+[   20.405427]  -sf
+[   20.409454]  /mnt/modem/image/modem.b17
+[   20.413434]  /lib/firmware/
+[   20.417437] 
+[   20.429865] + 
+[   20.429939] ln
+[   20.434453]  -sf
+[   20.438830]  /mnt/modem/image/modem.b18
+[   20.443082]  /lib/firmware/
+[   20.447429] 
+[   20.460319] + 
+[   20.460378] ln
+[   20.464841]  -sf
+[   20.469358]  /mnt/modem/image/modem.b20
+[   20.473414]  /lib/firmware/
+[   20.477444] 
+[   20.488316] + 
+[   20.488354] ln
+[   20.492715]  -sf
+[   20.496812]  /mnt/modem/image/modem.b21
+[   20.500846]  /lib/firmware/
+[   20.504626] 
+[   20.514727] + 
+[   20.514771] ln
+[   20.519173]  -sf
+[   20.523337]  /mnt/modem/image/modem.b22
+[   20.527346]  /lib/firmware/
+[   20.531485] 
+[   20.544897] + 
+[   20.544961] ln
+[   20.549473]  -sf
+[   20.553449]  /mnt/modem/image/modem.b23
+[   20.557430]  /lib/firmware/
+[   20.561437] 
+[   20.573852] + 
+[   20.573931] ln
+[   20.578607]  -sf
+[   20.582854]  /mnt/modem/image/modem.b24
+[   20.587080]  /lib/firmware/
+[   20.591242] 
+[   20.604867] + 
+[   20.604934] ln
+[   20.609480]  -sf
+[   20.613733]  /mnt/modem/image/modem.b25
+[   20.618408]  /lib/firmware/
+[   20.623178] 
+[   20.636457] + 
+[   20.636514] ln
+[   20.641063]  -sf
+[   20.645406]  /mnt/modem/image/modem.b26
+[   20.649421]  /lib/firmware/
+[   20.653434] 
+[   20.665579] + 
+[   20.665645] ln
+[   20.670300]  -sf
+[   20.674734]  /mnt/modem/image/modem.b27
+[   20.679091]  /lib/firmware/
+[   20.683382] 
+[   20.695953] + 
+[   20.696011] ln
+[   20.700569]  -sf
+[   20.704916]  /mnt/modem/image/modem.b28
+[   20.709215]  /lib/firmware/
+[   20.713406] 
+[   20.724291] + 
+[   20.724354] ln
+[   20.728906]  -sf
+[   20.733021]  /mnt/modem/image/modem.mdt
+[   20.737181]  /lib/firmware/
+[   20.741396] 
+[   20.753299] + 
+[   20.753434] ln
+[   20.757819]  -sf
+[   20.762224]  /mnt/modem/image/modem_pr
+[   20.766421]  /lib/firmware/
+[   20.770577] 
+[   20.782282] + 
+[   20.782356] ln
+[   20.787372]  -sf
+[   20.791934]  /mnt/modem/image/modemuw.jsn
+[   20.796402]  /lib/firmware/
+[   20.800826] 
+[   20.813425] + 
+[   20.813461] ln
+[   20.818084]  -sf
+[   20.822475]  /mnt/modem/image/qdsp6m.qdb
+[   20.826704]  /lib/firmware/
+[   20.830929] 
+[   20.844782] + 
+[   20.844852] ln
+[   20.849499]  -sf
+[   20.854058]  /mnt/modem/image/slpi_v2.b00
+[   20.858499]  /lib/firmware/
+[   20.862768] 
+[   20.875617] + 
+[   20.875682] ln
+[   20.880304]  -sf
+[   20.884618]  /mnt/modem/image/slpi_v2.b01
+[   20.888895]  /lib/firmware/
+[   20.893245] 
+[   20.905424] + 
+[   20.905457] ln
+[   20.909550]  -sf
+[   20.913508]  /mnt/modem/image/slpi_v2.b02
+[   20.917411]  /lib/firmware/
+[   20.921426] 
+[   20.933732] + 
+[   20.933789] ln
+[   20.938495]  -sf
+[   20.942837]  /mnt/modem/image/slpi_v2.b03
+[   20.947204]  /lib/firmware/
+[   20.951438] 
+[   20.964422] + 
+[   20.964462] ln
+[   20.968831]  -sf
+[   20.973176]  /mnt/modem/image/slpi_v2.b04
+[   20.977409]  /lib/firmware/
+[   20.981422] 
+[   20.992496] + 
+[   20.992531] ln
+[   20.996843]  -sf
+[   21.001029]  /mnt/modem/image/slpi_v2.b05
+[   21.005118]  /lib/firmware/
+[   21.009237] 
+[   21.021063] + 
+[   21.021104] ln
+[   21.025435]  -sf
+[   21.029434]  /mnt/modem/image/slpi_v2.b06
+[   21.033354]  /lib/firmware/
+[   21.037448] 
+[   21.048448] + 
+[   21.048494] ln
+[   21.052796]  -sf
+[   21.056975]  /mnt/modem/image/slpi_v2.b07
+[   21.061035]  /lib/firmware/
+[   21.065313] 
+[   21.077598] + 
+[   21.077644] ln
+[   21.082285]  -sf
+[   21.086636]  /mnt/modem/image/slpi_v2.b08
+[   21.090948]  /lib/firmware/
+[   21.095149] 
+[   21.107644] + 
+[   21.107712] ln
+[   21.112378]  -sf
+[   21.116920]  /mnt/modem/image/slpi_v2.b09
+[   21.121168]  /lib/firmware/
+[   21.125420] 
+[   21.137300] + 
+[   21.137362] ln
+[   21.141940]  -sf
+[   21.146328]  /mnt/modem/image/slpi_v2.b10
+[   21.150659]  /lib/firmware/
+[   21.155090] 
+[   21.168158] + 
+[   21.168216] ln
+[   21.173036]  -sf
+[   21.177411]  /mnt/modem/image/slpi_v2.b11
+[   21.181433]  /lib/firmware/
+[   21.185438] 
+[   21.197955] + 
+[   21.198044] ln
+[   21.203243]  -sf
+[   21.208098]  /mnt/modem/image/slpi_v2.b12
+[   21.212980]  /lib/firmware/
+[   21.217478] 
+[   21.229908] + 
+[   21.229962] ln
+[   21.234562]  -sf
+[   21.239024]  /mnt/modem/image/slpi_v2.b13
+[   21.243362]  /lib/firmware/
+[   21.247747] 
+[   21.260337] + 
+[   21.260379] ln
+[   21.265063]  -sf
+[   21.269421]  /mnt/modem/image/slpi_v2.mdt
+[   21.273323]  /lib/firmware/
+[   21.277483] 
+[   21.288752] + 
+[   21.288810] ln
+[   21.293123]  -sf
+[   21.297304]  /mnt/modem/image/spss2h.b00
+[   21.301416]  /lib/firmware/
+[   21.305352] 
+[   21.316348] + 
+[   21.316391] ln
+[   21.320691]  -sf
+[   21.324788]  /mnt/modem/image/spss2h.b01
+[   21.328825]  /lib/firmware/
+[   21.333035] 
+[   21.344710] + 
+[   21.344777] ln
+[   21.348999]  -sf
+[   21.352831]  /mnt/modem/image/spss2h.b02
+[   21.356613]  /lib/firmware/
+[   21.360419] 
+[   21.371246] + 
+[   21.371278] ln
+[   21.375171]  -sf
+[   21.379241]  /mnt/modem/image/spss2h.mdt
+[   21.383471]  /lib/firmware/
+[   21.387512] 
+[   21.397335] + 
+[   21.397419] ln
+[   21.401756]  -sf
+[   21.405857]  /mnt/modem/image/spss2p.b00
+[   21.409950]  /lib/firmware/
+[   21.414018] 
+[   21.425306] + 
+[   21.425352] ln
+[   21.429450]  -sf
+[   21.433426]  /mnt/modem/image/spss2p.b01
+[   21.437367]  /lib/firmware/
+[   21.441410] 
+[   21.453441] + 
+[   21.453484] ln
+[   21.457469]  -sf
+[   21.461451]  /mnt/modem/image/spss2p.b02
+[   21.465434]  /lib/firmware/
+[   21.469423] 
+[   21.481277] + 
+[   21.481325] ln
+[   21.485513]  -sf
+[   21.489460]  /mnt/modem/image/spss2p.mdt
+[   21.493440]  /lib/firmware/
+[   21.497424] 
+[   21.508722] + 
+[   21.508774] ln
+[   21.513281]  -sf
+[   21.517444]  /mnt/modem/image/venus.b00
+[   21.521410]  /lib/firmware/
+[   21.525356] 
+[   21.537541] + 
+[   21.537608] ln
+[   21.542386]  -sf
+[   21.547127]  /mnt/modem/image/venus.b01
+[   21.551713]  /lib/firmware/
+[   21.556566] 
+[   21.569569] + 
+[   21.569614] ln
+[   21.574419]  -sf
+[   21.578968]  /mnt/modem/image/venus.b02
+[   21.583328]  /lib/firmware/
+[   21.587752] 
+[   21.600852] + 
+[   21.600902] ln
+[   21.605446]  -sf
+[   21.609445]  /mnt/modem/image/venus.b03
+[   21.613435]  /lib/firmware/
+[   21.617438] 
+[   21.629175] + 
+[   21.629231] ln
+[   21.633490]  -sf
+[   21.637523]  /mnt/modem/image/venus.b04
+[   21.641689]  /lib/firmware/
+[   21.646092] 
+[   21.657490] + 
+[   21.657520] ln
+[   21.661538]  -sf
+[   21.665314]  /mnt/modem/image/venus.mdt
+[   21.669108]  /lib/firmware/
+[   21.672911] 
+[   21.683353] + 
+[   21.683417] ln
+[   21.687907]  -sf
+[   21.692286]  /mnt/modem/image/widevine.b00
+[   21.696854]  /lib/firmware/
+[   21.701702] 
+[   21.714184] + 
+[   21.714259] ln
+[   21.719084]  -sf
+[   21.723583]  /mnt/modem/image/widevine.b01
+[   21.727925]  /lib/firmware/
+[   21.732334] 
+[   21.744928] + 
+[   21.744982] ln
+[   21.749410]  -sf
+[   21.753484]  /mnt/modem/image/widevine.b02
+[   21.757458]  /lib/firmware/
+[   21.761510] 
+[   21.774134] + 
+[   21.774198] ln
+[   21.778960]  -sf
+[   21.783325]  /mnt/modem/image/widevine.b03
+[   21.787799]  /lib/firmware/
+[   21.792545] 
+[   21.796904] + 
+[   21.801426] ln
+[   21.805430]  -sf
+[   21.809371]  /mnt/modem/image/widevine.b04
+[   21.813317]  /lib/firmware/
+[   21.817427] 
+[   21.829613] + 
+[   21.829676] ln
+[   21.834385]  -sf
+[   21.838937]  /mnt/modem/image/widevine.b05
+[   21.843285]  /lib/firmware/
+[   21.847508] 
+[   21.860369] + 
+[   21.860435] ln
+[   21.865272]  -sf
+[   21.869446]  /mnt/modem/image/widevine.b06
+[   21.873486]  /lib/firmware/
+[   21.877692] 
+[   21.891860] + 
+[   21.891931] ln
+[   21.897625]  -sf
+[   21.902265]  /mnt/modem/image/widevine.b07
+[   21.906869]  /lib/firmware/
+[   21.911519] 
+[   21.925712] + 
+[   21.925762] ln
+[   21.930863]  -sf
+[   21.935398]  /mnt/modem/image/widevine.mdt
+[   21.940060]  /lib/firmware/
+[   21.944740] 
+[   21.958189] + 
+[   21.958249] ln
+[   21.963162]  -sf
+[   21.967767]  /mnt/modem/image/wil6210.brd
+[   21.972206]  /lib/firmware/
+[   21.976755] 
+[   21.990551] + 
+[   21.990604] ln
+[   21.995498]  -sf
+[   22.000179]  /mnt/modem/image/wil6210.fw
+[   22.004696]  /lib/firmware/
+[   22.009215] 
+[   22.021881] + 
+[   22.021929] ln
+[   22.026661]  -sf
+[   22.031095]  /mnt/modem/image/wlanmdsp.mbn
+[   22.035546]  /lib/firmware/
+[   22.040097] 
+[   22.053899] + 
+[   22.053936] pd-mapper
+[   22.055330] 
+[   22.055939] + 
+[   22.057183] + 
+[   22.061148] tqftpserv
+[   22.062624] basename
+[   22.066802] 
+[   22.067858]  /sys/class/remoteproc/remoteproc0
+[   22.073178] 
+[   22.081996] + 
+[   22.082026] cat
+[   22.083351]  /sys/class/remoteproc/remoteproc0/name
+[   22.084505] 
+[   22.092423] + 
+[   22.092434] cat
+[   22.093864]  /sys/class/remoteproc/remoteproc0/state
+[   22.095029] 
+[   22.104160] + 
+[   22.104214] echo
+[   22.108898]  'initramfs: remoteproc0 4080000.remoteproc offline'
+[   22.113303] 
+[   22.121440] initramfs: remoteproc0 4080000.remoteproc offline
+[   22.128642] + 
+[   22.128652] basename
+[   22.130346]  /sys/class/remoteproc/remoteproc1
+[   22.131622] 
+[   22.139428] + 
+[   22.139439] cat
+[   22.140776]  /sys/class/remoteproc/remoteproc1/name
+[   22.142250] 
+[   22.149790] + 
+[   22.149802] cat
+[   22.151062]  /sys/class/remoteproc/remoteproc1/state
+[   22.152274] 
+[   22.157882] + 
+[   22.157923] echo
+[   22.162518]  'initramfs: remoteproc1 slpi offline'
+[   22.166972] 
+[   22.175899] initramfs: remoteproc1 slpi offline
+[   22.182477] + 
+[   22.182490] basename
+[   22.184064]  /sys/class/remoteproc/remoteproc2
+[   22.185323] 
+[   22.195210] + 
+[   22.195217] cat
+[   22.196481]  /sys/class/remoteproc/remoteproc2/name
+[   22.197901] 
+[   22.204242] + 
+[   22.204253] cat
+[   22.205705]  /sys/class/remoteproc/remoteproc2/state
+[   22.207035] 
+[   22.212326] + 
+[   22.212357] echo
+[   22.216922]  'initramfs: remoteproc2 adsp offline'
+[   22.221439] 
+[   22.230672] initramfs: remoteproc2 adsp offline
+[   22.235223] + 
+[   22.235249] true
+[   22.239894] 
+[   22.248551] + 
+[   22.248575] setsid
+[   22.252848]  sh
+[   22.257124]  -c
+[   22.261357]  'exec sh -i </dev/ttyGS0 >/dev/ttyGS0 2>&1'
+[   22.265619] 
+[   28.808093] [761] Jan 01 00:00:28 Child connection from 172.16.42.2:47870
+[   28.921086] [761] Jan 01 00:00:28 Pubkey auth succeeded for 'root' with ssh-ed25519 key SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q from 172.16.42.2:47870
+[   28.921107] 
+[   28.936077] [761] Jan 01 00:00:28 Exit (root) from <172.16.42.2:47870>: Disconnect received
+[   28.946104] [763] Jan 01 00:00:28 Child connection from 172.16.42.2:47872
+[   29.056725] [763] Jan 01 00:00:29 Pubkey auth succeeded for 'root' with ssh-ed25519 key SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q from 172.16.42.2:47872
+[   29.056746] 
+[   29.077092] [763] Jan 01 00:00:29 Exit (root) from <172.16.42.2:47872>: Disconnect received
+[   29.089355] [765] Jan 01 00:00:29 Child connection from 172.16.42.2:47888
+[   29.254603] [765] Jan 01 00:00:29 Pubkey auth succeeded for 'root' with ssh-ed25519 key SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q from 172.16.42.2:47888
+[   29.254641] 

@@ -1,0 +1,17 @@
+#!/bin/busybox sh
+/bin/busybox --install -s /bin
+mount -t proc proc /proc; mount -t sysfs sys /sys; mount -t devtmpfs dev /dev
+exec 2>/dev/kmsg
+set -x
+mount -t configfs none /sys/kernel/config
+echo "initramfs: setting up USB gadget" > /dev/kmsg
+G=/sys/kernel/config/usb_gadget/g1
+mkdir -p $G/strings/0x409 $G/configs/c.1 $G/functions/acm.usb0
+echo 0x1d6b > $G/idVendor; echo 0x0104 > $G/idProduct
+echo "Essential" > $G/strings/0x409/manufacturer
+echo "PH-1 mainline" > $G/strings/0x409/product
+echo "mata0001" > $G/strings/0x409/serialnumber
+ln -s $G/functions/acm.usb0 $G/configs/c.1/
+sleep 2; ls /sys/class/udc > $G/UDC
+echo "initramfs: UDC=$(cat $G/UDC)" > /dev/kmsg
+while true; do setsid sh -c 'exec sh -i </dev/ttyGS0 >/dev/ttyGS0 2>&1'; sleep 1; done

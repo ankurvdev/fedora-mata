@@ -1,0 +1,626 @@
+Panic#1 Part1
+<3>[   91.892100] UPIU TRD: 00000010: fcd2cc00 00000000 00800080 01000002
+<3>[   91.892110] ufshcd-qcom 1da4000.ufshc: UPIU[18] - Request UPIU phys@0xfcd2cc00
+<3>[   91.892122] UPIU REQ: 00000000: 12002001 00000000 00000000 00200000
+<3>[   91.892133] UPIU REQ: 00000010: 7b01002a 0000ff2c 00000002 00000000
+<3>[   91.892142] ufshcd-qcom 1da4000.ufshc: UPIU[18] - Response UPIU phys@0xfcd2cc80
+<3>[   91.892154] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.892166] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.892177] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.892187] UPIU RSP: 00000030: 00000000
+<3>[   91.892196] ufshcd-qcom 1da4000.ufshc: UPIU[18] - PRDT - 2 entries  phys@0xfcd2cd00
+<3>[   91.892206] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<6>[   91.963867] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: Device abort task at tag 31
+<6>[   91.963886] sd 0:0:0:0: [sda] tag#31 CDB: opcode=0x2a 2a 00 00 38 d0 fd 00 00 01 00
+<3>[   91.963896] ufshcd-qcom 1da4000.ufshc: UPIU[31] - Transfer Request Descriptor phys@0x1084123e0
+<3>[   91.963908] UPIU TRD: 00000000: 13000000 00000000 0000000f 00000000
+<3>[   91.963919] UPIU TRD: 00000010: fcd36800 00000000 00800080 01000001
+<3>[   91.963929] ufshcd-qcom 1da4000.ufshc: UPIU[31] - Request UPIU phys@0xfcd36800
+<3>[   91.963941] UPIU REQ: 00000000: 1f002001 00000000 00000000 00100000
+<3>[   91.963952] UPIU REQ: 00000010: 3800002a 0000fdd0 00000001 00000000
+<3>[   91.963962] ufshcd-qcom 1da4000.ufshc: UPIU[31] - Response UPIU phys@0xfcd36880
+<3>[   91.963974] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.963984] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.963995] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.964005] UPIU RSP: 00000030: 00000000
+<3>[   91.964014] ufshcd-qcom 1da4000.ufshc: UPIU[31] - PRDT - 1 entries  phys@0xfcd36900
+<3>[   91.964024] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<6>[   91.964039] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: Device abort task at tag 30
+<6>[   91.964052] sd 0:0:0:0: [sda] tag#30 CDB: opcode=0x2a 2a 00 00 38 d0 e3 00 00 01 00
+<3>[   91.964061] ufshcd-qcom 1da4000.ufshc: UPIU[30] - Transfer Request Descriptor phys@0x1084123c0
+<3>[   91.964073] UPIU TRD: 00000000: 13000000 00000000 0000000f 00000000
+<3>[   91.964084] UPIU TRD: 00000010: fcd35c00 00000000 00800080 01000001
+<3>[   91.964092] ufshcd-qcom 1da4000.ufshc: UPIU[30] - Request UPIU phys@0xfcd35c00
+<3>[   91.964104] UPIU REQ: 00000000: 1e002001 00000000 00000000 00100000
+<3>[   91.964116] UPIU REQ: 00000010: 3800002a 0000e3d0 00000001 00000000
+<3>[   91.964125] ufshcd-qcom 1da4000.ufshc: UPIU[30] - Response UPIU phys@0xfcd35c80
+<3>[   91.964137] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.964149] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.964160] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.964170] UPIU RSP: 00000030: 00000000
+<3>[   91.964179] ufshcd-qcom 1da4000.ufshc: UPIU[30] - PRDT - 1 entries  phys@0xfcd35d00
+<3>[   91.964189] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<6>[   91.964203] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: Device abort task at tag 29
+<6>[   91.964215] sd 0:0:0:0: [sda] tag#29 CDB: opcode=0x2a 2a 00 00 38 d1 0a 00 00 01 00
+<3>[   91.964224] ufshcd-qcom 1da4000.ufshc: UPIU[29] - Transfer Request Descriptor phys@0x1084123a0
+<3>[   91.964236] UPIU TRD: 00000000: 13000000 00000000 0000000f 00000000
+<3>[   91.964246] UPIU TRD: 00000010: fcd35000 00000000 00800080 01000001
+<3>[   91.964256] ufshcd-qcom 1da4000.ufshc: UPIU[29] - Request UPIU phys@0xfcd35000
+<3>[   91.964267] UPIU REQ: 00000000: 1d002001 00000000 00000000 00100000
+<3>[   91.964277] UPIU REQ: 00000010: 3800002a 00000ad1 00000001 00000000
+<3>[   91.964287] ufshcd-qcom 1da4000.ufshc: UPIU[29] - Response UPIU phys@0xfcd35080
+<3>[   91.964298] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.964309] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.964320] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.964329] UPIU RSP: 00000030: 00000000
+<3>[   91.964338] ufshcd-qcom 1da4000.ufshc: UPIU[29] - PRDT - 1 entries  phys@0xfcd35100
+<3>[   91.964348] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<6>[   91.964362] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: Device abort task at tag 28
+<6>[   91.964374] sd 0:0:0:0: [sda] tag#28 CDB: opcode=0x2a 2a 00 00 38 b0 b6 00 00 01 00
+<3>[   91.964383] ufshcd-qcom 1da4000.ufshc: UPIU[28] - Transfer Request Descriptor phys@0x108412380
+<3>[   91.964395] UPIU TRD: 00000000: 13000000 00000000 0000000f 00000000
+<3>[   91.964406] UPIU TRD: 00000010: fcd34400 00000000 00800080 01000001
+<3>[   91.964414] ufshcd-qcom 1da4000.ufshc: UPIU[28] - Request UPIU phys@0xfcd34400
+<3>[   91.964426] UPIU REQ: 00000000: 1c002001 00000000 00000000 00100000
+<3>[   91.964438] UPIU REQ: 00000010: 3800002a 0000b6b0 00000001 00000000
+<3>[   91.964448] ufshcd-qcom 1da4000.ufshc: UPIU[28] - Response UPIU phys@0xfcd34480
+<3>[   91.964460] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.964470] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.964480] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.964489] UPIU RSP: 00000030: 00000000
+<3>[   91.964498] ufshcd-qcom 1da4000.ufshc: UPIU[28] - PRDT - 1 entries  phys@0xfcd34500
+<3>[   91.964508] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<6>[   91.964521] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: Device abort task at tag 27
+<6>[   91.964533] sd 0:0:0:0: [sda] tag#27 CDB: opcode=0x2a 2a 00 00 38 b0 a3 00 00 01 00
+<3>[   91.964543] ufshcd-qcom 1da4000.ufshc: UPIU[27] - Transfer Request Descriptor phys@0x108412360
+<3>[   91.964554] UPIU TRD: 00000000: 13000000 00000000 0000000f 00000000
+<3>[   91.964565] UPIU TRD: 00000010: fcd33800 00000000 00800080 01000001
+<3>[   91.964575] ufshcd-qcom 1da4000.ufshc: UPIU[27] - Request UPIU phys@0xfcd33800
+<3>[   91.964586] UPIU REQ: 00000000: 1b002001 00000000 00000000 00100000
+<3>[   91.964596] UPIU REQ: 00000010: 3800002a 0000a3b0 00000001 00000000
+<3>[   91.964605] ufshcd-qcom 1da4000.ufshc: UPIU[27] - Response UPIU phys@0xfcd33880
+<3>[   91.964617] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.964627] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.964637] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.964646] UPIU RSP: 00000030: 00000000
+<3>[   91.964655] ufshcd-qcom 1da4000.ufshc: UPIU[27] - PRDT - 1 entries  phys@0xfcd33900
+<3>[   91.964665] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<6>[   91.964678] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: Device abort task at tag 26
+<6>[   91.964691] sd 0:0:0:0: [sda] tag#26 CDB: opcode=0x2a 2a 00 00 38 d0 c9 00 00 01 00
+<3>[   91.964700] ufshcd-qcom 1da4000.ufshc: UPIU[26] - Transfer Request Descriptor phys@0x108412340
+<3>[   91.964711] UPIU TRD: 00000000: 13000000 00000000 0000000f 00000000
+<3>[   91.964722] UPIU TRD: 00000010: fcd32c00 00000000 00800080 01000001
+<3>[   91.964732] ufshcd-qcom 1da4000.ufshc: UPIU[26] - Request UPIU phys@0xfcd32c00
+<3>[   91.964744] UPIU REQ: 00000000: 1a002001 00000000 00000000 00100000
+<3>[   91.964754] UPIU REQ: 00000010: 3800002a 0000c9d0 00000001 00000000
+<3>[   91.964763] ufshcd-qcom 1da4000.ufshc: UPIU[26] - Response UPIU phys@0xfcd32c80
+<3>[   91.964774] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.964784] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.964794] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.964803] UPIU RSP: 00000030: 00000000
+<3>[   91.964812] ufshcd-qcom 1da4000.ufshc: UPIU[26] - PRDT - 1 entries  phys@0xfcd32d00
+<3>[   91.964822] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<6>[   91.964836] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: Device abort task at tag 25
+<6>[   91.964847] sd 0:0:0:0: [sda] tag#25 CDB: opcode=0x2a 2a 00 00 38 d0 bc 00 00 01 00
+<3>[   91.964856] ufshcd-qcom 1da4000.ufshc: UPIU[25] - Transfer Request Descriptor phys@0x108412320
+<3>[   91.964867] UPIU TRD: 00000000: 13000000 00000000 0000000f 00000000
+<3>[   91.964878] UPIU TRD: 00000010: fcd32000 00000000 00800080 01000001
+<3>[   91.964886] ufshcd-qcom 1da4000.ufshc: UPIU[25] - Request UPIU phys@0xfcd32000
+<3>[   91.964898] UPIU REQ: 00000000: 19002001 00000000 00000000 00100000
+<3>[   91.964908] UPIU REQ: 00000010: 3800002a 0000bcd0 00000001 00000000
+<3>[   91.964916] ufshcd-qcom 1da4000.ufshc: UPIU[25] - Response UPIU phys@0xfcd32080
+<3>[   91.964928] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.964938] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.964950] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.964959] UPIU RSP: 00000030: 00000000
+<3>[   91.964968] ufshcd-qcom 1da4000.ufshc: UPIU[25] - PRDT - 1 entries  phys@0xfcd32100
+<3>[   91.964979] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<6>[   91.964993] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: Device abort task at tag 24
+<6>[   91.965005] sd 0:0:0:0: [sda] tag#24 CDB: opcode=0x2a 2a 00 00 38 b0 96 00 00 01 00
+<3>[   91.965014] ufshcd-qcom 1da4000.ufshc: UPIU[24] - Transfer Request Descriptor phys@0x108412300
+<3>[   91.965026] UPIU TRD: 00000000: 13000000 00000000 0000000f 00000000
+<3>[   91.965037] UPIU TRD: 00000010: fcd31400 00000000 00800080 01000001
+<3>[   91.965046] ufshcd-qcom 1da4000.ufshc: UPIU[24] - Request UPIU phys@0xfcd31400
+<3>[   91.965058] UPIU REQ: 00000000: 18002001 00000000 00000000 00100000
+<3>[   91.965068] UPIU REQ: 00000010: 3800002a 000096b0 00000001 00000000
+<3>[   91.965078] ufshcd-qcom 1da4000.ufshc: UPIU[24] - Response UPIU phys@0xfcd31480
+<3>[   91.965090] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.965100] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.965111] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.965120] UPIU RSP: 00000030: 00000000
+<3>[   91.965130] ufshcd-qcom 1da4000.ufshc: UPIU[24] - PRDT - 1 entries  phys@0xfcd31500
+<3>[   91.965140] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<6>[   91.965153] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: Device abort task at tag 23
+<6>[   91.965164] sd 0:0:0:0: [sda] tag#23 CDB: opcode=0x2a 2a 00 00 38 ac 8d 00 00 01 00
+<3>[   91.965174] ufshcd-qcom 1da4000.ufshc: UPIU[23] - Transfer Request Descriptor phys@0x1084122e0
+<3>[   91.965186] UPIU TRD: 00000000: 13000000 00000000 0000000f 00000000
+<3>[   91.965196] UPIU TRD: 00000010: fcd30800 00000000 00800080 01000001
+<3>[   91.965206] ufshcd-qcom 1da4000.ufshc: UPIU[23] - Request UPIU phys@0xfcd30800
+<3>[   91.965218] UPIU REQ: 00000000: 17002001 00000000 00000000 00100000
+<3>[   91.965229] UPIU REQ: 00000010: 3800002a 00008dac 00000001 00000000
+<3>[   91.965238] ufshcd-qcom 1da4000.ufshc: UPIU[23] - Response UPIU phys@0xfcd30880
+<3>[   91.965250] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.965261] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.965271] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.965281] UPIU RSP: 00000030: 00000000
+<3>[   91.965290] ufshcd-qcom 1da4000.ufshc: UPIU[23] - PRDT - 1 entries  phys@0xfcd30900
+<3>[   91.965301] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<6>[   91.965315] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: Device abort task at tag 22
+<6>[   91.965327] sd 0:0:0:0: [sda] tag#22 CDB: opcode=0x2a 2a 00 00 38 ac 8b 00 00 01 00
+<3>[   91.965337] ufshcd-qcom 1da4000.ufshc: UPIU[22] - Transfer Request Descriptor phys@0x1084122c0
+<3>[   91.965349] UPIU TRD: 00000000: 13000000 00000000 0000000f 00000000
+<3>[   91.965359] UPIU TRD: 00000010: fcd2fc00 00000000 00800080 01000001
+<3>[   91.965368] ufshcd-qcom 1da4000.ufshc: UPIU[22] - Request UPIU phys@0xfcd2fc00
+<3>[   91.965379] UPIU REQ: 00000000: 16002001 00000000 00000000 00100000
+<3>[   91.965390] UPIU REQ: 00000010: 3800002a 00008bac 00000001 00000000
+<3>[   91.965400] ufshcd-qcom 1da4000.ufshc: UPIU[22] - Response UPIU phys@0xfcd2fc80
+<3>[   91.965412] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.965423] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.965434] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.965442] UPIU RSP: 00000030: 00000000
+<3>[   91.965451] ufshcd-qcom 1da4000.ufshc: UPIU[22] - PRDT - 1 entries  phys@0xfcd2fd00
+<3>[   91.965461] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<6>[   91.965474] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: Device abort task at tag 21
+<6>[   91.965486] sd 0:0:0:0: [sda] tag#21 CDB: opcode=0x2a 2a 00 00 38 b0 a0 00 00 01 00
+<3>[   91.965496] ufshcd-qcom 1da4000.ufshc: UPIU[21] - Transfer Request Descriptor phys@0x1084122a0
+<3>[   91.965507] UPIU TRD: 00000000: 13000000 00000000 0000000f 00000000
+<3>[   91.965518] UPIU TRD: 00000010: fcd2f000 00000000 00800080 01000001
+<3>[   91.965528] ufshcd-qcom 1da4000.ufshc: UPIU[21] - Request UPIU phys@0xfcd2f000
+<3>[   91.965540] UPIU REQ: 00000000: 15002001 00000000 00000000 00100000
+<3>[   91.965551] UPIU REQ: 00000010: 3800002a 0000a0b0 00000001 00000000
+<3>[   91.965560] ufshcd-qcom 1da4000.ufshc: UPIU[21] - Response UPIU phys@0xfcd2f080
+<3>[   91.965571] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.965582] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.965592] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.965601] UPIU RSP: 00000030: 00000000
+<3>[   91.965610] ufshcd-qcom 1da4000.ufshc: UPIU[21] - PRDT - 1 entries  phys@0xfcd2f100
+<3>[   91.965620] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<6>[   91.965634] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: Device abort task at tag 20
+<6>[   91.965646] sd 0:0:0:0: [sda] tag#20 CDB: opcode=0x2a 2a 00 00 38 ac 88 00 00 02 00
+<3>[   91.965655] ufshcd-qcom 1da4000.ufshc: UPIU[20] - Transfer Request Descriptor phys@0x108412280
+<3>[   91.965667] UPIU TRD: 00000000: 13000000 00000000 0000000f 00000000
+<3>[   91.965678] UPIU TRD: 00000010: fcd2e400 00000000 00800080 01000002
+<3>[   91.965687] ufshcd-qcom 1da4000.ufshc: UPIU[20] - Request UPIU phys@0xfcd2e400
+<3>[   91.965698] UPIU REQ: 00000000: 14002001 00000000 00000000 00200000
+<3>[   91.965709] UPIU REQ: 00000010: 3800002a 000088ac 00000002 00000000
+<3>[   91.965717] ufshcd-qcom 1da4000.ufshc: UPIU[20] - Response UPIU phys@0xfcd2e480
+<3>[   91.965729] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.965739] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.965749] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.965758] UPIU RSP: 00000030: 00000000
+<3>[   91.965767] ufshcd-qcom 1da4000.ufshc: UPIU[20] - PRDT - 2 entries  phys@0xfcd2e500
+<3>[   91.965777] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<6>[   91.965791] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: Device abort task at tag 12
+<6>[   91.965803] sd 0:0:0:0: [sda] tag#12 CDB: opcode=0x2a 2a 00 00 50 ad d2 00 00 01 00
+<3>[   91.965812] ufshcd-qcom 1da4000.ufshc: UPIU[12] - Transfer Request Descriptor phys@0x108412180
+<3>[   91.965823] UPIU TRD: 00000000: 13000000 00000000 0000000f 00000000
+<3>[   91.965834] UPIU TRD: 00000010: fcd28400 00000000 00800080 01000001
+<3>[   91.965843] ufshcd-qcom 1da4000.ufshc: UPIU[12] - Request UPIU phys@0xfcd28400
+<3>[   91.965855] UPIU REQ: 00000000: 0c002001 00000000 00000000 00100000
+<3>[   91.965866] UPIU REQ: 00000010: 5000002a 0000d2ad 00000001 00000000
+<3>[   91.965875] ufshcd-qcom 1da4000.ufshc: UPIU[12] - Response UPIU phys@0xfcd28480
+<3>[   91.965887] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.965898] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.965909] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.965919] UPIU RSP: 00000030: 00000000
+<3>[   91.965928] ufshcd-qcom 1da4000.ufshc: UPIU[12] - PRDT - 1 entries  phys@0xfcd28500
+<3>[   91.965939] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<6>[   91.965952] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: Device abort task at tag 11
+<6>[   91.965964] sd 0:0:0:0: [sda] tag#11 CDB: opcode=0x2a 2a 00 00 50 ad cf 00 00 02 00
+<3>[   91.965973] ufshcd-qcom 1da4000.ufshc: UPIU[11] - Transfer Request Descriptor phys@0x108412160
+<3>[   91.965985] UPIU TRD: 00000000: 13000000 00000000 0000000f 00000000
+<3>[   91.965996] UPIU TRD: 00000010: fcd27800 00000000 00800080 01000002
+<3>[   91.966006] ufshcd-qcom 1da4000.ufshc: UPIU[11] - Request UPIU phys@0xfcd27800
+<3>[   91.966018] UPIU REQ: 00000000: 0b002001 00000000 00000000 00200000
+<3>[   91.966028] UPIU REQ: 00000010: 5000002a 0000cfad 00000002 00000000
+<3>[   91.966038] ufshcd-qcom 1da4000.ufshc: UPIU[11] - Response UPIU phys@0xfcd27880
+<3>[   91.966049] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.966059] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.966069] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.966078] UPIU RSP: 00000030: 00000000
+<3>[   91.966087] ufshcd-qcom 1da4000.ufshc: UPIU[11] - PRDT - 2 entries  phys@0xfcd27900
+<3>[   91.966097] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<6>[   91.966110] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: Device abort task at tag 10
+<6>[   91.966123] sd 0:0:0:0: [sda] tag#10 CDB: opcode=0x2a 2a 00 00 50 ad c3 00 00 01 00
+<3>[   91.966132] ufshcd-qcom 1da4000.ufshc: UPIU[10] - Transfer Request Descriptor phys@0x108412140
+<3>[   91.966144] UPIU TRD: 00000000: 13000000 00000000 0000000f 00000000
+<3>[   91.966154] UPIU TRD: 00000010: fcd26c00 00000000 00800080 01000001
+<3>[   91.966163] ufshcd-qcom 1da4000.ufshc: UPIU[10] - Request UPIU phys@0xfcd26c00
+<3>[   91.966175] UPIU REQ: 00000000: 0a002001 00000000 00000000 00100000
+<3>[   91.966186] UPIU REQ: 00000010: 5000002a 0000c3ad 00000001 00000000
+<3>[   91.966195] ufshcd-qcom 1da4000.ufshc: UPIU[10] - Response UPIU phys@0xfcd26c80
+<3>[   91.966206] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.966216] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.966226] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.966234] UPIU RSP: 00000030: 00000000
+<3>[   91.966243] ufshcd-qcom 1da4000.ufshc: UPIU[10] - PRDT - 1 entries  phys@0xfcd26d00
+<3>[   91.966254] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<6>[   91.966267] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: Device abort task at tag 9
+<6>[   91.966279] sd 0:0:0:0: [sda] tag#9 CDB: opcode=0x2a 2a 00 00 50 ad d4 00 00 01 00
+<3>[   91.966288] ufshcd-qcom 1da4000.ufshc: UPIU[9] - Transfer Request Descriptor phys@0x108412120
+<3>[   91.966299] UPIU TRD: 00000000: 13000000 00000000 0000000f 00000000
+<3>[   91.966310] UPIU TRD: 00000010: fcd26000 00000000 00800080 01000001
+<3>[   91.966319] ufshcd-qcom 1da4000.ufshc: UPIU[9] - Request UPIU phys@0xfcd26000
+<3>[   91.966330] UPIU REQ: 00000000: 09002001 00000000 00000000 00100000
+<3>[   91.966341] UPIU REQ: 00000010: 5000002a 0000d4ad 00000001 00000000
+<3>[   91.966350] ufshcd-qcom 1da4000.ufshc: UPIU[9] - Response UPIU phys@0xfcd26080
+<3>[   91.966361] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.966371] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.966381] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.966390] UPIU RSP: 00000030: 00000000
+<3>[   91.966398] ufshcd-qcom 1da4000.ufshc: UPIU[9] - PRDT - 1 entries  phys@0xfcd26100
+<3>[   91.966408] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<6>[   91.966422] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: Device abort task at tag 8
+<6>[   91.966435] sd 0:0:0:0: [sda] tag#8 CDB: opcode=0x2a 2a 00 00 50 ad 5e 00 00 02 00
+<3>[   91.966444] ufshcd-qcom 1da4000.ufshc: UPIU[8] - Transfer Request Descriptor phys@0x108412100
+<3>[   91.966456] UPIU TRD: 00000000: 13000000 00000000 0000000f 00000000
+<3>[   91.966467] UPIU TRD: 00000010: fcd25400 00000000 00800080 01000002
+<3>[   91.966476] ufshcd-qcom 1da4000.ufshc: UPIU[8] - Request UPIU phys@0xfcd25400
+<3>[   91.966487] UPIU REQ: 00000000: 08002001 00000000 00000000 00200000
+<3>[   91.966498] UPIU REQ: 00000010: 5000002a 00005ead 00000002 00000000
+<3>[   91.966507] ufshcd-qcom 1da4000.ufshc: UPIU[8] - Response UPIU phys@0xfcd25480
+<3>[   91.966518] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.966528] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.966539] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.966549] UPIU RSP: 00000030: 00000000
+<3>[   91.966558] ufshcd-qcom 1da4000.ufshc: UPIU[8] - PRDT - 2 entries  phys@0xfcd25500
+<3>[   91.966568] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<6>[   91.966581] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: Device abort task at tag 7
+<6>[   91.966594] sd 0:0:0:0: [sda] tag#7 CDB: opcode=0x2a 2a 00 00 50 ac cd 00 00 02 00
+<3>[   91.966603] ufshcd-qcom 1da4000.ufshc: UPIU[7] - Transfer Request Descriptor phys@0x1084120e0
+<3>[   91.966615] UPIU TRD: 00000000: 13000000 00000000 0000000f 00000000
+<3>[   91.966625] UPIU TRD: 00000010: fcd24800 00000000 00800080 01000002
+<3>[   91.966634] ufshcd-qcom 1da4000.ufshc: UPIU[7] - Request UPIU phys@0xfcd24800
+<3>[   91.966645] UPIU REQ: 00000000: 07002001 00000000 00000000 00200000
+<3>[   91.966655] UPIU REQ: 00000010: 5000002a 0000cdac 00000002 00000000
+<3>[   91.966665] ufshcd-qcom 1da4000.ufshc: UPIU[7] - Response UPIU phys@0xfcd24880
+<3>[   91.966676] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.966687] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.966698] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.966707] UPIU RSP: 00000030: 00000000
+<3>[   91.966717] ufshcd-qcom 1da4000.ufshc: UPIU[7] - PRDT - 2 entries  phys@0xfcd24900
+<3>[   91.966727] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<6>[   91.966740] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: Device abort task at tag 6
+<6>[   91.966752] sd 0:0:0:0: [sda] tag#6 CDB: opcode=0x2a 2a 00 00 50 ac bf 00 00 01 00
+<3>[   91.966762] ufshcd-qcom 1da4000.ufshc: UPIU[6] - Transfer Request Descriptor phys@0x1084120c0
+<3>[   91.966773] UPIU TRD: 00000000: 13000000 00000000 0000000f 00000000
+<3>[   91.966784] UPIU TRD: 00000010: fcd23c00 00000000 00800080 01000001
+<3>[   91.966793] ufshcd-qcom 1da4000.ufshc: UPIU[6] - Request UPIU phys@0xfcd23c00
+<3>[   91.966804] UPIU REQ: 00000000: 06002001 00000000 00000000 00100000
+<3>[   91.966816] UPIU REQ: 00000010: 5000002a 0000bfac 00000001 00000000
+<3>[   91.966826] ufshcd-qcom 1da4000.ufshc: UPIU[6] - Response UPIU phys@0xfcd23c80
+<3>[   91.966837] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.966848] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.966859] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.966868] UPIU RSP: 00000030: 00000000
+<3>[   91.966877] ufshcd-qcom 1da4000.ufshc: UPIU[6] - PRDT - 1 entries  phys@0xfcd23d00
+<3>[   91.966887] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<6>[   91.966901] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: Device abort task at tag 5
+<6>[   91.966912] sd 0:0:0:0: [sda] tag#5 CDB: opcode=0x2a 2a 00 00 50 ad be 00 00 02 00
+<3>[   91.966922] ufshcd-qcom 1da4000.ufshc: UPIU[5] - Transfer Request Descriptor phys@0x1084120a0
+<3>[   91.966934] UPIU TRD: 00000000: 13000000 00000000 0000000f 00000000
+<3>[   91.966945] UPIU TRD: 00000010: fcd23000 00000000 00800080 01000002
+<3>[   91.966955] ufshcd-qcom 1da4000.ufshc: UPIU[5] - Request UPIU phys@0xfcd23000
+<3>[   91.966966] UPIU REQ: 00000000: 05002001 00000000 00000000 00200000
+<3>[   91.966978] UPIU REQ: 00000010: 5000002a 0000bead 00000002 00000000
+<3>[   91.966987] ufshcd-qcom 1da4000.ufshc: UPIU[5] - Response UPIU phys@0xfcd23080
+<3>[   91.966998] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.967009] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.967020] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.967030] UPIU RSP: 00000030: 00000000
+<3>[   91.967038] ufshcd-qcom 1da4000.ufshc: UPIU[5] - PRDT - 2 entries  phys@0xfcd23100
+<3>[   91.967048] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<6>[   91.967062] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: Device abort task at tag 4
+<6>[   91.967074] sd 0:0:0:0: [sda] tag#4 CDB: opcode=0x2a 2a 00 00 50 ac ba 00 00 01 00
+<3>[   91.967083] ufshcd-qcom 1da4000.ufshc: UPIU[4] - Transfer Request Descriptor phys@0x108412080
+<3>[   91.967094] UPIU TRD: 00000000: 13000000 00000000 0000000f 00000000
+<3>[   91.967105] UPIU TRD: 00000010: fcd22400 00000000 00800080 01000001
+<3>[   91.967114] ufshcd-qcom 1da4000.ufshc: UPIU[4] - Request UPIU phys@0xfcd22400
+<3>[   91.967126] UPIU REQ: 00000000: 04002001 00000000 00000000 00100000
+<3>[   91.967137] UPIU REQ: 00000010: 5000002a 0000baac 00000001 00000000
+<3>[   91.967146] ufshcd-qcom 1da4000.ufshc: UPIU[4] - Response UPIU phys@0xfcd22480
+<3>[   91.967158] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.967168] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.967178] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.967186] UPIU RSP: 00000030: 00000000
+<3>[   91.967195] ufshcd-qcom 1da4000.ufshc: UPIU[4] - PRDT - 1 entries  phys@0xfcd22500
+<3>[   91.967206] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<6>[   91.967219] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: Device abort task at tag 3
+<6>[   91.967231] sd 0:0:0:0: [sda] tag#3 CDB: opcode=0x2a 2a 00 00 50 ac a8 00 00 01 00
+<3>[   91.967240] ufshcd-qcom 1da4000.ufshc: UPIU[3] - Transfer Request Descriptor phys@0x108412060
+<3>[   91.967252] UPIU TRD: 00000000: 13000000 00000000 0000000f 00000000
+<3>[   91.967263] UPIU TRD: 00000010: fcd21800 00000000 00800080 01000001
+<3>[   91.967272] ufshcd-qcom 1da4000.ufshc: UPIU[3] - Request UPIU phys@0xfcd21800
+<3>[   91.967284] UPIU REQ: 00000000: 03002001 00000000 00000000 00100000
+<3>[   91.967294] UPIU REQ: 00000010: 5000002a 0000a8ac 00000001 00000000
+<3>[   91.967303] ufshcd-qcom 1da4000.ufshc: UPIU[3] - Response UPIU phys@0xfcd21880
+<3>[   91.967315] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.967324] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.967334] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.967344] UPIU RSP: 00000030: 00000000
+<3>[   91.967353] ufshcd-qcom 1da4000.ufshc: UPIU[3] - PRDT - 1 entries  phys@0xfcd21900
+<3>[   91.967363] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<6>[   91.967376] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: Device abort task at tag 2
+<6>[   91.967388] sd 0:0:0:0: [sda] tag#2 CDB: opcode=0x2a 2a 00 00 40 ac a8 00 00 01 00
+<3>[   91.967398] ufshcd-qcom 1da4000.ufshc: UPIU[2] - Transfer Request Descriptor phys@0x108412040
+<3>[   91.967409] UPIU TRD: 00000000: 13000000 00000000 0000000f 00000000
+<3>[   91.967420] UPIU TRD: 00000010: fcd20c00 00000000 00800080 01000001
+<3>[   91.967430] ufshcd-qcom 1da4000.ufshc: UPIU[2] - Request UPIU phys@0xfcd20c00
+<3>[   91.967441] UPIU REQ: 00000000: 02002001 00000000 00000000 00100000
+<3>[   91.967451] UPIU REQ: 00000010: 4000002a 0000a8ac 00000001 00000000
+<3>[   91.967460] ufshcd-qcom 1da4000.ufshc: UPIU[2] - Response UPIU phys@0xfcd20c80
+<3>[   91.967472] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.967482] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.967493] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.967502] UPIU RSP: 00000030: 00000000
+<3>[   91.967511] ufshcd-qcom 1da4000.ufshc: UPIU[2] - PRDT - 1 entries  phys@0xfcd20d00
+<3>[   91.967522] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<6>[   91.967536] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: Device abort task at tag 1
+<6>[   91.967548] sd 0:0:0:0: [sda] tag#1 CDB: opcode=0x2a 2a 00 00 38 d1 17 00 00 01 00
+<3>[   91.967557] ufshcd-qcom 1da4000.ufshc: UPIU[1] - Transfer Request Descriptor phys@0x108412020
+<3>[   91.967568] UPIU TRD: 00000000: 13000000 00000000 0000000f 00000000
+<3>[   91.967578] UPIU TRD: 00000010: fcd20000 00000000 00800080 01000001
+<3>[   91.967587] ufshcd-qcom 1da4000.ufshc: UPIU[1] - Request UPIU phys@0xfcd20000
+<3>[   91.967599] UPIU REQ: 00000000: 01002001 00000000 00000000 00100000
+<3>[   91.967609] UPIU REQ: 00000010: 3800002a 000017d1 00000001 00000000
+<3>[   91.967618] ufshcd-qcom 1da4000.ufshc: UPIU[1] - Response UPIU phys@0xfcd20080
+<3>[   91.967629] UPIU RSP: 00000000: 00000000 00000000 00000000 00000000
+<3>[   91.967640] UPIU RSP: 00000010: 00000000 00000000 00000000 00000000
+<3>[   91.967650] UPIU RSP: 00000020: 00000000 00000000 00000000 00000000
+<3>[   91.967660] UPIU RSP: 00000030: 00000000
+<3>[   91.967668] ufshcd-qcom 1da4000.ufshc: UPIU[1] - PRDT - 1 entries  phys@0xfcd20100
+<3>[   91.967679] ufshcd-qcom 1da4000.ufshc: ufshcd_abort: skipping abort
+<3>[   92.087850] ufshcd-qcom 1da4000.ufshc: __ufshcd_issue_tm_cmd: task management cmd 0x08 timed-out
+<3>[   92.087869] ufshcd-qcom 1da4000.ufshc: Clearing task management function with tag 6 succeeded
+<3>[   92.087878] ufshcd-qcom 1da4000.ufshc: ufshcd_eh_device_reset_handler: failed with err -110
+<3>[   92.087894] ufshcd-qcom 1da4000.ufshc: ufshcd_eh_host_reset_handler: reset in progress - 1
+<6>[   92.087915] ufshcd-qcom 1da4000.ufshc: ufshcd_err_handler started; HBA state eh_fatal; powered 1; shutting down 0; saved_err = 0x0; saved_uic_err = 0x0; force_reset = 1
+<4>[   92.088002] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 1
+<4>[   92.088018] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 2
+<4>[   92.088029] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 3
+<4>[   92.088040] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 4
+<4>[   92.088050] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 5
+<4>[   92.088061] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 6
+<4>[   92.088072] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 7
+<4>[   92.088082] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 8
+<4>[   92.088092] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 9
+<4>[   92.088102] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 10
+<4>[   92.088113] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 11
+<4>[   92.088124] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 12
+<4>[   92.088134] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 13
+<4>[   92.088144] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 14
+<4>[   92.088156] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 15
+<4>[   92.088168] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 16
+<4>[   92.088324] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 17
+<4>[   92.088335] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 18
+<4>[   92.088345] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 19
+<4>[   92.088355] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 20
+<4>[   92.088366] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 21
+<4>[   92.088376] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 22
+<4>[   92.088386] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 23
+<4>[   92.088396] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 24
+<4>[   92.088407] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 25
+<4>[   92.088417] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 26
+<4>[   92.088427] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 27
+<4>[   92.088438] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 28
+<4>[   92.088448] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 29
+<4>[   92.088459] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 30
+<4>[   92.088469] ufshcd-qcom 1da4000.ufshc: OCS invalid from controller for tag 31
+<6>[   92.402235] ufshcd-qcom 1da4000.ufshc: ufshcd_err_handler finished; HBA state operational
+<4>[   92.430174] kauditd_printk_skb: 3 callbacks suppressed
+<5>[   92.430185] audit: type=1334 audit(1793338256.864:184): prog-id=41 op=UNLOAD
+<5>[   92.430210] audit: type=1334 audit(1793338256.864:185): prog-id=40 op=UNLOAD
+<5>[   92.430223] audit: type=1334 audit(1793338256.864:186): prog-id=39 op=UNLOAD
+<5>[   92.430235] audit: type=1334 audit(1793338256.864:187): prog-id=36 op=UNLOAD
+<6>[   92.438894] input: Essential PH-1 touchscreen as /devices/virtual/input/input7
+<3>[   92.443995] qcom,fastrpc 5800000.remoteproc:glink-edge.fastrpcglink-apps-dsp.-1.-1: Error: dsp information is incorrect err: -1
+<5>[   92.479392] audit: type=1131 audit(1793338256.912:188): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=user@0 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+<5>[   92.524758] audit: type=1101 audit(1793338256.960:189): pid=2602 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_unix acct="root" exe="/usr/lib/systemd/systemd-executor" hostname=? addr=? terminal=? res=success'
+<5>[   92.524796] audit: type=1103 audit(1793338256.960:190): pid=2602 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=? acct="root" exe="/usr/lib/systemd/systemd-executor" hostname=? addr=? terminal=? res=failed'
+<5>[   92.524890] audit: type=1006 audit(1793338256.960:191): pid=2602 uid=0 old-auid=4294967295 auid=0 tty=(none) old-ses=4294967295 ses=6 res=1
+<5>[   92.524905] audit: type=1300 audit(1793338256.960:191): arch=c00000b7 syscall=64 success=yes exit=1 a0=7 a1=ffffc3727ab0 a2=1 a3=0 items=0 ppid=1 pid=2602 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=6 comm="(systemd)" exe="/usr/lib/systemd/systemd-executor" key=(null)
+<5>[   92.524920] audit: type=1327 audit(1793338256.960:191): proctitle="(systemd)"
+<3>[   92.611668] qcom,fastrpc 5800000.remoteproc:glink-edge.fastrpcglink-apps-dsp.-1.-1: Error: dsp information is incorrect err: -1
+<3>[   92.612769] qcom,fastrpc 5800000.remoteproc:glink-edge.fastrpcglink-apps-dsp.-1.-1: Error: dsp information is incorrect err: -1
+<4>[  104.580807] kauditd_printk_skb: 96 callbacks suppressed
+<5>[  104.580822] audit: type=1131 audit(1793338269.017:236): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=user@0 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+<5>[  104.633793] audit: type=1131 audit(1793338269.069:237): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=user-runtime-dir@0 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+<5>[  122.326246] audit: type=1130 audit(1793338286.763:238): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=fstrim comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+<5>[  122.326271] audit: type=1131 audit(1793338286.763:239): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=fstrim comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+<5>[  144.789968] audit: type=2407 audit(1793338309.229:240): pid=2664 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-server cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=2665 suid=74 rport=58844 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+<5>[  144.789993] audit: type=2407 audit(1793338309.229:241): pid=2664 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-client cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=2665 suid=74 rport=58844 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+<5>[  144.879118] audit: type=1100 audit(1793338309.317:242): pid=2664 uid=0 auid=4294967295 ses=4294967295 msg='op=pubkey_auth grantors=auth-key acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+<5>[  144.879188] audit: type=2404 audit(1793338309.317:243): pid=2664 uid=0 auid=4294967295 ses=4294967295 msg='op=negotiate kind=auth-key fp=SHA256:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:b7:a4 exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+<5>[  144.889436] audit: type=1101 audit(1793338309.329:244): pid=2664 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+<5>[  144.889599] audit: type=2404 audit(1793338309.329:245): pid=2664 uid=0 auid=4294967295 ses=4294967295 msg='op=destroy kind=session fp=? direction=both spid=2665 suid=74 rport=58844 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+<5>[  144.893634] audit: type=1103 audit(1793338309.333:246): pid=2664 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_env,pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+<5>[  144.893667] audit: type=1006 audit(1793338309.333:247): pid=2664 uid=0 old-auid=4294967295 auid=0 tty=(none) old-ses=4294967295 ses=7 res=1
+<5>[  144.893677] audit: type=1300 audit(1793338309.333:247): arch=c00000b7 syscall=64 success=yes exit=1 a0=6 a1=fffff717bbf0 a2=1 a3=0 items=0 ppid=1122 pid=2664 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=7 comm="sshd-session" exe="/usr/libexec/openssh/sshd-session" key=(null)
+<5>[  144.893692] audit: type=1327 audit(1793338309.333:247): proctitle=737368642D73657373696F6E3A20726F6F74205B707269765D
+<7>[  147.129208] msm_dpu c901000.display-controller: [drm:msm_dp_bridge_hpd_notify] type=10 link hpd_link_status=0x0, status=2
+<7>[  147.129289] msm_dpu c901000.display-controller: [drm:msm_dp_hpd_unplug_handle.isra.0] Before, type=10 sink_count=0
+<7>[  147.164376] msm_dpu c901000.display-controller: [drm:msm_dp_display_host_phy_init] type=10 core_init=1 phy_init=1
+<7>[  147.164418] [drm:msm_dp_bridge_detect] aux link status: 0
+<7>[  147.164432] [drm:msm_dp_bridge_detect] aux not connected
+<7>[  147.164450] msm_dpu c901000.display-controller: [drm:msm_dp_bridge_hpd_notify] type=10 link hpd_link_status=0x0, status=2
+<7>[  147.164465] msm_dpu c901000.display-controller: [drm:msm_dp_hpd_unplug_handle.isra.0] Before, type=10 sink_count=0
+<6>[  150.140261] typec_displayport port0-partner.2: DEBUG: status 0x0000001a conf 0x00000000
+<6>[  150.140338] typec_displayport port0-partner.2: DEBUG: configure 0x00000406
+<6>[  150.169597] typec_displayport port0-partner.2: DEBUG: status 0x0000019a conf 0x00000406
+<7>[  150.169635] msm_dpu c901000.display-controller: [drm:msm_dp_bridge_hpd_notify] type=10 link hpd_link_status=0x2, status=1
+<7>[  150.169652] msm_dpu c901000.display-controller: [drm:msm_dp_hpd_plug_handle.isra.0] Before, type=10 sink_count=0
+<7>[  150.169660] msm_dpu c901000.display-controller: [drm:msm_dp_display_host_phy_init] type=10 core_init=1 phy_init=1
+<7>[  151.934947] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=-110)
+<7>[  153.700595] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=-110)
+<7>[  153.700626] msm_dpu c901000.display-controller: [drm:msm_dp_hpd_plug_handle.isra.0] After, type=10 sink_count=0
+<7>[  153.718926] msm_dpu c901000.display-controller: [drm:msm_dp_display_host_phy_init] type=10 core_init=1 phy_init=1
+<7>[  153.718968] [drm:msm_dp_bridge_detect] aux link status: 2
+<7>[  155.481486] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=-110)
+<7>[  157.245209] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=-110)
+<7>[  157.245253] [drm:msm_dp_bridge_detect] failed to read caps
+<7>[  157.245271] msm_dpu c901000.display-controller: [drm:msm_dp_bridge_hpd_notify] type=10 link hpd_link_status=0x0, status=2
+<7>[  157.245287] msm_dpu c901000.display-controller: [drm:msm_dp_hpd_unplug_handle.isra.0] Before, type=10 sink_count=0
+<7>[  157.307464] msm_dpu c901000.display-controller: [drm:msm_dp_display_host_phy_init] type=10 core_init=1 phy_init=1
+<7>[  157.307507] [drm:msm_dp_bridge_detect] aux link status: 0
+<7>[  157.307520] [drm:msm_dp_bridge_detect] aux not connected
+<7>[  157.307534] msm_dpu c901000.display-controller: [drm:msm_dp_bridge_hpd_notify] type=10 link hpd_link_status=0x0, status=2
+<7>[  157.307551] msm_dpu c901000.display-controller: [drm:msm_dp_hpd_unplug_handle.isra.0] Before, type=10 sink_count=0
+<7>[  159.192107] msm_dpu c901000.display-controller: [drm:msm_dp_bridge_hpd_notify] type=10 link hpd_link_status=0x0, status=2
+<7>[  159.192168] msm_dpu c901000.display-controller: [drm:msm_dp_hpd_unplug_handle.isra.0] Before, type=10 sink_count=0
+<6>[  159.194695] xhci-hcd xhci-hcd.2.auto: remove, state 4
+<6>[  159.194725] usb usb2: USB disconnect, device number 1
+<6>[  159.196354] xhci-hcd xhci-hcd.2.auto: USB bus 2 deregistered
+<6>[  159.196374] xhci-hcd xhci-hcd.2.auto: remove, state 1
+<6>[  159.196395] usb usb1: USB disconnect, device number 1
+<6>[  159.196401] usb 1-1: USB disconnect, device number 2
+<6>[  159.196407] usb 1-1.4: USB disconnect, device number 3
+<6>[  159.196413] usb 1-1.4.2: USB disconnect, device number 4
+<6>[  159.196419] usb 1-1.4.2.1: USB disconnect, device number 6
+<7>[  159.231540] msm_dpu c901000.display-controller: [drm:msm_dp_display_host_phy_init] type=10 core_init=1 phy_init=1
+<7>[  159.231590] [drm:msm_dp_bridge_detect] aux link status: 0
+<7>[  159.231600] [drm:msm_dp_bridge_detect] aux not connected
+<7>[  159.231616] msm_dpu c901000.display-controller: [drm:msm_dp_bridge_hpd_notify] type=10 link hpd_link_status=0x0, status=2
+<7>[  159.231629] msm_dpu c901000.display-controller: [drm:msm_dp_hpd_unplug_handle.isra.0] Before, type=10 sink_count=0
+<6>[  159.504288] usb 1-1.4.2.3: USB disconnect, device number 8
+<6>[  159.536182] usb 1-1.4.2.5: USB disconnect, device number 9
+<6>[  159.599977] usb 1-1.4.5: USB disconnect, device number 5
+<6>[  159.632049] usb 1-1.4.6: USB disconnect, device number 7
+<6>[  159.730507] xhci-hcd xhci-hcd.2.auto: USB bus 1 deregistered
+<6>[  160.489660] xhci-hcd xhci-hcd.2.auto: xHCI Host Controller
+<6>[  160.489688] xhci-hcd xhci-hcd.2.auto: new USB bus registered, assigned bus number 1
+<6>[  160.489842] xhci-hcd xhci-hcd.2.auto: hcc params 0x0230fe65 hci version 0x110 quirks 0x0000808002000010
+<6>[  160.489872] xhci-hcd xhci-hcd.2.auto: irq 123, io mem 0x0a800000
+<6>[  160.489965] xhci-hcd xhci-hcd.2.auto: xHCI Host Controller
+<6>[  160.489974] xhci-hcd xhci-hcd.2.auto: new USB bus registered, assigned bus number 2
+<6>[  160.489982] xhci-hcd xhci-hcd.2.auto: Host supports USB 3.0 SuperSpeed
+<6>[  160.490552] hub 1-0:1.0: USB hub found
+<6>[  160.490577] hub 1-0:1.0: 1 port detected
+<6>[  160.490799] usb usb2: We don't know the algorithms for LPM for this host, disabling LPM.
+<6>[  160.491439] hub 2-0:1.0: USB hub found
+<6>[  160.491460] hub 2-0:1.0: 1 port detected
+<6>[  160.547631] typec_displayport port0-partner.2: DEBUG: status 0x0000001a conf 0x00000000
+<6>[  160.547691] typec_displayport port0-partner.2: DEBUG: configure 0x00000406
+<6>[  161.588446] typec_displayport port0-partner.2: DEBUG: status 0x0000009a conf 0x00000406
+<7>[  161.588481] msm_dpu c901000.display-controller: [drm:msm_dp_bridge_hpd_notify] type=10 link hpd_link_status=0x2, status=1
+<7>[  161.588502] msm_dpu c901000.display-controller: [drm:msm_dp_hpd_plug_handle.isra.0] Before, type=10 sink_count=0
+<7>[  161.588511] msm_dpu c901000.display-controller: [drm:msm_dp_display_host_phy_init] type=10 core_init=1 phy_init=1
+<7>[  161.589064] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=  1) 00
+<7>[  161.590158] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_read] dpu_dp_aux: 0x00000 AUX -> (ret= 15) 12 14 c2 81 00 00 01 81 02 02 02 00 00 00 84
+<7>[  161.590599] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=  1) 00
+<7>[  161.591548] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_read] dpu_dp_aux: 0x02200 AUX -> (ret= 15) 14 1e c2 81 00 00 01 81 02 02 02 00 00 00 84
+<7>[  161.591804] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=  1) 00
+<7>[  161.592622] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_read] dpu_dp_aux: 0xf0000 AUX -> (ret=  8) 14 1e 80 55 04 00 00 00
+<7>[  161.593824] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_write] dpu_dp_aux: 0xf0003 AUX <- (ret=  1) 55
+<7>[  161.594856] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_write] dpu_dp_aux: 0xf0003 AUX <- (ret=  1) aa
+<7>[  161.595781] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=  1) 00
+<7>[  161.596800] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_read] dpu_dp_aux: 0x00000 AUX -> (ret= 15) 12 14 c2 81 00 00 01 81 02 02 02 00 00 00 81
+<7>[  161.597691] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=  1) 00
+<7>[  161.598825] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_read] dpu_dp_aux: 0x02200 AUX -> (ret= 15) 14 1e c2 81 00 00 01 81 02 02 02 00 00 00 81
+<7>[  161.599727] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=  1) 00
+<7>[  161.600293] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_read] dpu_dp_aux: 0x02210 AUX -> (ret=  1) 08
+<7>[  161.600304] [drm:msm_dp_panel_read_link_caps] max_lanes=4 max_link_rate=540000
+<7>[  161.600313] [drm:msm_dp_panel_read_link_caps] version: 1.4
+<7>[  161.600320] [drm:msm_dp_panel_read_link_caps] link_rate=540000
+<7>[  161.600326] [drm:msm_dp_panel_read_link_caps] link_rate_set=0
+<7>[  161.600333] [drm:msm_dp_panel_read_link_caps] use_rate_set=0
+<7>[  161.600338] [drm:msm_dp_panel_read_link_caps] lane_count=2
+<7>[  161.751414] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=  1) 00
+<7>[  161.752117] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_read] dpu_dp_aux: 0x00200 AUX -> (ret=  1) 41
+<7>[  161.753058] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=  1) 00
+<7>[  161.753946] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_read] dpu_dp_aux: 0x00202 AUX -> (ret=  6) 00 00 80 02 22 00
+<7>[  161.754875] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=  1) 00
+<7>[  161.755583] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_read] dpu_dp_aux: 0x00201 AUX -> (ret=  1) 00
+<7>[  161.755591] [drm:msm_dp_link_process_request] device service irq vector = 0x0
+<7>[  161.755599] [drm:msm_dp_link_process_request] no test requested
+<7>[  161.755605] [drm:msm_dp_link_process_request] sink request=0x200
+<7>[  161.756561] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=  1) 00
+<7>[  161.757444] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_read] dpu_dp_aux: 0x00600 AUX -> (ret=  1) 01
+<7>[  161.758350] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_write] dpu_dp_aux: 0x00600 AUX <- (ret=  1) 01
+<7>[  161.760409] msm_dpu c901000.display-controller: [drm:msm_dp_hpd_plug_handle.isra.0] After, type=10 sink_count=1
+<7>[  161.768144] msm_dpu c901000.display-controller: [drm:msm_dp_display_host_phy_init] type=10 core_init=1 phy_init=1
+<7>[  161.768171] [drm:msm_dp_bridge_detect] aux link status: 2
+<7>[  161.768847] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=  1) 00
+<7>[  161.769784] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_read] dpu_dp_aux: 0x00000 AUX -> (ret= 15) 12 14 c2 81 00 00 01 81 02 02 02 00 00 00 81
+<7>[  161.770462] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=  1) 00
+<7>[  161.771325] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_read] dpu_dp_aux: 0x02200 AUX -> (ret= 15) 14 1e c2 81 00 00 01 81 02 02 02 00 00 00 81
+<7>[  161.771989] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=  1) 00
+<7>[  161.772679] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_read] dpu_dp_aux: 0x00400 AUX -> (ret= 12) 00 14 b9 00 00 00 00 00 00 00 00 00
+<7>[  161.772698] msm_dpu c901000.display-controller: [drm:msm_dp_bridge_hpd_notify] type=10 link hpd_link_status=0x4, status=1
+<7>[  161.772712] msm_dpu c901000.display-controller: [drm:msm_dp_bridge_hpd_notify] Before, type=10, sink_count=1
+<7>[  161.773400] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=  1) 00
+<7>[  161.773923] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_read] dpu_dp_aux: 0x00200 AUX -> (ret=  1) 41
+<7>[  161.774600] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=  1) 00
+<7>[  161.775217] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_read] dpu_dp_aux: 0x00202 AUX -> (ret=  6) 00 00 00 02 22 00
+<7>[  161.775870] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=  1) 00
+<7>[  161.776401] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_read] dpu_dp_aux: 0x00201 AUX -> (ret=  1) 00
+<7>[  161.776415] [drm:msm_dp_link_process_request] device service irq vector = 0x0
+<7>[  161.776428] [drm:msm_dp_link_process_request] no test requested
+<7>[  161.776436] [drm:msm_dp_link_process_request] no phy test
+<7>[  161.777212] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=  1) 00
+<7>[  161.777795] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_read] dpu_dp_aux: 0x02006 AUX -> (ret=  1) 00
+<7>[  161.778443] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=  1) 00
+<7>[  161.779030] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_read] dpu_dp_aux: 0x02007 AUX -> (ret=  1) 00
+<7>[  161.779049] [drm:msm_dp_link_process_request] channel_eq_done = 0, clock_recovery_done = 1
+<7>[  161.779058] [drm:msm_dp_link_process_request] sink request=0x80
+<7>[  161.779075] msm_dpu c901000.display-controller: [drm:msm_dp_bridge_hpd_notify] sink_request=128
+<7>[  161.779085] msm_dpu c901000.display-controller: [drm:msm_dp_bridge_hpd_notify] 128
+<4>[  161.809272] [drm-dp] msm_dp_ctrl_push_idle: PUSH_IDLE pattern timedout
+<7>[  161.809308] [drm:msm_dp_ctrl_push_idle] mainlink off
+<7>[  161.809328] [drm:msm_dp_ctrl_setup_main_link] enable
+<2>[  161.809350] SError Interrupt on CPU6, code 0x00000000bf000002 -- SError
+<4>[  161.809360] CPU: 6 UID: 1000 PID: 1279 Comm: KMS thread Tainted: G   M    W           7.3.0-rc5-gbdf998122a60-dirty #108 PREEMPT 
+<4>[  161.809370] Tainted: [M]=MACHINE_CHECK, [W]=WARN
+<4>[  161.809374] Hardware name: Essential PH-1 (DT)
+<4>[  161.809378] pstate: 60000005 (nZCv daif -PAN -UAO -TCO -DIT -SSBS BTYPE=--)
+<4>[  161.809384] pc : msm_dp_ctrl_lane_mapping+0x24/0x140
+<4>[  161.809396] lr : msm_dp_ctrl_setup_main_link+0xac/0x2a0
+<4>[  161.809402] sp : ffff800088f538d0
+<4>[  161.809405] x29: ffff800088f53900 x28: 0000000000000050 x27: ffff0000816d0080
+<4>[  161.809417] x26: 00000000000000a7 x25: 0000000000000001 x24: ffff000083877000
+<4>[  161.809426] x23: ffff800088f53974 x22: ffff000080b54a90 x21: ffff000080b54880
+<4>[  161.809435] x20: 0000000000000080 x19: ffff000080b54880 x18: 000000000000000a
+<4>[  161.809444] x17: 000000040044ffff x16: 04500072b5503510 x15: 0000000000000000
+<4>[  161.809452] x14: 0000000000000000 x13: 656c62616e65205d x12: 6b6e696c5f6e6961
+<4>[  161.809461] x11: ffff0000f88e8000 x10: 00000000000011d5 x9 : ffff0000f88e8000
+<4>[  161.809469] x8 : 3ffffffffffdffff x7 : ffff0000f93e8000 x6 : 0000000000000001
+<4>[  161.809477] x5 : ffff0000f9bbe1c8 x4 : ffff800088f538e8 x3 : 0000000000000000
+<4>[  161.809485] x2 : ffff8000807a9400 x1 : bbf52beb2378f200 x0 : ffff0000991430c0
+<0>[  161.809496] Kernel panic - not syncing: Asynchronous SError Interrupt
+<4>[  161.809500] CPU: 6 UID: 1000 PID: 1279 Comm: KMS thread Tainted: G   M    W           7.3.0-rc5-gbdf998122a60-dirty #108 PREEMPT 
+<4>[  161.809510] Tainted: [M]=MACHINE_CHECK, [W]=WARN
+<4>[  161.809512] Hardware name: Essential PH-1 (DT)
+<4>[  161.809515] Call trace:
+<4>[  161.809518]  show_stack+0x18/0x24 (C)
+<4>[  161.809528]  dump_stack_lvl+0x60/0x80
+<4>[  161.809535]  dump_stack+0x18/0x24
+<4>[  161.809541]  vpanic+0x290/0x480
+<4>[  161.809549]  do_panic_on_target_cpu+0x0/0x2c
+<4>[  161.809557]  add_taint+0x0/0xbc
+<4>[  161.809565]  arm64_serror_panic+0x70/0x80
+<4>[  161.809572]  do_serror+0x34/0x74
+<4>[  161.809579]  el1h_64_error_handler+0x38/0x60
+<4>[  161.809588]  el1h_64_error+0x6c/0x70
+<4>[  161.809595]  msm_dp_ctrl_lane_mapping+0x24/0x140 (P)
+<4>[  161.809602]  msm_dp_ctrl_setup_main_link+0xac/0x2a0
+<4>[  161.809608]  msm_dp_ctrl_link_maintenance+0x58/0xe0
+<4>[  161.809616]  msm_dp_ctrl_handle_sink_request+0x218/0x4dc
+<4>[  161.809623]  msm_dp_bridge_hpd_notify+0x228/0x254
+<4>[  161.809630]  drm_bridge_connector_hpd_notify+0x88/0xe0
+<4>[  161.809641]  drm_bridge_connector_detect+0x5c/0xb0
+<4>[  161.809650]  detect_connector_status+0x48/0x5c
+<4>[  161.809661]  drm_helper_probe_single_connector_modes+0x54c/0x654
+<4>[  161.809671]  drm_mode_getconnector+0x2cc/0x4a4
+<4>[  161.809685]  drm_ioctl_kernel+0xc0/0x130
+<4>[  161.809693]  drm_ioctl+0x1fc/0x4b4
+<4>[  161.809701]  __arm64_sys_ioctl+0xa4/0x100
+<4>[  161.809710]  invoke_syscall.constprop.0+0x40/0x108
+<4>[  161.809718]  el0_svc_common.constprop.0+0xb8/0xd8
+<4>[  161.809724]  do_el0_svc+0x1c/0x28
+<4>[  161.809729]  el0_svc+0x38/0x1d0
+<4>[  161.809736]  el0t_64_sync_handler+0xa0/0xe4
+<4>[  161.809743]  el0t_64_sync+0x198/0x19c
+<2>[  161.809755] SMP: stopping secondary CPUs
+<0>[  162.010250] Kernel Offset: 0x1fceb7880000 from 0xffff800080000000
+<0>[  162.010255] PHYS_OFFSET: 0xfff1000080000000
+<0>[  162.010257] CPU features: 0x0,00000000,09340020,00100002,0800821b
+<0>[  162.010262] Memory Limit: none

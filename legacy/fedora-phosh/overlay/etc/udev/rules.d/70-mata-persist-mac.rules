@@ -1,0 +1,6 @@
+# Essential PH-1: give wlan0 (WCN3990 Wi-Fi) and hci0 (WCN3990 Bluetooth) their
+# factory addresses from the persist partition.
+ACTION=="add", SUBSYSTEM=="net", KERNEL=="wlan0", RUN+="/usr/local/sbin/mata-persist-mac %k"
+# Bluetooth: outside the udev worker (btmgmt waits for the controller, which
+# blocks while udev is still processing it); bluetoothd picks the address up.
+ACTION=="add", SUBSYSTEM=="bluetooth", KERNEL=="hci[0-9]*", ENV{DEVTYPE}=="host", RUN+="/usr/bin/systemd-run --no-block --collect --unit=mata-persist-mac-%k /usr/local/sbin/mata-persist-mac %k"

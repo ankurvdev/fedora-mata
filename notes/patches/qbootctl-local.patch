@@ -1,0 +1,14 @@
+diff --git a/bootctrl_impl.c b/bootctrl_impl.c
+index 5586f72..a00edd9 100644
+--- a/bootctrl_impl.c
++++ b/bootctrl_impl.c
+@@ -488,7 +488,8 @@ static int boot_ctl_set_active_slot_for_partitions(struct gpt_disk *disk,
+ 		snprintf(buf + rc, GPT_PTN_PATH_MAX - rc, "/%s", slotA);
+ 		LOGD("Checking for partition %s\n", buf);
+ 		if (stat(buf, &st)) {
+-			if (!strcmp(slotA, "boot_a") || !strcmp(slotA, "dtbo_a")) {
++			/* dtbo only exists on devices launched with Android 9+ (not MSM8998) */
++			if (!strcmp(slotA, "boot_a")) {
+ 				fprintf(stderr, "Couldn't find required partition %s\n", slotA);
+ 				return -1;
+ 			}

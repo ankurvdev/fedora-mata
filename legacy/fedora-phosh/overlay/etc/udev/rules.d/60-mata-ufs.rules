@@ -1,0 +1,4 @@
+# Essential PH-1: keep the UFS device well-known LUN out of runtime suspend.
+# Its runtime resume failed under write load (host reset failed, root went
+# read-only). The initramfs sets this too; this rule covers re-adds.
+ACTION=="add|change", SUBSYSTEM=="scsi", KERNEL=="*:49488", ATTR{power/control}="on"

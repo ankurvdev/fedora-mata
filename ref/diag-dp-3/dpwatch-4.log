@@ -1,0 +1,579 @@
+[102.27] hpd= dp=disconnected usb=9
+[  102.205156] AMS DFP_TO_UFP_ENTER_MODE start
+[  102.205160] PD TX, header: 0x1caf
+[  102.206504] PD TX complete, status: 0
+[  102.209207] PD RX, header: 0x138f [1]
+[  102.209212] Rx VDM cmd 0xff01a144 type 1 cmd 4 len 1
+[  102.209217] AMS DFP_TO_UFP_ENTER_MODE finished
+[  102.209302] AMS STRUCTURED_VDMS start
+[  102.209304] PD TX, header: 0x2eaf
+[  102.210783] PD TX complete, status: 0
+[  102.213732] PD RX, header: 0x258f [1]
+[  102.213736] Rx VDM cmd 0xff01a150 type 1 cmd 16 len 2
+[  102.213741] AMS STRUCTURED_VDMS finished
+[  102.213802] AMS STRUCTURED_VDMS start
+[  102.213804] PD TX, header: 0x20af
+[  102.215258] PD TX complete, status: 0
+[  102.218254] PD RX, header: 0x178f [1]
+[  102.218256] Rx VDM cmd 0xff01a151 type 1 cmd 17 len 1
+[  102.218258] AMS STRUCTURED_VDMS finished
+[103.32] hpd= dp=disconnected usb=8
+[  279.768193] VBUS off
+[  279.768197] state change SNK_READY -> SNK_UNATTACHED [rev3 NONE_AMS]
+[  279.768200] VBUS VSAFE0V
+[  279.768219] CC1: 0 -> 0, CC2: 5 -> 5 [state SNK_UNATTACHED, polarity 1, connected]
+[  279.768222] state change SNK_UNATTACHED -> SNK_ATTACH_WAIT [rev3 NONE_AMS]
+[  279.768225] pending state change SNK_ATTACH_WAIT -> SNK_DEBOUNCED @ 200 ms [rev3 NONE_AMS]
+[  279.768476] VBUS off
+[  279.768477] VBUS VSAFE0V
+[  279.768486] CC1: 0 -> 0, CC2: 5 -> 0 [state SNK_ATTACH_WAIT, polarity 1, disconnected]
+[  279.768489] state change SNK_ATTACH_WAIT -> SNK_ATTACH_WAIT [rev3 NONE_AMS]
+[  279.768490] pending state change SNK_ATTACH_WAIT -> SNK_UNATTACHED @ 20 ms [rev3 NONE_AMS]
+[  279.787410] VBUS off
+[  279.787429] VBUS VSAFE0V
+[  279.787441] CC1: 0 -> 0, CC2: 0 -> 0 [state SNK_ATTACH_WAIT, polarity 1, disconnected]
+[  279.788581] state change SNK_ATTACH_WAIT -> SNK_UNATTACHED [delayed 20 ms]
+[  279.788584] vdm discovery state changed: VDM_DISCOVERY_COMPLETE -> VDM_DISCOVERY_UNKNOWN
+[  279.799991] Start toggling
+[  279.825304] CC1: 0 -> 0, CC2: 0 -> 0 [state TOGGLING, polarity 0, disconnected]
+[281.35] hpd= dp=disconnected usb=0
+[  285.586897] VBUS off
+[  285.586902] VBUS VSAFE0V
+[  285.586912] CC1: 0 -> 0, CC2: 0 -> 0 [state TOGGLING, polarity 0, disconnected]
+[  285.642632] VBUS on
+[  285.642650] CC1: 0 -> 0, CC2: 0 -> 5 [state TOGGLING, polarity 0, connected]
+[  285.642654] state change TOGGLING -> SNK_ATTACH_WAIT [rev3 NONE_AMS]
+[  285.642657] pending state change SNK_ATTACH_WAIT -> SNK_DEBOUNCED @ 200 ms [rev3 NONE_AMS]
+[  285.842936] state change SNK_ATTACH_WAIT -> SNK_DEBOUNCED [delayed 200 ms]
+[  285.842940] state change SNK_DEBOUNCED -> SNK_ATTACHED [rev3 NONE_AMS]
+[  285.842942] polarity 1
+[  285.842944] Requesting mux state 1, usb-role 2, orientation 2
+[  285.843035] state change SNK_ATTACHED -> SNK_STARTUP [rev3 NONE_AMS]
+[  285.843043] state change SNK_STARTUP -> SNK_DISCOVERY [rev3 NONE_AMS]
+[  285.843045] Setting voltage/current limit 5000 mV 3000 mA
+[  285.843047] vbus=0 charge:=1
+[  285.843049] state change SNK_DISCOVERY -> SNK_WAIT_CAPABILITIES [rev3 NONE_AMS]
+[  285.843059] pending state change SNK_WAIT_CAPABILITIES -> HARD_RESET_SEND @ 310 ms [rev3 NONE_AMS]
+[  285.927679] PD RX, header: 0x53a1 [1]
+[  285.927685]  PDO 0: type 0, 5000 mV, 3000 mA [RUDE]
+[  285.927687]  PDO 1: type 0, 9000 mV, 3000 mA []
+[  285.927689]  PDO 2: type 0, 12000 mV, 3000 mA []
+[  285.927691]  PDO 3: type 0, 15000 mV, 3000 mA []
+[  285.927693]  PDO 4: type 0, 20000 mV, 3000 mA []
+[  285.927968] state change SNK_WAIT_CAPABILITIES -> SNK_NEGOTIATE_CAPABILITIES [rev3 POWER_NEGOTIATION]
+[  285.927980] Setting usb_comm capable true
+[  285.927997] cc=0 cc1=0 cc2=5 vbus=0 vconn=sink polarity=1
+[  285.927998] Requesting PDO 0: 5000 mV, 3000 mA
+[  285.928000] PD TX, header: 0x1082
+[  285.929324] PD TX complete, status: 0
+[  285.929365] pending state change SNK_NEGOTIATE_CAPABILITIES -> HARD_RESET_SEND @ 60 ms [rev3 POWER_NEGOTIATION]
+[  285.931764] PD RX, header: 0x5a3 [1]
+[  285.931773] state change SNK_NEGOTIATE_CAPABILITIES -> SNK_TRANSITION_SINK [rev3 POWER_NEGOTIATION]
+[  286.066255] PD RX, header: 0x7a6 [1]
+[  286.066286] Setting voltage/current limit 5000 mV 3000 mA
+[  286.066332] state change SNK_TRANSITION_SINK -> SNK_READY [rev3 POWER_NEGOTIATION]
+[  286.066579] AMS POWER_NEGOTIATION finished
+[  286.066587] tcpm_vdm_discovery_work state [VDM_DISCOVERY_UNKNOWN]
+[  286.066590] AMS DISCOVER_IDENTITY start
+[  286.066599] PD TX, header: 0x128f
+[  286.068061] PD TX complete, status: 0
+[  286.071671] PD RX, header: 0x59af [1]
+[  286.071675] Rx VDM cmd 0xff00a841 type 1 cmd 1 len 5
+[  286.071678] AMS DISCOVER_IDENTITY finished
+[  286.071680] vdm discovery state changed: VDM_DISCOVERY_UNKNOWN -> VDM_DISCOVERY_PARTNER_IDENT
+[  286.071706] Identity: 03f0:05b6.0102
+[  286.071709] AMS DISCOVER_SVIDS start
+[  286.071711] PD TX, header: 0x148f
+[  286.073126] PD TX complete, status: 0
+[  286.076449] PD RX, header: 0x3baf [1]
+[  286.076453] Rx VDM cmd 0xff00a842 type 1 cmd 2 len 3
+[  286.076456] AMS DISCOVER_SVIDS finished
+[  286.076457] SVID 1: 0x8087
+[  286.076458] SVID 2: 0x3f0
+[  286.076459] SVID 3: 0xff01
+[  286.076460] vdm discovery state changed: VDM_DISCOVERY_PARTNER_IDENT -> VDM_DISCOVERY_PARTNER_SVIDS
+[  286.076463] AMS DISCOVER_MODES start
+[  286.076465] PD TX, header: 0x168f
+[  286.077838] PD TX complete, status: 0
+[  286.080786] PD RX, header: 0x1daf [1]
+[  286.080788] Rx VDM cmd 0x8087a883 type 2 cmd 3 len 1
+[  286.080796] AMS DISCOVER_MODES finished
+[  286.080798] Skip SVID 0x8087 (failed to discover mode)
+[  286.080799] vdm discovery state changed: VDM_DISCOVERY_PARTNER_SVIDS -> VDM_DISCOVERY_PARTNER_MODES
+[  286.080806] AMS DISCOVER_MODES start
+[  286.080807] PD TX, header: 0x188f
+[  286.082185] PD TX complete, status: 0
+[  286.084736] PD RX, header: 0x1faf [1]
+[  286.084752] Rx VDM cmd 0x3f0a883 type 2 cmd 3 len 1
+[  286.084759] AMS DISCOVER_MODES finished
+[  286.084761] Skip SVID 0x03f0 (failed to discover mode)
+[  286.084776] AMS DISCOVER_MODES start
+[  286.084777] PD TX, header: 0x1a8f
+[  286.086211] PD TX complete, status: 0
+[  286.088783] PD RX, header: 0x11af [1]
+[  286.088791] Rx VDM cmd 0xff01a883 type 2 cmd 3 len 1
+[  286.088794] AMS DISCOVER_MODES finished
+[  286.088796] Skip SVID 0xff01 (failed to discover mode)
+[  286.088803] vdm discovery state changed: VDM_DISCOVERY_PARTNER_MODES -> VDM_DISCOVERY_COMPLETE
+[  286.488843] VBUS on
+[  286.488865] CC1: 0 -> 0, CC2: 5 -> 4 [state SNK_READY, polarity 1, connected]
+[  286.495641] PD RX, header: 0x3a8 [1]
+[  286.495664] PD TX, header: 0x1c84
+[  286.497049] PD TX complete, status: 0
+[  286.497312] AMS GET_SINK_CAPABILITIES finished
+[  286.497344] tcpm_vdm_discovery_work state [VDM_DISCOVERY_COMPLETE]
+[  286.525282] PD RX, header: 0x5a9 [1]
+[  286.525287] state change SNK_READY -> DR_SWAP_ACCEPT [rev3 DATA_ROLE_SWAP]
+[  286.525292] PD TX, header: 0xe83
+[  286.526574] PD TX complete, status: 0
+[  286.526759] state change DR_SWAP_ACCEPT -> DR_SWAP_CHANGE_DR [rev3 DATA_ROLE_SWAP]
+[  286.526781] Requesting mux state 1, usb-role 1, orientation 2
+[  286.527315] vdm discovery state changed: VDM_DISCOVERY_COMPLETE -> VDM_DISCOVERY_UNKNOWN
+[  286.527317] AMS DATA_ROLE_SWAP finished
+[  286.527322] state change DR_SWAP_CHANGE_DR -> SNK_READY [rev3 NONE_AMS]
+[  286.527348] tcpm_vdm_discovery_work state [VDM_DISCOVERY_UNKNOWN]
+[  286.527357] AMS DISCOVER_IDENTITY start
+[  286.527358] Sink TX No Go
+[  286.555252] PD RX, header: 0x796 [1]
+[  286.555270] Invalid PDP values, Min PDP:10, Op PDP:0, Max PDP:15
+[  286.555277] PD TX, header: 0xb0
+[  286.556632] PD TX complete, status: 0
+[  286.556790] AMS GETTING_SINK_EXTENDED_CAPABILITIES finished
+[  286.556880] tcpm_vdm_discovery_work state [VDM_DISCOVERY_UNKNOWN]
+[  286.556885] AMS DISCOVER_IDENTITY start
+[  286.556886] Sink TX No Go
+[  286.576123] VBUS on
+[  286.576163] CC1: 0 -> 0, CC2: 4 -> 5 [state SNK_READY, polarity 1, connected]
+[  286.657010] tcpm_vdm_discovery_work state [VDM_DISCOVERY_UNKNOWN]
+[  286.657039] AMS DISCOVER_IDENTITY start
+[  286.657041] PD TX, header: 0x12af
+[  286.658795] PD TX complete, status: 0
+[  286.662045] PD RX, header: 0x598f [1]
+[  286.662049] Rx VDM cmd 0xff00a041 type 1 cmd 1 len 5
+[  286.662053] AMS DISCOVER_IDENTITY finished
+[  286.662054] vdm discovery state changed: VDM_DISCOVERY_UNKNOWN -> VDM_DISCOVERY_PARTNER_IDENT
+[  286.662201] Identity: 03f0:05b6.0102
+[  286.662218] AMS DISCOVER_SVIDS start
+[  286.662220] PD TX, header: 0x14af
+[  286.663549] PD TX complete, status: 0
+[  286.667091] PD RX, header: 0x3b8f [1]
+[  286.667110] Rx VDM cmd 0xff00a042 type 1 cmd 2 len 3
+[  286.667114] AMS DISCOVER_SVIDS finished
+[  286.667115] SVID 1: 0x8087
+[  286.667116] SVID 2: 0x3f0
+[  286.667120] SVID 3: 0xff01
+[  286.667121] vdm discovery state changed: VDM_DISCOVERY_PARTNER_IDENT -> VDM_DISCOVERY_PARTNER_SVIDS
+[  286.667127] AMS DISCOVER_MODES start
+[  286.667129] PD TX, header: 0x16af
+[  286.668532] PD TX complete, status: 0
+[  286.671628] PD RX, header: 0x2d8f [1]
+[  286.671643] Rx VDM cmd 0x8087a043 type 1 cmd 3 len 2
+[  286.671647] AMS DISCOVER_MODES finished
+[  286.671648]  Alternate mode 0: SVID 0x8087, VDO 1: 0x00000001
+[  286.671650] vdm discovery state changed: VDM_DISCOVERY_PARTNER_SVIDS -> VDM_DISCOVERY_PARTNER_MODES
+[  286.671656] AMS DISCOVER_MODES start
+[  286.671657] PD TX, header: 0x18af
+[  286.673080] PD TX complete, status: 0
+[  286.676211] PD RX, header: 0x2f8f [1]
+[  286.676221] Rx VDM cmd 0x3f0a043 type 1 cmd 3 len 2
+[  286.676224] AMS DISCOVER_MODES finished
+[  286.676225]  Alternate mode 1: SVID 0x03f0, VDO 1: 0x60000000
+[  286.676233] AMS DISCOVER_MODES start
+[  286.676234] PD TX, header: 0x1aaf
+[  286.678157] PD TX complete, status: 0
+[  286.680874] PD RX, header: 0x218f [1]
+[  286.680877] Rx VDM cmd 0xff01a043 type 1 cmd 3 len 2
+[  286.680879] AMS DISCOVER_MODES finished
+[  286.680880]  Alternate mode 2: SVID 0xff01, VDO 1: 0x001c0045
+[  286.681454] vdm discovery state changed: VDM_DISCOVERY_PARTNER_MODES -> VDM_DISCOVERY_COMPLETE
+[  286.681510] AMS DFP_TO_UFP_ENTER_MODE start
+[  286.681511] PD TX, header: 0x1caf
+[  286.683072] PD TX complete, status: 0
+[  286.685708] PD RX, header: 0x138f [1]
+[  286.685716] Rx VDM cmd 0xff01a144 type 1 cmd 4 len 1
+[  286.685732] AMS DFP_TO_UFP_ENTER_MODE finished
+[  286.686391] AMS STRUCTURED_VDMS start
+[  286.686396] PD TX, header: 0x2eaf
+[  286.688000] PD TX complete, status: 0
+[  286.691206] PD RX, header: 0x258f [1]
+[  286.691214] Rx VDM cmd 0xff01a150 type 1 cmd 16 len 2
+[  286.691223] AMS STRUCTURED_VDMS finished
+[  286.691375] AMS STRUCTURED_VDMS start
+[  286.691377] PD TX, header: 0x20af
+[  286.692849] PD TX complete, status: 0
+[  286.696203] PD RX, header: 0x178f [1]
+[  286.696210] Rx VDM cmd 0xff01a151 type 1 cmd 17 len 1
+[  286.696224] AMS STRUCTURED_VDMS finished
+[  288.223193] VBUS off
+[  288.223196] state change SNK_READY -> SNK_UNATTACHED [rev3 NONE_AMS]
+[  288.223199] VBUS VSAFE0V
+[  288.223218] CC1: 0 -> 0, CC2: 5 -> 5 [state SNK_UNATTACHED, polarity 1, connected]
+[  288.223221] state change SNK_UNATTACHED -> SNK_ATTACH_WAIT [rev3 NONE_AMS]
+[  288.223224] pending state change SNK_ATTACH_WAIT -> SNK_DEBOUNCED @ 200 ms [rev3 NONE_AMS]
+[  288.223961] VBUS off
+[  288.223963] VBUS VSAFE0V
+[  288.223972] CC1: 0 -> 0, CC2: 5 -> 0 [state SNK_ATTACH_WAIT, polarity 1, disconnected]
+[  288.223974] state change SNK_ATTACH_WAIT -> SNK_ATTACH_WAIT [rev3 NONE_AMS]
+[  288.223976] pending state change SNK_ATTACH_WAIT -> SNK_UNATTACHED @ 20 ms [rev3 NONE_AMS]
+[  288.242546] VBUS off
+[  288.242550] VBUS VSAFE0V
+[  288.242559] CC1: 0 -> 0, CC2: 0 -> 0 [state SNK_ATTACH_WAIT, polarity 1, disconnected]
+[  288.244079] state change SNK_ATTACH_WAIT -> SNK_UNATTACHED [delayed 20 ms]
+[  288.244082] vdm discovery state changed: VDM_DISCOVERY_COMPLETE -> VDM_DISCOVERY_UNKNOWN
+[  288.252773] Start toggling
+[  288.273491] CC1: 0 -> 0, CC2: 0 -> 0 [state TOGGLING, polarity 0, disconnected]
+[  288.847378] VBUS off
+[  288.847383] VBUS VSAFE0V
+[  288.847394] CC1: 0 -> 0, CC2: 0 -> 0 [state TOGGLING, polarity 0, disconnected]
+[  288.904373] VBUS on
+[  288.904391] CC1: 0 -> 0, CC2: 0 -> 5 [state TOGGLING, polarity 0, connected]
+[  288.904394] state change TOGGLING -> SNK_ATTACH_WAIT [rev3 NONE_AMS]
+[  288.904397] pending state change SNK_ATTACH_WAIT -> SNK_DEBOUNCED @ 200 ms [rev3 NONE_AMS]
+[  289.104421] state change SNK_ATTACH_WAIT -> SNK_DEBOUNCED [delayed 200 ms]
+[  289.104426] state change SNK_DEBOUNCED -> SNK_ATTACHED [rev3 NONE_AMS]
+[  289.104429] polarity 1
+[  289.104430] Requesting mux state 1, usb-role 2, orientation 2
+[  289.104517] state change SNK_ATTACHED -> SNK_STARTUP [rev3 NONE_AMS]
+[  289.104527] state change SNK_STARTUP -> SNK_DISCOVERY [rev3 NONE_AMS]
+[  289.104529] Setting voltage/current limit 5000 mV 3000 mA
+[  289.104532] vbus=0 charge:=1
+[  289.104534] state change SNK_DISCOVERY -> SNK_WAIT_CAPABILITIES [rev3 NONE_AMS]
+[  289.104544] pending state change SNK_WAIT_CAPABILITIES -> HARD_RESET_SEND @ 310 ms [rev3 NONE_AMS]
+[  289.192604] PD RX, header: 0x53a1 [1]
+[  289.192609]  PDO 0: type 0, 5000 mV, 3000 mA [RUDE]
+[  289.192611]  PDO 1: type 0, 9000 mV, 3000 mA []
+[  289.192612]  PDO 2: type 0, 12000 mV, 3000 mA []
+[  289.192614]  PDO 3: type 0, 15000 mV, 3000 mA []
+[  289.192615]  PDO 4: type 0, 20000 mV, 3000 mA []
+[  289.196177] state change SNK_WAIT_CAPABILITIES -> SNK_NEGOTIATE_CAPABILITIES [rev3 POWER_NEGOTIATION]
+[  289.196183] Setting usb_comm capable true
+[  289.196191] cc=0 cc1=0 cc2=5 vbus=0 vconn=sink polarity=1
+[  289.196193] Requesting PDO 0: 5000 mV, 3000 mA
+[  289.196195] PD TX, header: 0x1082
+[  289.197595] PD TX complete, status: 0
+[  289.197975] pending state change SNK_NEGOTIATE_CAPABILITIES -> HARD_RESET_SEND @ 60 ms [rev3 POWER_NEGOTIATION]
+[  289.200082] PD RX, header: 0x5a3 [1]
+[  289.200086] state change SNK_NEGOTIATE_CAPABILITIES -> SNK_TRANSITION_SINK [rev3 POWER_NEGOTIATION]
+[  289.336282] PD RX, header: 0x7a6 [1]
+[  289.336293] Setting voltage/current limit 5000 mV 3000 mA
+[  289.336302] state change SNK_TRANSITION_SINK -> SNK_READY [rev3 POWER_NEGOTIATION]
+[  289.336432] AMS POWER_NEGOTIATION finished
+[  289.336434] tcpm_vdm_discovery_work state [VDM_DISCOVERY_UNKNOWN]
+[  289.336437] AMS DISCOVER_IDENTITY start
+[  289.336439] PD TX, header: 0x128f
+[  289.337826] PD TX complete, status: 0
+[  289.341859] PD RX, header: 0x59af [1]
+[  289.341863] Rx VDM cmd 0xff00a841 type 1 cmd 1 len 5
+[  289.341867] AMS DISCOVER_IDENTITY finished
+[  289.341868] vdm discovery state changed: VDM_DISCOVERY_UNKNOWN -> VDM_DISCOVERY_PARTNER_IDENT
+[  289.341949] Identity: 03f0:05b6.0102
+[  289.341957] AMS DISCOVER_SVIDS start
+[  289.341959] PD TX, header: 0x148f
+[  289.343387] PD TX complete, status: 0
+[  289.346804] PD RX, header: 0x3baf [1]
+[  289.346807] Rx VDM cmd 0xff00a842 type 1 cmd 2 len 3
+[  289.346809] AMS DISCOVER_SVIDS finished
+[  289.346819] SVID 1: 0x8087
+[  289.346820] SVID 2: 0x3f0
+[  289.346821] SVID 3: 0xff01
+[  289.346822] vdm discovery state changed: VDM_DISCOVERY_PARTNER_IDENT -> VDM_DISCOVERY_PARTNER_SVIDS
+[  289.346824] AMS DISCOVER_MODES start
+[  289.346825] PD TX, header: 0x168f
+[  289.348326] PD TX complete, status: 0
+[  289.351247] PD RX, header: 0x1daf [1]
+[  289.351250] Rx VDM cmd 0x8087a883 type 2 cmd 3 len 1
+[  289.351253] AMS DISCOVER_MODES finished
+[  289.351254] Skip SVID 0x8087 (failed to discover mode)
+[  289.351255] vdm discovery state changed: VDM_DISCOVERY_PARTNER_SVIDS -> VDM_DISCOVERY_PARTNER_MODES
+[  289.351258] AMS DISCOVER_MODES start
+[  289.351259] PD TX, header: 0x188f
+[  289.352694] PD TX complete, status: 0
+[  289.355818] PD RX, header: 0x1faf [1]
+[  289.355821] Rx VDM cmd 0x3f0a883 type 2 cmd 3 len 1
+[  289.355823] AMS DISCOVER_MODES finished
+[  289.355824] Skip SVID 0x03f0 (failed to discover mode)
+[  289.355827] AMS DISCOVER_MODES start
+[  289.355828] PD TX, header: 0x1a8f
+[  289.357281] PD TX complete, status: 0
+[  289.359874] PD RX, header: 0x11af [1]
+[  289.359888] Rx VDM cmd 0xff01a883 type 2 cmd 3 len 1
+[  289.359891] AMS DISCOVER_MODES finished
+[  289.359892] Skip SVID 0xff01 (failed to discover mode)
+[  289.359893] vdm discovery state changed: VDM_DISCOVERY_PARTNER_MODES -> VDM_DISCOVERY_COMPLETE
+[  289.759728] VBUS on
+[  289.759752] CC1: 0 -> 0, CC2: 5 -> 4 [state SNK_READY, polarity 1, connected]
+[  289.764887] PD RX, header: 0x3a8 [1]
+[  289.764892] PD TX, header: 0x1c84
+[  289.766229] PD TX complete, status: 0
+[  289.766567] AMS GET_SINK_CAPABILITIES finished
+[  289.766586] tcpm_vdm_discovery_work state [VDM_DISCOVERY_COMPLETE]
+[  289.795426] PD RX, header: 0x5a9 [1]
+[  289.795447] state change SNK_READY -> DR_SWAP_ACCEPT [rev3 DATA_ROLE_SWAP]
+[  289.795455] PD TX, header: 0xe83
+[  289.796682] PD TX complete, status: 0
+[  289.797102] state change DR_SWAP_ACCEPT -> DR_SWAP_CHANGE_DR [rev3 DATA_ROLE_SWAP]
+[  289.797124] Requesting mux state 1, usb-role 1, orientation 2
+[  289.797381] vdm discovery state changed: VDM_DISCOVERY_COMPLETE -> VDM_DISCOVERY_UNKNOWN
+[  289.797383] AMS DATA_ROLE_SWAP finished
+[  289.797384] state change DR_SWAP_CHANGE_DR -> SNK_READY [rev3 NONE_AMS]
+[  289.797391] tcpm_vdm_discovery_work state [VDM_DISCOVERY_UNKNOWN]
+[  289.797398] AMS DISCOVER_IDENTITY start
+[  289.797403] Sink TX No Go
+[  289.825275] PD RX, header: 0x796 [1]
+[  289.825281] Invalid PDP values, Min PDP:10, Op PDP:0, Max PDP:15
+[  289.825283] PD TX, header: 0xb0
+[  289.826607] PD TX complete, status: 0
+[  289.827232] AMS GETTING_SINK_EXTENDED_CAPABILITIES finished
+[  289.827348] tcpm_vdm_discovery_work state [VDM_DISCOVERY_UNKNOWN]
+[  289.827365] AMS DISCOVER_IDENTITY start
+[  289.827366] Sink TX No Go
+[  289.846715] VBUS on
+[  289.846751] CC1: 0 -> 0, CC2: 4 -> 5 [state SNK_READY, polarity 1, connected]
+[  289.927637] tcpm_vdm_discovery_work state [VDM_DISCOVERY_UNKNOWN]
+[  289.927655] AMS DISCOVER_IDENTITY start
+[  289.927657] PD TX, header: 0x12af
+[  289.929289] PD TX complete, status: 0
+[  289.933164] PD RX, header: 0x598f [1]
+[  289.933173] Rx VDM cmd 0xff00a041 type 1 cmd 1 len 5
+[  289.933180] AMS DISCOVER_IDENTITY finished
+[  289.933182] vdm discovery state changed: VDM_DISCOVERY_UNKNOWN -> VDM_DISCOVERY_PARTNER_IDENT
+[  289.933292] Identity: 03f0:05b6.0102
+[  289.933307] AMS DISCOVER_SVIDS start
+[  289.933308] PD TX, header: 0x14af
+[  289.934811] PD TX complete, status: 0
+[  289.938039] PD RX, header: 0x3b8f [1]
+[  289.938042] Rx VDM cmd 0xff00a042 type 1 cmd 2 len 3
+[  289.938045] AMS DISCOVER_SVIDS finished
+[  289.938046] SVID 1: 0x8087
+[  289.938047] SVID 2: 0x3f0
+[  289.938048] SVID 3: 0xff01
+[  289.938049] vdm discovery state changed: VDM_DISCOVERY_PARTNER_IDENT -> VDM_DISCOVERY_PARTNER_SVIDS
+[  289.938052] AMS DISCOVER_MODES start
+[  289.938053] PD TX, header: 0x16af
+[  289.939387] PD TX complete, status: 0
+[  289.943299] PD RX, header: 0x2d8f [1]
+[  289.943302] Rx VDM cmd 0x8087a043 type 1 cmd 3 len 2
+[  289.943305] AMS DISCOVER_MODES finished
+[  289.943306]  Alternate mode 0: SVID 0x8087, VDO 1: 0x00000001
+[  289.943308] vdm discovery state changed: VDM_DISCOVERY_PARTNER_SVIDS -> VDM_DISCOVERY_PARTNER_MODES
+[  289.943311] AMS DISCOVER_MODES start
+[  289.943312] PD TX, header: 0x18af
+[  289.944645] PD TX complete, status: 0
+[  289.948049] PD RX, header: 0x2f8f [1]
+[  289.948052] Rx VDM cmd 0x3f0a043 type 1 cmd 3 len 2
+[  289.948054] AMS DISCOVER_MODES finished
+[  289.948055]  Alternate mode 1: SVID 0x03f0, VDO 1: 0x60000000
+[  289.948058] AMS DISCOVER_MODES start
+[  289.948060] PD TX, header: 0x1aaf
+[  289.949472] PD TX complete, status: 0
+[  289.952505] PD RX, header: 0x218f [1]
+[  289.952508] Rx VDM cmd 0xff01a043 type 1 cmd 3 len 2
+[  289.952511] AMS DISCOVER_MODES finished
+[  289.952512]  Alternate mode 2: SVID 0xff01, VDO 1: 0x001c0045
+[  289.952735] vdm discovery state changed: VDM_DISCOVERY_PARTNER_MODES -> VDM_DISCOVERY_COMPLETE
+[  289.952752] AMS DFP_TO_UFP_ENTER_MODE start
+[  289.952753] PD TX, header: 0x1caf
+[  289.954234] PD TX complete, status: 0
+[  289.956868] PD RX, header: 0x138f [1]
+[  289.956871] Rx VDM cmd 0xff01a144 type 1 cmd 4 len 1
+[  289.956875] AMS DFP_TO_UFP_ENTER_MODE finished
+[  289.956936] AMS STRUCTURED_VDMS start
+[  289.956938] PD TX, header: 0x2eaf
+[  289.958561] PD TX complete, status: 0
+[  289.962345] PD RX, header: 0x258f [1]
+[  289.962349] Rx VDM cmd 0xff01a150 type 1 cmd 16 len 2
+[  289.962352] AMS STRUCTURED_VDMS finished
+[  289.962433] AMS STRUCTURED_VDMS start
+[  289.962435] PD TX, header: 0x20af
+[  289.963958] PD TX complete, status: 0
+[  289.967342] PD RX, header: 0x178f [1]
+[  289.967346] Rx VDM cmd 0xff01a151 type 1 cmd 17 len 1
+[  289.967351] AMS STRUCTURED_VDMS finished
+[  290.054972] VBUS off
+[  290.054974] state change SNK_READY -> SNK_UNATTACHED [rev3 NONE_AMS]
+[  290.054977] VBUS VSAFE0V
+[  290.054995] CC1: 0 -> 0, CC2: 5 -> 5 [state SNK_UNATTACHED, polarity 1, connected]
+[  290.054998] state change SNK_UNATTACHED -> SNK_ATTACH_WAIT [rev3 NONE_AMS]
+[  290.055009] pending state change SNK_ATTACH_WAIT -> SNK_DEBOUNCED @ 200 ms [rev3 NONE_AMS]
+[  290.056127] VBUS off
+[  290.056128] VBUS VSAFE0V
+[  290.056136] CC1: 0 -> 0, CC2: 5 -> 0 [state SNK_ATTACH_WAIT, polarity 1, disconnected]
+[  290.056139] state change SNK_ATTACH_WAIT -> SNK_ATTACH_WAIT [rev3 NONE_AMS]
+[  290.056141] pending state change SNK_ATTACH_WAIT -> SNK_UNATTACHED @ 20 ms [rev3 NONE_AMS]
+[  290.074780] VBUS off
+[  290.074782] VBUS VSAFE0V
+[  290.074791] CC1: 0 -> 0, CC2: 0 -> 0 [state SNK_ATTACH_WAIT, polarity 1, disconnected]
+[  290.076169] state change SNK_ATTACH_WAIT -> SNK_UNATTACHED [delayed 20 ms]
+[  290.076171] vdm discovery state changed: VDM_DISCOVERY_COMPLETE -> VDM_DISCOVERY_UNKNOWN
+[  290.082197] Start toggling
+[  290.105317] CC1: 0 -> 0, CC2: 0 -> 0 [state TOGGLING, polarity 0, disconnected]
+[  290.678697] VBUS off
+[  290.678703] VBUS VSAFE0V
+[  290.678713] CC1: 0 -> 0, CC2: 0 -> 0 [state TOGGLING, polarity 0, disconnected]
+[  290.779487] VBUS on
+[  290.779505] CC1: 0 -> 0, CC2: 0 -> 5 [state TOGGLING, polarity 0, connected]
+[  290.779507] state change TOGGLING -> SNK_ATTACH_WAIT [rev3 NONE_AMS]
+[  290.779510] pending state change SNK_ATTACH_WAIT -> SNK_DEBOUNCED @ 200 ms [rev3 NONE_AMS]
+[  290.979985] state change SNK_ATTACH_WAIT -> SNK_DEBOUNCED [delayed 200 ms]
+[  290.979993] state change SNK_DEBOUNCED -> SNK_ATTACHED [rev3 NONE_AMS]
+[  290.979995] polarity 1
+[  290.979997] Requesting mux state 1, usb-role 2, orientation 2
+[  290.980097] state change SNK_ATTACHED -> SNK_STARTUP [rev3 NONE_AMS]
+[  290.980107] state change SNK_STARTUP -> SNK_DISCOVERY [rev3 NONE_AMS]
+[  290.980109] Setting voltage/current limit 5000 mV 3000 mA
+[  290.980112] vbus=0 charge:=1
+[  290.980114] state change SNK_DISCOVERY -> SNK_WAIT_CAPABILITIES [rev3 NONE_AMS]
+[  290.980124] pending state change SNK_WAIT_CAPABILITIES -> HARD_RESET_SEND @ 310 ms [rev3 NONE_AMS]
+[  291.064640] PD RX, header: 0x53a1 [1]
+[  291.064652]  PDO 0: type 0, 5000 mV, 3000 mA [RUDE]
+[  291.064655]  PDO 1: type 0, 9000 mV, 3000 mA []
+[  291.064656]  PDO 2: type 0, 12000 mV, 3000 mA []
+[  291.064658]  PDO 3: type 0, 15000 mV, 3000 mA []
+[  291.064660]  PDO 4: type 0, 20000 mV, 3000 mA []
+[  291.066610] state change SNK_WAIT_CAPABILITIES -> SNK_NEGOTIATE_CAPABILITIES [rev3 POWER_NEGOTIATION]
+[  291.066617] Setting usb_comm capable true
+[  291.066625] cc=0 cc1=0 cc2=5 vbus=0 vconn=sink polarity=1
+[  291.066628] Requesting PDO 0: 5000 mV, 3000 mA
+[  291.066630] PD TX, header: 0x1082
+[  291.068020] PD TX complete, status: 0
+[  291.068343] pending state change SNK_NEGOTIATE_CAPABILITIES -> HARD_RESET_SEND @ 60 ms [rev3 POWER_NEGOTIATION]
+[  291.070850] PD RX, header: 0x5a3 [1]
+[  291.070855] state change SNK_NEGOTIATE_CAPABILITIES -> SNK_TRANSITION_SINK [rev3 POWER_NEGOTIATION]
+[  291.208024] PD RX, header: 0x7a6 [1]
+[  291.208034] Setting voltage/current limit 5000 mV 3000 mA
+[  291.208061] state change SNK_TRANSITION_SINK -> SNK_READY [rev3 POWER_NEGOTIATION]
+[  291.208209] AMS POWER_NEGOTIATION finished
+[  291.208211] tcpm_vdm_discovery_work state [VDM_DISCOVERY_UNKNOWN]
+[  291.208215] AMS DISCOVER_IDENTITY start
+[  291.208217] PD TX, header: 0x128f
+[  291.209638] PD TX complete, status: 0
+[  291.213441] PD RX, header: 0x59af [1]
+[  291.213445] Rx VDM cmd 0xff00a841 type 1 cmd 1 len 5
+[  291.213448] AMS DISCOVER_IDENTITY finished
+[  291.213449] vdm discovery state changed: VDM_DISCOVERY_UNKNOWN -> VDM_DISCOVERY_PARTNER_IDENT
+[  291.213500] Identity: 03f0:05b6.0102
+[  291.213504] AMS DISCOVER_SVIDS start
+[  291.213505] PD TX, header: 0x148f
+[  291.214907] PD TX complete, status: 0
+[  291.218506] PD RX, header: 0x3baf [1]
+[  291.218509] Rx VDM cmd 0xff00a842 type 1 cmd 2 len 3
+[  291.218512] AMS DISCOVER_SVIDS finished
+[  291.218513] SVID 1: 0x8087
+[  291.218514] SVID 2: 0x3f0
+[  291.218515] SVID 3: 0xff01
+[  291.218516] vdm discovery state changed: VDM_DISCOVERY_PARTNER_IDENT -> VDM_DISCOVERY_PARTNER_SVIDS
+[  291.218519] AMS DISCOVER_MODES start
+[  291.218520] PD TX, header: 0x168f
+[  291.219948] PD TX complete, status: 0
+[  291.222959] PD RX, header: 0x1daf [1]
+[  291.222962] Rx VDM cmd 0x8087a883 type 2 cmd 3 len 1
+[  291.222965] AMS DISCOVER_MODES finished
+[  291.222966] Skip SVID 0x8087 (failed to discover mode)
+[  291.222967] vdm discovery state changed: VDM_DISCOVERY_PARTNER_SVIDS -> VDM_DISCOVERY_PARTNER_MODES
+[  291.222973] AMS DISCOVER_MODES start
+[  291.222974] PD TX, header: 0x188f
+[  291.224325] PD TX complete, status: 0
+[  291.227625] PD RX, header: 0x1faf [1]
+[  291.227641] Rx VDM cmd 0x3f0a883 type 2 cmd 3 len 1
+[  291.227646] AMS DISCOVER_MODES finished
+[  291.227648] Skip SVID 0x03f0 (failed to discover mode)
+[  291.227652] AMS DISCOVER_MODES start
+[  291.227655] PD TX, header: 0x1a8f
+[  291.229102] PD TX complete, status: 0
+[  291.231921] PD RX, header: 0x11af [1]
+[  291.231925] Rx VDM cmd 0xff01a883 type 2 cmd 3 len 1
+[  291.231927] AMS DISCOVER_MODES finished
+[  291.231928] Skip SVID 0xff01 (failed to discover mode)
+[  291.231930] vdm discovery state changed: VDM_DISCOVERY_PARTNER_MODES -> VDM_DISCOVERY_COMPLETE
+[  291.631889] VBUS on
+[  291.631917] CC1: 0 -> 0, CC2: 5 -> 4 [state SNK_READY, polarity 1, connected]
+[  291.637086] PD RX, header: 0x3a8 [1]
+[  291.637097] PD TX, header: 0x1c84
+[  291.638682] PD TX complete, status: 0
+[  291.638768] AMS GET_SINK_CAPABILITIES finished
+[  291.638778] tcpm_vdm_discovery_work state [VDM_DISCOVERY_COMPLETE]
+[  291.666966] PD RX, header: 0x5a9 [1]
+[  291.666973] state change SNK_READY -> DR_SWAP_ACCEPT [rev3 DATA_ROLE_SWAP]
+[  291.666983] PD TX, header: 0xe83
+[  291.668274] PD TX complete, status: 0
+[  291.668321] state change DR_SWAP_ACCEPT -> DR_SWAP_CHANGE_DR [rev3 DATA_ROLE_SWAP]
+[  291.668331] Requesting mux state 1, usb-role 1, orientation 2
+[  291.668701] vdm discovery state changed: VDM_DISCOVERY_COMPLETE -> VDM_DISCOVERY_UNKNOWN
+[  291.668702] AMS DATA_ROLE_SWAP finished
+[  291.668703] state change DR_SWAP_CHANGE_DR -> SNK_READY [rev3 NONE_AMS]
+[  291.668719] tcpm_vdm_discovery_work state [VDM_DISCOVERY_UNKNOWN]
+[  291.668728] AMS DISCOVER_IDENTITY start
+[  291.668733] Sink TX No Go
+[  291.696982] PD RX, header: 0x796 [1]
+[  291.696990] Invalid PDP values, Min PDP:10, Op PDP:0, Max PDP:15
+[  291.696998] PD TX, header: 0xb0
+[  291.698363] PD TX complete, status: 0
+[  291.698567] AMS GETTING_SINK_EXTENDED_CAPABILITIES finished
+[  291.698677] tcpm_vdm_discovery_work state [VDM_DISCOVERY_UNKNOWN]
+[  291.698692] AMS DISCOVER_IDENTITY start
+[  291.698693] Sink TX No Go
+[  291.717280] VBUS on
+[  291.717300] CC1: 0 -> 0, CC2: 4 -> 5 [state SNK_READY, polarity 1, connected]
+[  291.798893] tcpm_vdm_discovery_work state [VDM_DISCOVERY_UNKNOWN]
+[  291.798916] AMS DISCOVER_IDENTITY start
+[  291.798918] PD TX, header: 0x12af
+[  291.800525] PD TX complete, status: 0
+[  291.804025] PD RX, header: 0x598f [1]
+[  291.804033] Rx VDM cmd 0xff00a041 type 1 cmd 1 len 5
+[  291.804039] AMS DISCOVER_IDENTITY finished
+[  291.804042] vdm discovery state changed: VDM_DISCOVERY_UNKNOWN -> VDM_DISCOVERY_PARTNER_IDENT
+[  291.804189] Identity: 03f0:05b6.0102
+[  291.804196] AMS DISCOVER_SVIDS start
+[  291.804198] PD TX, header: 0x14af
+[  291.805567] PD TX complete, status: 0
+[  291.808761] PD RX, header: 0x3b8f [1]
+[  291.808779] Rx VDM cmd 0xff00a042 type 1 cmd 2 len 3
+[  291.808783] AMS DISCOVER_SVIDS finished
+[  291.808785] SVID 1: 0x8087
+[  291.808786] SVID 2: 0x3f0
+[  291.808787] SVID 3: 0xff01
+[  291.808788] vdm discovery state changed: VDM_DISCOVERY_PARTNER_IDENT -> VDM_DISCOVERY_PARTNER_SVIDS
+[  291.808792] AMS DISCOVER_MODES start
+[  291.808794] PD TX, header: 0x16af
+[  291.810213] PD TX complete, status: 0
+[  291.813117] PD RX, header: 0x2d8f [1]
+[  291.813122] Rx VDM cmd 0x8087a043 type 1 cmd 3 len 2
+[  291.813126] AMS DISCOVER_MODES finished
+[  291.813128]  Alternate mode 0: SVID 0x8087, VDO 1: 0x00000001
+[  291.813130] vdm discovery state changed: VDM_DISCOVERY_PARTNER_SVIDS -> VDM_DISCOVERY_PARTNER_MODES
+[  291.813134] AMS DISCOVER_MODES start
+[  291.813136] PD TX, header: 0x18af
+[  291.814499] PD TX complete, status: 0
+[  291.817449] PD RX, header: 0x2f8f [1]
+[  291.817454] Rx VDM cmd 0x3f0a043 type 1 cmd 3 len 2
+[  291.817460] AMS DISCOVER_MODES finished
+[  291.817462]  Alternate mode 1: SVID 0x03f0, VDO 1: 0x60000000
+[  291.817467] AMS DISCOVER_MODES start
+[  291.817469] PD TX, header: 0x1aaf
+[  291.818859] PD TX complete, status: 0
+[  291.821962] PD RX, header: 0x218f [1]
+[  291.821966] Rx VDM cmd 0xff01a043 type 1 cmd 3 len 2
+[  291.821971] AMS DISCOVER_MODES finished
+[  291.821972]  Alternate mode 2: SVID 0xff01, VDO 1: 0x001c0045
+[  291.822306] vdm discovery state changed: VDM_DISCOVERY_PARTNER_MODES -> VDM_DISCOVERY_COMPLETE
+[  291.822341] AMS DFP_TO_UFP_ENTER_MODE start
+[  291.822342] PD TX, header: 0x1caf
+[  291.823734] PD TX complete, status: 0
+[  291.826586] PD RX, header: 0x138f [1]
+[  291.826591] Rx VDM cmd 0xff01a144 type 1 cmd 4 len 1
+[  291.826596] AMS DFP_TO_UFP_ENTER_MODE finished
+[  291.826674] AMS STRUCTURED_VDMS start
+[  291.826676] PD TX, header: 0x2eaf
+[  291.828189] PD TX complete, status: 0
+[  291.831493] PD RX, header: 0x258f [1]
+[  291.831497] Rx VDM cmd 0xff01a150 type 1 cmd 16 len 2
+[  291.831501] AMS STRUCTURED_VDMS finished
+[  291.831569] AMS STRUCTURED_VDMS start
+[  291.831570] PD TX, header: 0x20af
+[  291.833025] PD TX complete, status: 0
+[  291.836920] PD RX, header: 0x178f [1]
+[  291.836923] Rx VDM cmd 0xff01a151 type 1 cmd 17 len 1
+[  291.836934] AMS STRUCTURED_VDMS finished
+[293.84] hpd= dp=disconnected usb=2
+[295.69] hpd= dp=disconnected usb=5
+[296.77] hpd= dp=disconnected usb=8

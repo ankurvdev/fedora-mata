@@ -1,0 +1,706 @@
+423.729303 [drm:dsi_host_irq] isr=0x2000700, id=0
+423.729974 msm_dpu c901000.display-controller: [drm:drm_atomic_bridge_chain_check] Found bridge chain ending with bus format 0x0001
+423.730218 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.730365 [drm:dpu_encoder_helper_wait_for_irq] id=35, callback=dpu_encoder_phys_cmd_pp_tx_done_irq, IRQ=[0, 8], pp=0, pending_cnt=0
+423.730435 [drm:dpu_encoder_phys_cmd_disable] id:35 pp:0 state:3
+423.730480 [drm:dpu_encoder_phys_cmd_control_vblank_irq] id:35 pp:0 enable=false/2
+423.730583 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+423.730868 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+423.730901 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+423.730949 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+423.731041 [drm:dsi_intr_ctrl] intr=2000202 enable=1
+423.731305 [drm:dsi_host_irq] isr=0x2000203, id=0
+423.731404 [drm:dsi_cmds2buf_tx] ret=50
+423.731449 [drm:dsi_intr_ctrl] intr=2000200 enable=0
+423.739942 [drm:dpu_encoder_phys_cmd_control_vblank_irq] id:35 pp:0 enable=false/1
+423.752020 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+423.752273 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+423.752309 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+423.752357 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+423.752441 [drm:dsi_intr_ctrl] intr=2000202 enable=1
+423.752666 [drm:dsi_host_irq] isr=0x2000203, id=0
+423.752834 [drm:dsi_cmds2buf_tx] ret=50
+423.752881 [drm:dsi_intr_ctrl] intr=2000200 enable=0
+423.824548 [drm:dsi_mgr_bridge_post_disable] id=0
+423.824603 [drm:dsi_intr_ctrl] intr=2000000 enable=0
+423.848202 [drm:dsi_10nm_pll_save_state] DSI PLL0 outdiv 2 bit_clk_div 1 pix_clk_div 1 pll_mux 1
+423.848319 [drm:msm_dsi_host_power_off] -
+423.848357 [drm:dsi_10nm_phy_disable] 
+423.848385 [drm:dsi_10nm_phy_disable] DSI0 PHY disabled
+423.848417 [drm:dpu_crtc_disable] crtc85
+423.849111 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.850252 msm_dpu c901000.display-controller: [drm:drm_atomic_bridge_chain_check] Found bridge chain ending with bus format 0x0001
+423.851947 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.852049 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.856284 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.856490 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.857607 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.857805 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.859124 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.859316 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.860765 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.860955 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.862138 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.862317 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.863465 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.863642 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.864884 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.865061 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.866196 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.866369 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.866762 [drm:mdss_runtime_suspend] 
+423.870593 [drm:mdss_runtime_resume] 
+423.871480 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.871661 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.873787 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.873987 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.875138 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.875330 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.876725 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.876917 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.878353 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.878543 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.879561 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.879741 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.880712 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.880890 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.881874 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.882051 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.883027 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.883200 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.883557 [drm:mdss_runtime_suspend] 
+423.883802 [drm:mdss_runtime_resume] 
+423.885464 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.885663 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.886048 [drm:mdss_runtime_suspend] 
+423.886597 [drm:mdss_runtime_resume] 
+423.888981 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.889480 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.890395 [drm:mdss_runtime_suspend] 
+423.894367 [drm:mdss_runtime_resume] 
+423.895140 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.895323 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.897698 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.897914 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.898679 [drm:mdss_runtime_suspend] 
+423.898960 [drm:mdss_runtime_resume] 
+423.899716 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.899941 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.900949 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.901126 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.902125 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.902304 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.903287 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.903460 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.903820 [drm:mdss_runtime_suspend] 
+423.904104 [drm:mdss_runtime_resume] 
+423.905444 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.905790 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.906595 [drm:mdss_runtime_suspend] 
+423.906869 [drm:mdss_runtime_resume] 
+423.908559 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.908996 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.909815 [drm:mdss_runtime_suspend] 
+423.910124 [drm:mdss_runtime_resume] 
+423.912029 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.912474 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.913427 [drm:mdss_runtime_suspend] 
+423.913773 [drm:mdss_runtime_resume] 
+423.916059 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.916544 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.917449 [drm:mdss_runtime_suspend] 
+423.921940 [drm:mdss_runtime_resume] 
+423.923008 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.923201 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.924397 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.924591 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.925610 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.925790 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.926925 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.927116 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.928290 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.928482 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.929938 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.930129 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.931143 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.931325 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.932916 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.933116 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.933791 [drm:mdss_runtime_suspend] 
+423.934146 [drm:mdss_runtime_resume] 
+423.935786 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.936022 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.936407 [drm:mdss_runtime_suspend] 
+423.936630 [drm:mdss_runtime_resume] 
+423.937959 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.944799 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.952388 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.958930 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.966194 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.972464 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.979561 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.985748 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.992674 [drm:dpu_kms_wait_flush] [crtc:85] not active
+423.998648 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.005319 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.011113 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.017479 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.023064 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.030647 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.036070 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.042234 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.047439 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.053386 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.058690 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.064572 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.069426 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.075001 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.079645 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.085070 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.089605 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.094896 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.099322 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.104481 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.108778 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.113802 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.117999 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.122964 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.127325 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.131962 [drm:mdss_runtime_suspend] 
+424.139733 [drm:mdss_runtime_resume] 
+424.144638 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.148654 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.153920 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.157807 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.162436 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.166190 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.170734 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.174435 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.178920 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.182557 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.186944 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.190431 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.194712 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.198148 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.202443 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.206043 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.209889 [drm:mdss_runtime_suspend] 
+424.216916 [drm:mdss_runtime_resume] 
+424.220707 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.223952 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.228006 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.231209 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.235284 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.238534 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.242601 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.245843 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.249908 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.253153 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.257553 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.261125 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.265325 [drm:mdss_runtime_suspend] 
+424.272843 [drm:mdss_runtime_resume] 
+424.277764 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.281119 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.285463 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.288784 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.292911 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.296164 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.300494 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.303721 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.307737 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.310995 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.315218 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.318500 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.322665 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.326145 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.329984 [drm:mdss_runtime_suspend] 
+424.337771 [drm:mdss_runtime_resume] 
+424.341660 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.345005 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.349176 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.352513 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.356639 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.359966 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.364275 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.367555 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.371708 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.374968 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.379187 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.382436 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.386487 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.389665 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.393739 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.397122 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.400822 [drm:mdss_runtime_suspend] 
+424.407709 [drm:mdss_runtime_resume] 
+424.411431 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.414601 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.418606 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.421747 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.425693 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.428778 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.433086 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.436193 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.440289 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.443354 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.447210 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.450308 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.454220 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.457280 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.461635 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.464946 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.468585 [drm:mdss_runtime_suspend] 
+424.475979 [drm:mdss_runtime_resume] 
+424.479543 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.482567 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.486848 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.489850 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.493659 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.496594 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.500326 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.503176 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.507048 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.509923 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.513519 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.516332 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.519944 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.522660 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.526477 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.529528 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.533191 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.535951 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.539503 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.542259 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.545867 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.548626 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.552341 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.555082 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.558959 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.561742 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.565475 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.568258 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.571827 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.574657 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.578020 [drm:mdss_runtime_suspend] 
+424.585345 [drm:mdss_runtime_resume] 
+424.589119 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.591820 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.595412 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.598098 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.601600 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.604284 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.607756 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.610440 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.613936 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.616608 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.620275 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.622933 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.626934 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.629664 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.633248 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.635973 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.639169 [drm:mdss_runtime_suspend] 
+424.646452 [drm:mdss_runtime_resume] 
+424.650210 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.652991 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.656589 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.659301 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.662890 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.665642 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.669522 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.672564 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.675850 [drm:mdss_runtime_suspend] 
+424.683084 [drm:mdss_runtime_resume] 
+424.686885 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.689746 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.693692 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.696556 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.700363 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.703177 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.707121 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.710203 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.714088 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.716918 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.720546 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.723258 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.726843 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.729588 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.733150 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.735850 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.739421 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.742162 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.745720 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.748462 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.752002 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.754790 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.758512 [drm:mdss_runtime_suspend] 
+424.765650 [drm:mdss_runtime_resume] 
+424.769427 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.772276 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.775952 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.778701 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.782343 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.785115 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.788669 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.791373 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.794941 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.797678 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.801235 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.803972 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.807498 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.810238 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.814109 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.817150 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.820823 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.823494 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.827031 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.829690 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.833172 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.835791 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.839278 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.841931 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.845396 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.848046 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.851487 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.854139 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.857924 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.860742 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.863741 [drm:mdss_runtime_suspend] 
+424.870322 [drm:mdss_runtime_resume] 
+424.874554 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.877555 [drm:dpu_kms_wait_flush] [crtc:85] not active
+424.878156 [drm:mdss_runtime_suspend] 
+424.878200 msm_dpu c901000.display-controller: [drm:drm_atomic_bridge_chain_check] Found bridge chain ending with bus format 0x0001
+424.878348 [drm:mdss_runtime_resume] 
+424.878680 [drm:dpu_encoder_helper_wait_for_irq] *ERROR* encoder is disabled id=35, callback=dpu_encoder_phys_cmd_pp_tx_done_irq, IRQ=[0, 8]
+424.878721 [drm:dpu_encoder_phys_cmd_wait_for_tx_complete] *ERROR* failed wait_for_idle: id:35 ret:-11 intf:1
+424.878810 [drm:dpu_crtc_enable] crtc85
+424.878830 [drm:dsi_mgr_bridge_pre_enable] id=0
+424.878843 [drm:dsi_mgr_bridge_pre_enable] id=0
+424.878852 [drm:msm_dsi_host_reset_phy] 
+424.879984 [drm:dsi_calc_pclk] pclk=108906065, bclk=81679548
+424.880351 [drm:dsi_10nm_phy_enable] 
+424.880367 [drm:msm_dsi_dphy_timing_calc_v3] 42, 12, 0, 23, 7, 6, 33, 32, 6, 6, 4, 4, 0, 0, 0, 0
+424.880403 [drm:dsi_10nm_phy_enable] DSI PLL0
+424.880451 [drm:dsi_10nm_phy_enable] DSI0 PHY enabled
+424.880463 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872656, parent's=19200000
+424.880471 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+424.880496 [drm:dsi_10nm_pll_restore_state] DSI PLL0
+424.881084 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+424.881210 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+424.881219 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+424.881250 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+424.881292 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872656, parent's=0
+424.881302 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+424.881445 [drm:msm_dsi_host_power_on] 
+424.881454 [drm:msm_dsi_host_power_on] Mode 1440x2560
+424.903931 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+424.903943 [drm:msm_dsi_host_power_on] lane number=4
+424.903960 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+424.947912 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+424.948007 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+424.948016 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+424.948045 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+424.948081 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+424.948135 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+424.948152 [drm:dsi_cmds2buf_tx] ret=50
+424.948162 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+424.948185 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+424.948272 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+424.948282 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+424.948311 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+424.948345 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+424.948370 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+424.948385 [drm:dsi_cmds2buf_tx] ret=50
+424.948395 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+424.948419 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+424.948506 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+424.948515 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+424.948544 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+424.948578 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+424.948600 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+424.948617 [drm:dsi_cmds2buf_tx] ret=50
+424.948628 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+424.948652 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+424.948738 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+424.948748 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+424.948777 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+424.948811 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+424.948834 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+424.948849 [drm:dsi_cmds2buf_tx] ret=50
+424.948859 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+424.948883 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+424.948971 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+424.948980 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+424.949009 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+424.949044 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+424.949066 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+424.949082 [drm:dsi_cmds2buf_tx] ret=50
+424.949092 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+424.949116 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+424.949203 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+424.949213 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+424.949243 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+424.949277 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+424.949300 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+424.949315 [drm:dsi_cmds2buf_tx] ret=50
+424.949325 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+424.949349 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+424.949436 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+424.949446 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+424.949475 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+424.949508 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+424.949531 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+424.949547 [drm:dsi_cmds2buf_tx] ret=50
+424.949558 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+424.949581 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+424.949668 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+424.949678 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+424.949707 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+424.949741 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+424.949764 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+424.949780 [drm:dsi_cmds2buf_tx] ret=50
+424.949791 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+424.949815 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+424.949902 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+424.949911 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+424.949940 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+424.949974 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+424.949997 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+424.950012 [drm:dsi_cmds2buf_tx] ret=50
+424.950022 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+424.950045 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+424.950132 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+424.950141 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+424.950171 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+424.950205 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+424.950228 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+424.950244 [drm:dsi_cmds2buf_tx] ret=50
+424.950254 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+424.950278 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+424.950365 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+424.950375 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+424.950405 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+424.950439 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+424.950462 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+424.950477 [drm:dsi_cmds2buf_tx] ret=50
+424.950488 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+424.950512 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+424.950600 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+424.950609 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+424.950639 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+424.950674 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+424.950697 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+424.950712 [drm:dsi_cmds2buf_tx] ret=50
+424.950723 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+424.950747 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+424.950834 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+424.950844 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+424.950873 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+424.950907 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+424.950931 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+424.950946 [drm:dsi_cmds2buf_tx] ret=50
+424.950957 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+424.950981 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+424.951067 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+424.951076 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+424.951106 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+424.951140 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+424.951162 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+424.951178 [drm:dsi_cmds2buf_tx] ret=50
+424.951188 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+424.951212 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+424.951299 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+424.951308 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+424.951338 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+424.951372 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+424.951394 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+424.951410 [drm:dsi_cmds2buf_tx] ret=50
+424.951420 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+424.951443 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+424.951530 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+424.951540 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+424.951569 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+424.951603 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+424.951626 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+424.951641 [drm:dsi_cmds2buf_tx] ret=50
+424.951652 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+424.951675 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+424.951762 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+424.951772 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+424.951801 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+424.951836 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+424.951868 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+424.951886 [drm:dsi_cmds2buf_tx] ret=49
+424.951897 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+424.951920 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+424.952007 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+424.952015 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+424.952045 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+424.952080 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+424.952113 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+424.952129 [drm:dsi_cmds2buf_tx] ret=50
+424.952139 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+424.952163 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+424.952250 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+424.952260 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+424.952289 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+424.952324 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+424.952346 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+424.952362 [drm:dsi_cmds2buf_tx] ret=50
+424.952372 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+424.952396 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+424.952484 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+424.952493 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+424.952522 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+424.952557 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+424.952580 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+424.952596 [drm:dsi_cmds2buf_tx] ret=50
+424.952607 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+424.952631 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+424.952719 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+424.952728 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+424.952757 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+424.952791 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+424.952814 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+424.952829 [drm:dsi_cmds2buf_tx] ret=50
+424.952839 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+425.068028 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+425.068120 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+425.068130 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+425.068159 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+425.068194 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+425.068220 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+425.068235 [drm:dsi_cmds2buf_tx] ret=50
+425.068246 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+425.068271 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+425.068357 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+425.068367 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+425.068396 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+425.068430 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+425.068454 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+425.068469 [drm:dsi_cmds2buf_tx] ret=50
+425.068479 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+425.068503 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+425.068591 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+425.068601 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+425.068630 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+425.068664 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+425.068688 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+425.068703 [drm:dsi_cmds2buf_tx] ret=50
+425.068714 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+425.068738 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+425.068824 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+425.068833 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+425.068862 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+425.068896 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+425.068918 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+425.068933 [drm:dsi_cmds2buf_tx] ret=50
+425.068944 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+425.068967 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+425.069054 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+425.069063 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+425.069092 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+425.069127 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+425.069150 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+425.069165 [drm:dsi_cmds2buf_tx] ret=50
+425.069176 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+425.069198 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+425.069285 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+425.069295 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+425.069324 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+425.069358 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+425.069381 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+425.069397 [drm:dsi_cmds2buf_tx] ret=50
+425.069407 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+425.069431 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+425.069518 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+425.069527 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+425.069557 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+425.069591 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+425.069613 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+425.069628 [drm:dsi_cmds2buf_tx] ret=50
+425.069639 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+425.069662 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+425.069748 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+425.069757 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+425.069787 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+425.069820 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+425.069843 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+425.069859 [drm:dsi_cmds2buf_tx] ret=50
+425.069869 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+425.069893 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+425.069980 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+425.069989 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+425.070018 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+425.070052 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+425.070074 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+425.070090 [drm:dsi_cmds2buf_tx] ret=50
+425.070101 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+425.070125 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+425.070211 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+425.070220 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+425.070249 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+425.070284 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+425.070307 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+425.070322 [drm:dsi_cmds2buf_tx] ret=50
+425.070332 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+425.120017 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+425.120107 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+425.120118 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+425.120146 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+425.120181 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+425.120206 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+425.120223 [drm:dsi_cmds2buf_tx] ret=50
+425.120234 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+425.120259 [drm:dsi_link_clk_set_rate_6g] Set clk rates: pclk=108906065, byteclk=81679548
+425.120347 [drm:dsi_pll_10nm_vco_set_rate] DSI PLL0 rate=1306872768, parent's=19200000
+425.120357 [drm:dsi_pll_10nm_vco_set_rate] SSC not enabled
+425.120386 [drm:dsi_pll_10nm_vco_recalc_rate] DSI PLL0 returning vco rate = 1306872656, dec = 22, frac = 21f0
+425.120420 [drm:dsi_intr_ctrl] intr=aa20aa02 enable=1
+425.120446 [drm:dsi_host_irq] isr=0xaa20aa03, id=0
+425.120462 [drm:dsi_cmds2buf_tx] ret=50
+425.120473 [drm:dsi_intr_ctrl] intr=aa20aa00 enable=0
+425.120487 [drm:dpu_encoder_phys_cmd_enable] enc35 intf1 pp 0
+425.120498 [drm:dpu_encoder_phys_cmd_enable_helper] enc35 intf1 pp 0, enabling mode:
+425.120507 [drm:drm_mode_debug_printmodeline] Modeline "1440x2560": 60 274333 1440 1544 1556 1592 2560 2716 2717 2872 0x48 0x0
+425.120525 [drm:dpu_encoder_phys_cmd_enable_helper] enc35 intf1 intf 1 pp 0
+425.120537 [drm:dpu_encoder_phys_cmd_enable_helper] enc35 intf1 tc vsync_clk_speed_hz 19200000 vtotal 2872 vrefresh 60
+425.120547 [drm:dpu_encoder_phys_cmd_enable_helper] enc35 intf1 tc enable 1 start_pos 2560 rd_ptr_irq 2561
+425.120557 [drm:dpu_encoder_phys_cmd_enable_helper] enc35 intf1 tc hw_vsync_mode 1 vsync_count 111 vsync_init_val 2560
+425.120567 [drm:dpu_encoder_phys_cmd_enable_helper] enc35 intf1 tc cfgheight 5744 thresh_start 4 thresh_cont 4
+425.120590 [drm:dpu_encoder_phys_cmd_control_vblank_irq] id:35 pp:0 enable=true/0
+425.120699 [drm:dpu_encoder_phys_cmd_prepare_for_kickoff] id:35 pp:0 pending_cnt:0
+425.120710 [drm:dpu_encoder_helper_wait_for_irq] id=35, callback=dpu_encoder_phys_cmd_pp_tx_done_irq, IRQ=[0, 8], pp=0, pending_cnt=0
+425.120725 [drm:dpu_encoder_phys_cmd_prepare_for_kickoff] enc35 intf1 pp:0 pending_cnt 0
+425.120782 [drm:dpu_encoder_helper_wait_for_irq] id=35, callback=dpu_encoder_phys_cmd_pp_tx_done_irq, IRQ=[0, 8], pp=0, pending_cnt=1
+425.121020 [drm:dpu_encoder_phys_cmd_control_vblank_irq] id:35 pp:0 enable=true/1
+425.146412 [drm:dsi_host_irq] isr=0xaa20af00, id=0
+425.146550 msm_dpu c901000.display-controller: [drm:drm_atomic_bridge_chain_check] Found bridge chain ending with bus format 0x0001
+425.146615 [drm:dpu_encoder_helper_wait_for_irq] id=35, callback=dpu_encoder_phys_cmd_pp_tx_done_irq, IRQ=[0, 8], pp=0, pending_cnt=0
+425.146685 [drm:dpu_encoder_phys_cmd_prepare_for_kickoff] id:35 pp:0 pending_cnt:0
+425.146695 [drm:dpu_encoder_helper_wait_for_irq] id=35, callback=dpu_encoder_phys_cmd_pp_tx_done_irq, IRQ=[0, 8], pp=0, pending_cnt=0
+425.146710 [drm:dpu_encoder_phys_cmd_prepare_for_kickoff] enc35 intf1 pp:0 pending_cnt 0
+425.146767 [drm:dpu_encoder_helper_wait_for_irq] id=35, callback=dpu_encoder_phys_cmd_pp_tx_done_irq, IRQ=[0, 8], pp=0, pending_cnt=1
+425.179090 [drm:dsi_host_irq] isr=0xaa20af00, id=0
+425.189472 [drm:dpu_encoder_helper_wait_for_irq] id=35, callback=dpu_encoder_phys_cmd_pp_tx_done_irq, IRQ=[0, 8], pp=0, pending_cnt=0
+425.189589 [drm:dpu_encoder_phys_cmd_prepare_for_kickoff] id:35 pp:0 pending_cnt:0
+425.189629 [drm:dpu_encoder_helper_wait_for_irq] id=35, callback=dpu_encoder_phys_cmd_pp_tx_done_irq, IRQ=[0, 8], pp=0, pending_cnt=0
+425.189680 [drm:dpu_encoder_phys_cmd_prepare_for_kickoff] enc35 intf1 pp:0 pending_cnt 0
+425.189764 [drm:dpu_encoder_helper_wait_for_irq] id=35, callback=dpu_encoder_phys_cmd_pp_tx_done_irq, IRQ=[0, 8], pp=0, pending_cnt=1
+425.228105 [drm:dsi_host_irq] isr=0xaa20af00, id=0
+425.228769 msm_dpu c901000.display-controller: [drm:drm_atomic_bridge_chain_check] Found bridge chain ending with bus format 0x0001
+425.228909 [drm:dpu_encoder_helper_wait_for_irq] id=35, callback=dpu_encoder_phys_cmd_pp_tx_done_irq, IRQ=[0, 8], pp=0, pending_cnt=0
+425.228985 [drm:dpu_encoder_phys_cmd_prepare_for_kickoff] id:35 pp:0 pending_cnt:0
+425.228996 [drm:dpu_encoder_helper_wait_for_irq] id=35, callback=dpu_encoder_phys_cmd_pp_tx_done_irq, IRQ=[0, 8], pp=0, pending_cnt=0
+425.229012 [drm:dpu_encoder_phys_cmd_prepare_for_kickoff] enc35 intf1 pp:0 pending_cnt 0
+425.229076 [drm:dpu_encoder_helper_wait_for_irq] id=35, callback=dpu_encoder_phys_cmd_pp_tx_done_irq, IRQ=[0, 8], pp=0, pending_cnt=1
+425.260783 [drm:dsi_host_irq] isr=0xaa20af00, id=0
+425.271155 [drm:dpu_encoder_helper_wait_for_irq] id=35, callback=dpu_encoder_phys_cmd_pp_tx_done_irq, IRQ=[0, 8], pp=0, pending_cnt=0
+425.287570 [drm:dpu_encoder_phys_cmd_control_vblank_irq] id:35 pp:0 enable=false/2
+425.289913 [drm:dpu_encoder_phys_cmd_prepare_for_kickoff] id:35 pp:0 pending_cnt:0
+425.293086 [drm:dpu_encoder_phys_cmd_control_vblank_irq] id:35 pp:0 enable=true/1
+425.296216 [drm:dpu_encoder_helper_wait_for_irq] id=35, callback=dpu_encoder_phys_cmd_pp_tx_done_irq, IRQ=[0, 8], pp=0, pending_cnt=0
+425.324158 [drm:dpu_encoder_phys_cmd_control_vblank_irq] id:35 pp:0 enable=false/2
+425.326729 [drm:dpu_encoder_phys_cmd_prepare_for_kickoff] enc35 intf1 pp:0 pending_cnt 0

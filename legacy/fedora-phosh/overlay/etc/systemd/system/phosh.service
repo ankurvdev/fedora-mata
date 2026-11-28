@@ -1,0 +1,42 @@
+# Essential PH-1: start Phosh at boot for user "ankur" on tty7 (no greeter).
+# Based on upstream phosh 0.57.0 data/phosh.service (Fedora ships it only in
+# phosh-devel); changes: fixed user name instead of uid 1000, no capsh, no
+# getty@tty1 conflict (Phosh runs on tty7, getty stays on tty1/tty2), waits for
+# mata-firmware.service so the Adreno firmware is reachable when phoc opens
+# the GPU. Enabled as display-manager.service (pulled in by graphical.target).
+[Unit]
+Description=Phosh mobile shell (autologin: ankur)
+Documentation=https://gitlab.gnome.org/World/Phosh/phosh
+After=systemd-user-sessions.service plymouth-quit-wait.service rc-local.service
+Wants=dbus.socket mata-firmware.service
+After=dbus.socket systemd-logind.service mata-firmware.service
+# Workaround from upstream for a race in pam_systemd session setup.
+After=session-c1.scope
+Before=graphical.target
+ConditionPathExists=/dev/tty0
+
+[Service]
+Environment=XDG_CURRENT_DESKTOP=Phosh:GNOME
+Environment=XDG_SESSION_DESKTOP=phosh
+Environment=XDG_SESSION_TYPE=wayland
+ExecStart=/usr/bin/phosh-session
+ExecStartPost=+/usr/bin/chvt 7
+TimeoutStartSec=30
+User=ankur
+PAMName=login
+WorkingDirectory=~
+Restart=always
+RestartSec=5s
+
+TTYPath=/dev/tty7
+TTYReset=yes
+TTYVHangup=yes
+TTYVTDisallocate=yes
+StandardInput=tty-fail
+StandardOutput=journal
+StandardError=journal
+UtmpIdentifier=tty7
+UtmpMode=user
+
+[Install]
+Alias=display-manager.service

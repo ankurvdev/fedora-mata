@@ -1,0 +1,2 @@
+# Essential PH-1 audio: keep the ADSP start unit enabled after `systemctl preset-all`.
+enable mata-adsp.service

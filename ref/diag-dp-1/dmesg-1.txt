@@ -1,0 +1,3339 @@
+[    0.122234] /soc@0/spmi@800f000/pmic@2/typec@1300/connector: Fixed dependency cycle(s) with /sbu-mux
+[    0.130686] HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+[    0.130749] HugeTLB: 0 KiB vmemmap can be freed for a 1.00 GiB page
+[    0.130798] HugeTLB: registered 32.0 MiB page size, pre-allocated 0 pages
+[    0.130840] HugeTLB: 0 KiB vmemmap can be freed for a 32.0 MiB page
+[    0.130883] HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+[    0.130922] HugeTLB: 0 KiB vmemmap can be freed for a 2.00 MiB page
+[    0.130963] HugeTLB: registered 64.0 KiB page size, pre-allocated 0 pages
+[    0.131002] HugeTLB: 0 KiB vmemmap can be freed for a 64.0 KiB page
+[    0.135313] ACPI: Interpreter disabled.
+[    0.146413] iommu: Default domain type: Translated
+[    0.146469] iommu: DMA domain TLB invalidation policy: strict mode
+[    0.147615] SCSI subsystem initialized
+[    0.147867] libata version 3.00 loaded.
+[    0.148468] usbcore: registered new interface driver usbfs
+[    0.148600] usbcore: registered new interface driver hub
+[    0.148715] usbcore: registered new device driver usb
+[    0.149801] pps_core: LinuxPPS API ver. 1 registered
+[    0.149850] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.149922] PTP clock support registered
+[    0.150093] EDAC MC: Ver: 3.0.0
+[    0.150611] scmi_core: SCMI protocol bus registered
+[    0.150876] qcom_scm: convention: smc arm 64
+[    0.151085] qcom_scm firmware:scm: SHM Bridge not supported
+[    0.151491] qcom_scm firmware:scm: qseecom: found qseecom with version 0x1001000
+[    0.151611] qcom_scm firmware:scm: qseecom: untested machine, skipping
+[    0.159354] FPGA manager framework
+[    0.159604] Advanced Linux Sound Architecture Driver Initialized.
+[    0.161421] Bluetooth: Core ver 2.22
+[    0.161523] NET: Registered PF_BLUETOOTH protocol family
+[    0.161567] Bluetooth: HCI device and connection manager initialized
+[    0.161617] Bluetooth: HCI socket layer initialized
+[    0.161662] Bluetooth: L2CAP socket layer initialized
+[    0.161716] Bluetooth: SCO socket layer initialized
+[    0.162459] vgaarb: loaded
+[    0.163562] clocksource: Switched to clocksource arch_sys_counter
+[    0.164498] VFS: Disk quotas dquot_6.6.0
+[    0.164579] VFS: Dquot-cache hash table entries: 512 (4096 bytes)
+[    0.165133] pnp: PnP ACPI: disabled
+[    0.175091] s3: Bringing 0uV into 1352000-1352000uV
+[    0.175496] s4: Bringing 0uV into 1800000-1800000uV
+[    0.175667] bob: Bringing 0uV into 3312000-3312000uV
+[    0.175733] s5: Bringing 0uV into 1904000-1904000uV
+[    0.175948] s7: Bringing 0uV into 900000-900000uV
+[    0.176121] l1: Bringing 0uV into 880000-880000uV
+[    0.176284] l2: Bringing 0uV into 1200000-1200000uV
+[    0.176466] l3: Bringing 0uV into 1000000-1000000uV
+[    0.176620] l5: Bringing 0uV into 800000-800000uV
+[    0.176810] l6: Bringing 0uV into 1808000-1808000uV
+[    0.177377] l7: Bringing 0uV into 1800000-1800000uV
+[    0.177520] l8: Bringing 0uV into 1200000-1200000uV
+[    0.177671] l9: Bringing 0uV into 1808000-1808000uV
+[    0.177826] l10: Bringing 0uV into 1808000-1808000uV
+[    0.177882] NET: Registered PF_INET protocol family
+[    0.177979] l11: Bringing 0uV into 1000000-1000000uV
+[    0.178130] l12: Bringing 0uV into 1800000-1800000uV
+[    0.178277] l13: Bringing 0uV into 1808000-1808000uV
+[    0.178354] IP idents hash table entries: 65536 (order: 7, 524288 bytes, linear)
+[    0.178427] l14: Bringing 0uV into 1880000-1880000uV
+[    0.178583] l15: Bringing 0uV into 1800000-1800000uV
+[    0.178726] l16: Bringing 0uV into 2704000-2704000uV
+[    0.178885] l17: Bringing 0uV into 1304000-1304000uV
+[    0.179042] l18: Bringing 0uV into 2704000-2704000uV
+[    0.179187] l19: Bringing 0uV into 3008000-3008000uV
+[    0.179350] l20: Bringing 0uV into 2960000-2960000uV
+[    0.179506] l21: Bringing 0uV into 2960000-2960000uV
+[    0.179693] l22: Bringing 0uV into 2864000-2864000uV
+[    0.179863] l23: Bringing 0uV into 3312000-3312000uV
+[    0.180009] l24: Bringing 0uV into 3088000-3088000uV
+[    0.180168] l25: Bringing 0uV into 3104000-3104000uV
+[    0.180333] l26: Bringing 0uV into 1200000-1200000uV
+[    0.180512] l28: Bringing 0uV into 3008000-3008000uV
+[    0.187585] tcp_listen_portaddr_hash hash table entries: 2048 (order: 3, 32768 bytes, linear)
+[    0.187728] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.187799] TCP established hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    0.188359] TCP bind hash table entries: 32768 (order: 8, 1048576 bytes, linear)
+[    0.190381] TCP: Hash tables configured (established 32768 bind 32768)
+[    0.190599] UDP hash table entries: 2048 (order: 5, 131072 bytes, linear)
+[    0.191216] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.191988] RPC: Registered named UNIX socket transport module.
+[    0.192045] RPC: Registered udp transport module.
+[    0.192083] RPC: Registered tcp transport module.
+[    0.192119] RPC: Registered tcp-with-tls transport module.
+[    0.192156] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[    0.194189] PCI: CLS 0 bytes, default 64
+[    0.194655] Unpacking initramfs...
+[    0.199849] kvm [1]: HYP mode not available
+[    0.202442] Initialise system trusted keyrings
+[    0.202704] workingset: timestamp_bits=42 (anon: 37) max_order=20 bucket_order=0 (anon: 0)
+[    0.203500] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    0.204106] NFS: Registering the id_resolver key type
+[    0.204211] Key type id_resolver registered
+[    0.204254] Key type id_legacy registered
+[    0.204329] nfs4filelayout_init: NFSv4 File Layout Driver Registering...
+[    0.204383] nfs4flexfilelayout_init: NFSv4 Flexfile Layout Driver Registering...
+[    0.205334] Key type asymmetric registered
+[    0.205390] Asymmetric key parser 'x509' registered
+[    0.205513] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 240)
+[    0.205567] io scheduler mq-deadline registered
+[    0.205605] io scheduler kyber registered
+[    0.205714] io scheduler bfq registered
+[    0.237447] ledtrig-cpu: registered to indicate activity on CPUs
+[    0.260847] qcom-gfx-mem-acc gfx-mem-acc: GFX mem-acc select 0 -> 0
+[    0.287102] Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled
+[    0.295075] msm_serial: driver initialized
+[    0.298845] arm-smmu 1680000.iommu: probing hardware configuration...
+[    0.298907] arm-smmu 1680000.iommu: SMMUv2 with:
+[    0.298984] arm-smmu 1680000.iommu: 	stage 1 translation
+[    0.299041] arm-smmu 1680000.iommu: 	address translation ops
+[    0.299086] arm-smmu 1680000.iommu: 	non-coherent table walk
+[    0.299130] arm-smmu 1680000.iommu: 	(IDR0.CTTW overridden by FW configuration)
+[    0.299179] arm-smmu 1680000.iommu: 	stream matching with 16 register groups
+[    0.299253] arm-smmu 1680000.iommu: 	6 context banks (0 stage-2 only)
+[    0.299720] arm-smmu 1680000.iommu: 	Supported page sizes: 0x63315000
+[    0.299784] arm-smmu 1680000.iommu: 	Stage-1: 36-bit VA -> 36-bit IPA
+[    0.299873] arm-smmu 1680000.iommu: 	preserved 0 boot mappings
+[    0.303473] arm-smmu 16c0000.iommu: probing hardware configuration...
+[    0.303539] arm-smmu 16c0000.iommu: SMMUv2 with:
+[    0.303663] arm-smmu 16c0000.iommu: 	stage 1 translation
+[    0.303720] arm-smmu 16c0000.iommu: 	address translation ops
+[    0.303766] arm-smmu 16c0000.iommu: 	non-coherent table walk
+[    0.303810] arm-smmu 16c0000.iommu: 	(IDR0.CTTW overridden by FW configuration)
+[    0.303862] arm-smmu 16c0000.iommu: 	stream matching with 14 register groups
+[    0.303939] arm-smmu 16c0000.iommu: 	10 context banks (0 stage-2 only)
+[    0.304306] arm-smmu 16c0000.iommu: 	Supported page sizes: 0x63315000
+[    0.304367] arm-smmu 16c0000.iommu: 	Stage-1: 36-bit VA -> 36-bit IPA
+[    0.304456] arm-smmu 16c0000.iommu: 	preserved 0 boot mappings
+[    0.306514] platform 18800000.wifi: Adding to iommu group 0
+[    0.306882] platform 1e40000.ipa: Adding to iommu group 1
+[    0.320951] [drm] Initialized simpledrm 1.0.0 for 9d400100.framebuffer on minor 0
+[    0.497507] Console: switching to colour frame buffer device 164x160
+[    0.600751] simple-framebuffer 9d400100.framebuffer: [drm] fb0: simpledrmdrmfb frame buffer device
+[    0.615332] loop: module loaded
+[    0.618351] megasas: 07.734.00.00-rc1
+[    0.626277] spmi_pmic_arb 800f000.spmi: PMIC arbiter version v3 (0x30000000)
+[    0.633982] s1: Bringing 752000uV into 772000-772000uV
+[    0.666659] lab: Bringing 5800000uV into 5500000-5500000uV
+[    0.667260] ibb: Bringing 5800000uV into 5500000-5500000uV
+[    0.671402] qcom-lab-ibb-regulator 800f000.spmi:pmic@3:labibb: Failed to create device link (0x180) with supplier 800f000.spmi for /soc@0/spmi@800f000/pmic@3/labibb/lab
+[    0.671718] qcom-lab-ibb-regulator 800f000.spmi:pmic@3:labibb: Failed to create device link (0x180) with supplier 800f000.spmi for /soc@0/spmi@800f000/pmic@3/labibb/ibb
+[    0.682794] tun: Universal TUN/TAP device driver, 1.6
+[    0.688102] ath10k_snoc 18800000.wifi: supply vdd-3.3-ch1 not found, using dummy regulator
+[    0.689015] usbcore: registered new device driver r8152-cfgselector
+[    0.689283] usbcore: registered new interface driver r8152
+[    0.689801] VFIO - User Level meta-driver version: 0.3
+[    0.698621] usbcore: registered new interface driver usb-storage
+[    0.716289] input: spmi_haptics as /devices/platform/soc@0/800f000.spmi/spmi-0/0-03/800f000.spmi:pmic@3:haptics@c000/input/input0
+[    0.721098] rtc-pm8xxx 800f000.spmi:pmic@0:rtc@6000: registered as rtc0
+[    0.721321] rtc-pm8xxx 800f000.spmi:pmic@0:rtc@6000: setting system clock to 1970-01-01T21:45:00 UTC (78300)
+[    0.722062] i2c_dev: i2c /dev entries driver
+[    0.730166] input: pm8941_pwrkey as /devices/platform/soc@0/800f000.spmi/spmi-0/0-00/800f000.spmi:pmic@0:pon@800/800f000.spmi:pmic@0:pon@800:pwrkey/input/input1
+[    0.760755] device-mapper: ioctl: 4.50.0-ioctl (2025-04-28) initialised: dm-devel@lists.linux.dev
+[    0.761562] Bluetooth: HCI UART driver ver 2.3
+[    0.761675] Bluetooth: HCI UART protocol H4 registered
+[    0.761822] Bluetooth: HCI UART protocol LL registered
+[    0.762264] Bluetooth: HCI UART protocol Broadcom registered
+[    0.762399] Bluetooth: HCI UART protocol QCA registered
+[    0.762521] Bluetooth: HCI UART protocol Marvell registered
+[    0.780713] clocksource: arch_mmio_counter: mask: 0xffffffffffffff max_cycles: 0x46d987e47, max_idle_ns: 440795202767 ns
+[    0.781168] arch-timer-mmio 17920000.timer: mmio timer running at 19.20MHz (virt)
+[    0.782513] usbcore: registered new interface driver usbhid
+[    0.782632] usbhid: USB HID core driver
+[    0.828953] NET: Registered PF_INET6 protocol family
+[    0.832141] Segment Routing with IPv6
+[    0.832335] In-situ OAM (IOAM) with IPv6
+[    0.832541] NET: Registered PF_PACKET protocol family
+[    0.833588] Bluetooth: RFCOMM TTY layer initialized
+[    0.834074] Bluetooth: RFCOMM socket layer initialized
+[    0.834214] Bluetooth: RFCOMM ver 1.11
+[    0.834315] Bluetooth: BNEP (Ethernet Emulation) ver 1.3
+[    0.834411] Bluetooth: BNEP filters: protocol multicast
+[    0.834509] Bluetooth: BNEP socket layer initialized
+[    0.834600] Bluetooth: HIDP (Human Interface Emulation) ver 1.2
+[    0.834701] Bluetooth: HIDP socket layer initialized
+[    0.834943] Key type dns_resolver registered
+[    0.895361] registered taskstats version 1
+[    0.896032] Loading compiled-in X.509 certificates
+[    0.919441] Demotion targets for Node 0: null
+[    0.951789] qcom-cpufreq-osm 179c0000.cpufreq: CPU speed bin 2
+[    0.971967] qcom,slim-ngd qcom,slim-ngd.1: Failed to create device link (0x180) with supplier divclk1 for /soc@0/slim-ngd@171c0000/slim@1/codec@1,0
+[    1.069188] msm_serial c171000.serial: msm_serial: detected port #1
+[    1.070670] msm_serial c171000.serial: uartclk = 19200000
+[    1.073028] c171000.serial: ttyMSM1 MMIO:0x000000000c171000 (irq = 75, base_baud = 1200000) is a MSM
+[    1.075500] serial serial0: tty port ttyMSM1 registered
+[    1.081524] msm_serial c1b0000.serial: msm_serial: detected port #0
+[    1.082849] msm_serial c1b0000.serial: uartclk = 1843200
+[    1.084553] Bluetooth: hci0: setting up wcn399x
+[    1.085781] c1b0000.serial: ttyMSM0 MMIO:0x000000000c1b0000 (irq = 76, base_baud = 115200) is a MSM
+[    1.095207] arm-smmu 5040000.iommu: probing hardware configuration...
+[    1.096534] arm-smmu 5040000.iommu: SMMUv2 with:
+[    1.096820] arm-smmu 5040000.iommu: 	stage 1 translation
+[    1.097048] arm-smmu 5040000.iommu: 	address translation ops
+[    1.097254] arm-smmu 5040000.iommu: 	non-coherent table walk
+[    1.097454] arm-smmu 5040000.iommu: 	(IDR0.CTTW overridden by FW configuration)
+[    1.097684] arm-smmu 5040000.iommu: 	stream matching with 3 register groups
+[    1.097947] arm-smmu 5040000.iommu: 	3 context banks (0 stage-2 only)
+[    1.098397] arm-smmu 5040000.iommu: 	Supported page sizes: 0x63315000
+[    1.098646] arm-smmu 5040000.iommu: 	Stage-1: 48-bit VA -> 36-bit IPA
+[    1.098930] arm-smmu 5040000.iommu: 	preserved 0 boot mappings
+[    1.105032] platform 5000000.gpu: Adding to iommu group 2
+[    1.115842] arm-smmu 5100000.iommu: probing hardware configuration...
+[    1.117031] arm-smmu 5100000.iommu: SMMUv2 with:
+[    1.117299] arm-smmu 5100000.iommu: 	stage 1 translation
+[    1.117525] arm-smmu 5100000.iommu: 	address translation ops
+[    1.117729] arm-smmu 5100000.iommu: 	non-coherent table walk
+[    1.117930] arm-smmu 5100000.iommu: 	(IDR0.CTTW overridden by FW configuration)
+[    1.118161] arm-smmu 5100000.iommu: 	stream matching with 12 register groups
+[    1.118431] arm-smmu 5100000.iommu: 	13 context banks (0 stage-2 only)
+[    1.119090] arm-smmu 5100000.iommu: 	Supported page sizes: 0x63315000
+[    1.119340] arm-smmu 5100000.iommu: 	Stage-1: 36-bit VA -> 36-bit IPA
+[    1.123714] arm-smmu 5100000.iommu: 	preserved 0 boot mappings
+[    1.136673] arm-smmu cd00000.iommu: probing hardware configuration...
+[    1.137858] arm-smmu cd00000.iommu: SMMUv2 with:
+[    1.138767] arm-smmu cd00000.iommu: 	stage 1 translation
+[    1.139035] arm-smmu cd00000.iommu: 	address translation ops
+[    1.139241] arm-smmu cd00000.iommu: 	non-coherent table walk
+[    1.139438] arm-smmu cd00000.iommu: 	(IDR0.CTTW overridden by FW configuration)
+[    1.139776] arm-smmu cd00000.iommu: 	stream matching with 54 register groups
+[    1.140078] arm-smmu cd00000.iommu: 	17 context banks (0 stage-2 only)
+[    1.141801] arm-smmu cd00000.iommu: 	Supported page sizes: 0x63315000
+[    1.142051] arm-smmu cd00000.iommu: 	Stage-1: 32-bit VA -> 36-bit IPA
+[    1.142332] arm-smmu cd00000.iommu: 	preserved 0 boot mappings
+[    1.152598] platform c900000.display-subsystem: Adding to iommu group 3
+[    1.213501] spmi spmi-0: cleanup_irq apid=76 sid=0x3 per=0xd8 irq=1
+[    1.213599] irq 35, desc: (____ptrval____), depth: 0, count: 0, unhandled: 0
+[    1.213643] ->handle_irq():  (____ptrval____), pmic_arb_chained_irq+0x0/0x36c
+[    1.213695] ->irq_data.chip(): (____ptrval____), gic_chip+0x0/0x118
+[    1.213743] ->action(): (____ptrval____)
+[    1.213769] ->action->handler(): (____ptrval____), bad_chained_irq+0x0/0x54
+[    1.213814]      IRQ_LEVEL set
+[    1.213837]    IRQ_NOPROBE set
+[    1.213860]  IRQ_NOREQUEST set
+[    1.213882]   IRQ_NOTHREAD set
+[    1.222641] Bluetooth: hci0: QCA Product ID   :0x0000000a
+[    1.222731] Bluetooth: hci0: QCA SOC Version  :0x40010214
+[    1.222769] Bluetooth: hci0: QCA ROM Version  :0x00000201
+[    1.222801] Bluetooth: hci0: QCA Patch Version:0x00000001
+[    1.228054] ipa 1e40000.ipa: IPA driver initialized
+[    1.240384] Bluetooth: hci0: QCA controller version 0x02140201
+[    1.240489] Bluetooth: hci0: QCA Downloading qca/crbtfw21.tlv
+[    7.709174] Freeing initrd memory: 7884K
+[    7.710406] bluetooth hci0: Direct firmware load for qca/crbtfw21.tlv failed with error -2
+[    7.710529] Bluetooth: hci0: QCA Failed to request file: qca/crbtfw21.tlv (-2)
+[    7.710571] Bluetooth: hci0: QCA Failed to request file: qca/crbtfw21.tlv (-2)
+[    7.711144] ipa 1e40000.ipa: Direct firmware load for ipa_fws.mdt failed with error -2
+[    7.711525] ipa 1e40000.ipa: error -2 requesting "ipa_fws.mdt"
+[    7.718255] ipa 1e40000.ipa: probe with driver ipa failed with error -2
+[    7.841168] ufshcd-qcom 1da4000.ufshc: Disabling inline encryption support
+[    7.863868] scsi host0: ufshcd
+[    8.172678] scsi 0:0:0:49488: Well-known LUN    SKhynix  H28U88301AMR     D003 PQ: 0 ANSI: 6
+[    8.179500] remoteproc remoteproc0: 4080000.remoteproc is available
+[    8.186001] scsi 0:0:0:49476: Well-known LUN    SKhynix  H28U88301AMR     D003 PQ: 0 ANSI: 6
+[    8.191811] scsi 0:0:0:49456: Well-known LUN    SKhynix  H28U88301AMR     D003 PQ: 0 ANSI: 6
+[    8.192752] remoteproc remoteproc1: slpi is available
+[    8.193819] remoteproc remoteproc1: Direct firmware load for slpi_v2.mdt failed with error -2
+[    8.194151] remoteproc remoteproc1: powering up slpi
+[    8.194768] remoteproc remoteproc1: Direct firmware load for slpi_v2.mdt failed with error -2
+[    8.195069] remoteproc remoteproc1: request_firmware failed: -2
+[    8.195626] scsi 0:0:0:0: Direct-Access     SKhynix  H28U88301AMR     D003 PQ: 0 ANSI: 6
+[    8.202203] sd 0:0:0:0: [sda] 30482432 4096-byte logical blocks: (125 GB/116 GiB)
+[    8.202758] scsi 0:0:0:1: Direct-Access     SKhynix  H28U88301AMR     D003 PQ: 0 ANSI: 6
+[    8.211426] sd 0:0:0:0: [sda] Write Protect is off
+[    8.214897] remoteproc remoteproc2: adsp is available
+[    8.215676] sd 0:0:0:0: [sda] Mode Sense: 00 32 00 10
+[    8.215806] sd 0:0:0:1: [sdb] 1024 4096-byte logical blocks: (4.19 MB/4.00 MiB)
+[    8.216027] sd 0:0:0:1: [sdb] Write Protect is off
+[    8.216033] sd 0:0:0:1: [sdb] Mode Sense: 00 32 00 10
+[    8.216284] sd 0:0:0:1: [sdb] Write cache: enabled, read cache: enabled, supports DPO and FUA
+[    8.216408] sd 0:0:0:1: [sdb] Preferred minimum I/O size 524288 bytes
+[    8.216414] sd 0:0:0:1: [sdb] Optimal transfer size 524288 bytes
+[    8.216625] scsi 0:0:0:2: Direct-Access     SKhynix  H28U88301AMR     D003 PQ: 0 ANSI: 6
+[    8.221528] sd 0:0:0:2: [sdc] 1024 4096-byte logical blocks: (4.19 MB/4.00 MiB)
+[    8.221601] sd 0:0:0:2: [sdc] Write Protect is off
+[    8.221607] sd 0:0:0:2: [sdc] Mode Sense: 00 32 00 10
+[    8.221737] sd 0:0:0:2: [sdc] Write cache: enabled, read cache: enabled, supports DPO and FUA
+[    8.221809] sd 0:0:0:2: [sdc] Preferred minimum I/O size 524288 bytes
+[    8.221815] sd 0:0:0:2: [sdc] Optimal transfer size 524288 bytes
+[    8.223195] scsi 0:0:0:3: Direct-Access     SKhynix  H28U88301AMR     D003 PQ: 0 ANSI: 6
+[    8.228520] sd 0:0:0:3: [sdd] 32768 4096-byte logical blocks: (134 MB/128 MiB)
+[    8.228765] sd 0:0:0:3: [sdd] Write Protect is off
+[    8.228805] sd 0:0:0:3: [sdd] Mode Sense: 00 32 00 10
+[    8.229124] scsi 0:0:0:4: Direct-Access     SKhynix  H28U88301AMR     D003 PQ: 0 ANSI: 6
+[    8.229194] sd 0:0:0:3: [sdd] Write cache: enabled, read cache: enabled, supports DPO and FUA
+[    8.229380] sd 0:0:0:3: [sdd] Preferred minimum I/O size 524288 bytes
+[    8.229417] sd 0:0:0:3: [sdd] Optimal transfer size 524288 bytes
+[    8.233626] sd 0:0:0:4: [sde] 720896 4096-byte logical blocks: (2.95 GB/2.75 GiB)
+[    8.233696] sd 0:0:0:4: [sde] Write Protect is off
+[    8.233703] sd 0:0:0:4: [sde] Mode Sense: 00 32 00 10
+[    8.233808] sd 0:0:0:4: [sde] Write cache: enabled, read cache: enabled, supports DPO and FUA
+[    8.233859] sd 0:0:0:4: [sde] Preferred minimum I/O size 524288 bytes
+[    8.233865] sd 0:0:0:4: [sde] Optimal transfer size 524288 bytes
+[    8.235203] scsi 0:0:0:5: Direct-Access     SKhynix  H28U88301AMR     D003 PQ: 0 ANSI: 6
+[    8.235299] remoteproc remoteproc2: Direct firmware load for adsp.mdt failed with error -2
+[    8.235360] remoteproc remoteproc2: powering up adsp
+[    8.235846] remoteproc remoteproc2: Direct firmware load for adsp.mdt failed with error -2
+[    8.235894] remoteproc remoteproc2: request_firmware failed: -2
+[    8.240851] sd 0:0:0:0: [sda] Write cache: enabled, read cache: enabled, supports DPO and FUA
+[    8.244845] qcom-cpufreq-osm 179c0000.cpufreq: CPU speed bin 2
+[    8.245448] qcom-cpufreq-osm 179c0000.cpufreq: OSM clock: cmd=0x2 cfg=0x102
+[    8.267517] qcom-cpr3 179c8000.power-controller: thread 0 initialized with 22 OPPs
+[    8.267811] sd 0:0:0:5: [sdf] 4096 4096-byte logical blocks: (16.8 MB/16.0 MiB)
+[    8.268392] sd 0:0:0:5: [sdf] Write Protect is off
+[    8.268840] sd 0:0:0:0: [sda] Preferred minimum I/O size 524288 bytes
+[    8.268866] sd 0:0:0:0: [sda] Optimal transfer size 524288 bytes
+[    8.298250]  sdc: sdc1
+[    8.298588]  sdd: sdd1 sdd2
+[    8.298856]  sde: sde1 sde2 sde3 sde4 sde5 sde6 sde7 sde8 sde9 sde10 sde11 sde12 sde13 sde14 sde15 sde16 sde17 sde18 sde19 sde20 sde21 sde22 sde23 sde24 sde25 sde26 sde27 sde28 sde29 sde30 sde31 sde32 sde33 sde34 sde35 sde36 sde37 sde38 sde39 sde40 sde41 sde42 sde43 sde44 sde45 sde46 sde47 sde48
+[    8.298963] sd 0:0:0:3: [sdd] Attached SCSI disk
+[    8.299453]  sdb: sdb1
+[    8.300507] sd 0:0:0:1: [sdb] Attached SCSI disk
+[    8.303518] sd 0:0:0:4: [sde] Attached SCSI disk
+[    8.307624] sd 0:0:0:5: [sdf] Mode Sense: 00 32 00 10
+[    8.308121] qcom-cpr3 179c8000.power-controller: thread 1 initialized with 30 OPPs
+[    8.310882] sd 0:0:0:2: [sdc] Attached SCSI disk
+[    8.322177] sd 0:0:0:5: [sdf] Write cache: enabled, read cache: enabled, supports DPO and FUA
+[    8.329602]  sda: sda1 sda2 sda3 sda4 sda5 sda6 sda7 sda8 sda9 sda10 sda11 sda12 sda13 sda14 sda15 sda16
+[    8.330491] panel-essential-nt35597 c994000.dsi.0: layout center: 1312x2560 mode, DSC 2 x 720x32 slices, DDIC columns 0..1439
+[    8.330641] msm_dpu c901000.display-controller: bound c994000.dsi (ops dsi_ops)
+[    8.332417] msm_dpu c901000.display-controller: bound c990000.displayport-controller (ops msm_dp_display_comp_ops)
+[    8.332834] sd 0:0:0:5: [sdf] Preferred minimum I/O size 524288 bytes
+[    8.332844] sd 0:0:0:5: [sdf] Optimal transfer size 524288 bytes
+[    8.336489] sd 0:0:0:0: [sda] Attached SCSI disk
+[    8.339626] adreno 5000000.gpu: supply vdd not found, using dummy regulator
+[    8.563512] adreno 5000000.gpu: supply vddcx not found, using dummy regulator
+[    8.573775] msm_dpu c901000.display-controller: bound 5000000.gpu (ops a3xx_ops)
+[    8.589396] Console: switching to colour dummy device 80x25
+[    8.590972]  sdf: sdf1 sdf2 sdf3
+[    8.593022] sd 0:0:0:5: [sdf] Attached SCSI disk
+[    8.595035] [drm:dpu_kms_hw_init:1168] dpu hardware revision:0x30000000
+[    8.595405] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d8a5500, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    8.595430] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[    8.595446] arm-smmu cd00000.iommu: FSYNR0 = 00000021 [S1CBNDX=0 PNU PLVL=1]
+[    8.595494] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d8fbd00, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    8.595511] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[    8.595525] arm-smmu cd00000.iommu: FSYNR0 = 00000021 [S1CBNDX=0 PNU PLVL=1]
+[    8.595563] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d915f00, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    8.595580] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[    8.595595] arm-smmu cd00000.iommu: FSYNR0 = 00000021 [S1CBNDX=0 PNU PLVL=1]
+[    8.595711] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d92ff00, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    8.595827] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[    8.595917] arm-smmu cd00000.iommu: FSYNR0 = 00000021 [S1CBNDX=0 PNU PLVL=1]
+[    8.596046] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d9a7600, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    8.596150] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[    8.596238] arm-smmu cd00000.iommu: FSYNR0 = 00000021 [S1CBNDX=0 PNU PLVL=1]
+[    8.596365] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9da0bf00, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    8.596469] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[    8.596557] arm-smmu cd00000.iommu: FSYNR0 = 00000021 [S1CBNDX=0 PNU PLVL=1]
+[    8.596686] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9da71c00, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    8.596791] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[    8.596879] arm-smmu cd00000.iommu: FSYNR0 = 00000021 [S1CBNDX=0 PNU PLVL=1]
+[    8.597008] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9dad8c00, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    8.597113] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[    8.597201] arm-smmu cd00000.iommu: FSYNR0 = 00000021 [S1CBNDX=0 PNU PLVL=1]
+[    8.597330] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9db3f400, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    8.597435] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[    8.597524] arm-smmu cd00000.iommu: FSYNR0 = 00000021 [S1CBNDX=0 PNU PLVL=1]
+[    8.597705] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9dba4000, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    8.597812] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[    8.597901] arm-smmu cd00000.iommu: FSYNR0 = 00000021 [S1CBNDX=0 PNU PLVL=1]
+[    8.603034] [drm] Initialized msm 1.13.0 for c901000.display-controller on minor 1
+[    8.603241] msm_dpu c901000.display-controller: Direct firmware load for qcom/a530_pm4.fw failed with error -2
+[    8.603257] msm_dpu c901000.display-controller: [drm:adreno_request_fw] *ERROR* failed to load a530_pm4.fw
+[    8.628977] ------------[ cut here ]------------
+[    8.628984] pclk0_clk_src: rcg didn't update its configuration.
+[    8.629025] WARNING: drivers/clk/qcom/clk-rcg2.c:136 at update_config+0xd4/0xe4, CPU#7: kworker/u34:4/94
+[    8.629038] Modules linked in:
+[    8.629050] CPU: 7 UID: 0 PID: 94 Comm: kworker/u34:4 Not tainted 7.3.0-rc5-ge27636697518-dirty #98 PREEMPT 
+[    8.629055] Hardware name: Essential PH-1 (DT)
+[    8.629062] Workqueue: events_unbound deferred_probe_work_func
+[    8.629070] pstate: 60000005 (nZCv daif -PAN -UAO -TCO -DIT -SSBS BTYPE=--)
+[    8.629074] pc : update_config+0xd4/0xe4
+[    8.629079] lr : update_config+0xd4/0xe4
+[    8.629083] sp : ffff800080b5a7a0
+[    8.629085] x29: ffff800080b5a7b0 x28: ffff000081495740 x27: 0000000000000000
+[    8.629090] x26: ffff000081495740 x25: 0000000000000000 x24: 00000000067dc650
+[    8.629095] x23: ffffb6593e745ec0 x22: 00000000067dc647 x21: ffffb6593e054bc8
+[    8.629100] x20: ffffb6593e745ea8 x19: 0000000000000000 x18: fffffffffffeaa08
+[    8.629105] x17: 000000000000ea5f x16: 0000000000000006 x15: fffffffffffea9c8
+[    8.629110] x14: 0000000000000040 x13: 2e6e6f6974617275 x12: 6769666e6f632073
+[    8.629114] x11: 7469206574616470 x10: 752074276e646964 x9 : 72756769666e6f63
+[    8.629119] x8 : 0000000000000004 x7 : ffffb6593e4fe988 x6 : ffff800080b5a560
+[    8.629123] x5 : 0000000000000000 x4 : 0000000000000000 x3 : 00000000ffffffff
+[    8.629128] x2 : 0000000000000000 x1 : 0000000000000000 x0 : ffff000080e5e180
+[    8.629133] Call trace:
+[    8.629141]  update_config+0xd4/0xe4 (P)
+[    8.629150]  clk_rcg2_configure+0xb8/0xc0
+[    8.629154]  clk_pixel_set_rate+0x130/0x180
+[    8.629158]  clk_change_rate+0x550/0x59c
+[    8.629165]  clk_change_rate+0x130/0x59c
+[    8.629169]  clk_change_rate+0x130/0x59c
+[    8.629173]  clk_change_rate+0x130/0x59c
+[    8.629177]  clk_change_rate+0x130/0x59c
+[    8.629182]  clk_change_rate+0x130/0x59c
+[    8.629186]  clk_change_rate+0x130/0x59c
+[    8.629191]  clk_core_set_rate_nolock+0x1d0/0x444
+[    8.629197]  clk_set_rate+0x38/0x14c
+[    8.629202]  _set_opp+0x140/0x5c0
+[    8.629211]  dev_pm_opp_set_rate+0x134/0x2c4
+[    8.629216]  dsi_link_clk_set_rate_6g+0x58/0x144
+[    8.629221]  msm_dsi_host_power_on+0xa8/0x968
+[    8.629226]  dsi_mgr_bridge_pre_enable+0x19c/0x3bc
+[    8.629231]  drm_atomic_bridge_chain_pre_enable+0x15c/0x1c0
+[    8.629238]  drm_atomic_helper_commit_encoder_bridge_pre_enable+0xb4/0xfc
+[    8.629243]  drm_atomic_helper_commit_modeset_enables+0x28/0x58
+[    8.629246]  msm_atomic_commit_tail+0x1b8/0xe00
+[    8.629252]  commit_tail+0xa4/0x1a0
+[    8.629256]  drm_atomic_helper_commit+0x178/0x1a0
+[    8.629260]  drm_atomic_commit+0x8c/0xd0
+[    8.629264]  drm_client_modeset_commit_atomic+0x214/0x280
+[    8.629269]  drm_client_modeset_commit_locked+0x60/0x178
+[    8.629272]  drm_client_modeset_commit+0x2c/0x60
+[    8.629275]  __drm_fb_helper_restore_fbdev_mode_unlocked.part.0+0x84/0x8c
+[    8.629280]  drm_fb_helper_set_par+0x58/0x74
+[    8.629283]  fbcon_init+0x4c0/0x4e4
+[    8.629287]  visual_init+0xb4/0x104
+[    8.629292]  do_bind_con_driver.isra.0+0x1c4/0x360
+[    8.629296]  do_take_over_console+0x1c0/0x214
+[    8.629301]  do_fbcon_takeover+0x78/0xf4
+[    8.629304]  fbcon_fb_registered+0x17c/0x1e8
+[    8.629307]  do_register_framebuffer+0x19c/0x250
+[    8.629312]  register_framebuffer+0x28/0x50
+[    8.629316]  __drm_fb_helper_initial_config_and_unlock+0x324/0x5a0
+[    8.629321]  drm_fb_helper_initial_config+0x38/0x44
+[    8.629324]  drm_fbdev_client_hotplug+0x7c/0xd4
+[    8.629329]  drm_client_register+0x58/0x9c
+[    8.629337]  drm_fbdev_client_setup+0xa4/0x1c0
+[    8.629343]  drm_client_setup+0xac/0xe0
+[    8.629347]  msm_drm_kms_post_init+0x28/0x40
+[    8.629351]  msm_drm_init+0x15c/0x1d0
+[    8.629354]  msm_drm_bind+0x48/0x60
+[    8.629357]  try_to_bring_up_aggregate_device+0x16c/0x1e0
+[    8.629361]  __component_add+0xa4/0x170
+[    8.629364]  component_add+0x14/0x20
+[    8.629367]  dsi_dev_attach+0x20/0x38
+[    8.629371]  dsi_host_attach+0xec/0x178
+[    8.629374]  mipi_dsi_attach+0x2c/0x50
+[    8.629376]  essential_nt35597_probe+0x39c/0x3e0
+[    8.629379]  mipi_dsi_drv_probe+0x1c/0x28
+[    8.629383]  really_probe+0xbc/0x2c0
+[    8.629387]  __driver_probe_device+0x11c/0x17c
+[    8.629390]  driver_probe_device+0xb4/0x118
+[    8.629394]  __device_attach_driver+0xa4/0x108
+[    8.629397]  bus_for_each_drv+0x84/0xe4
+[    8.629400]  __device_attach+0x9c/0x1a0
+[    8.629403]  device_initial_probe+0x54/0x5c
+[    8.629406]  bus_probe_device+0x34/0x98
+[    8.629409]  device_add+0x608/0x828
+[    8.629412]  mipi_dsi_device_register_full+0xd8/0x168
+[    8.629415]  mipi_dsi_host_register+0xb8/0x178
+[    8.629418]  msm_dsi_host_register+0x3c/0x58
+[    8.629421]  msm_dsi_manager_register+0x148/0x220
+[    8.629425]  dsi_dev_probe+0x18c/0x220
+[    8.629428]  platform_probe+0x80/0xb8
+[    8.629432]  really_probe+0xbc/0x2c0
+[    8.629436]  __driver_probe_device+0x11c/0x17c
+[    8.629439]  driver_probe_device+0xb4/0x118
+[    8.629442]  __device_attach_driver+0xa4/0x108
+[    8.629446]  bus_for_each_drv+0x84/0xe4
+[    8.629448]  __device_attach+0x9c/0x1a0
+[    8.629452]  device_initial_probe+0x54/0x5c
+[    8.629455]  bus_probe_device+0x34/0x98
+[    8.629458]  deferred_probe_work_func+0x88/0xc0
+[    8.629462]  process_one_work+0x18c/0x4f0
+[    8.629467]  worker_thread+0x18c/0x2e8
+[    8.629470]  kthread+0x12c/0x140
+[    8.629474]  ret_from_fork+0x10/0x20
+[    8.629478] ---[ end trace 0000000000000000 ]---
+[    8.630216] ------------[ cut here ]------------
+[    8.630217] byte0_clk_src: rcg didn't update its configuration.
+[    8.630232] WARNING: drivers/clk/qcom/clk-rcg2.c:136 at update_config+0xd4/0xe4, CPU#7: kworker/u34:4/94
+[    8.630236] Modules linked in:
+[    8.630239] CPU: 7 UID: 0 PID: 94 Comm: kworker/u34:4 Tainted: G        W           7.3.0-rc5-ge27636697518-dirty #98 PREEMPT 
+[    8.630243] Tainted: [W]=WARN
+[    8.630244] Hardware name: Essential PH-1 (DT)
+[    8.630246] Workqueue: events_unbound deferred_probe_work_func
+[    8.630249] pstate: 60000005 (nZCv daif -PAN -UAO -TCO -DIT -SSBS BTYPE=--)
+[    8.630253] pc : update_config+0xd4/0xe4
+[    8.630255] lr : update_config+0xd4/0xe4
+[    8.630258] sp : ffff800080b5a860
+[    8.630259] x29: ffff800080b5a870 x28: ffff000081495740 x27: 0000000000000000
+[    8.630263] x26: ffff000081495740 x25: 0000000000000000 x24: 0000000004de4ca9
+[    8.630266] x23: 0000000004de54b5 x22: 0000000004de54bc x21: ffffb6593e054bf8
+[    8.630270] x20: ffffb6593e747018 x19: 0000000000000000 x18: fffffffffffebe98
+[    8.630274] x17: 000000000000ea5f x16: 0000000000000006 x15: fffffffffffebe58
+[    8.630277] x14: 0000000000000040 x13: 2e6e6f6974617275 x12: 6769666e6f632073
+[    8.630281] x11: 7469206574616470 x10: 752074276e646964 x9 : 72756769666e6f63
+[    8.630284] x8 : 0000000000000004 x7 : ffffb6593e4fe988 x6 : ffff800080b5a620
+[    8.630288] x5 : 0000000000000000 x4 : 0000000000000000 x3 : 00000000ffffffff
+[    8.630291] x2 : 0000000000000000 x1 : 0000000000000000 x0 : ffff000080e5e180
+[    8.630295] Call trace:
+[    8.630296]  update_config+0xd4/0xe4 (P)
+[    8.630299]  clk_rcg2_configure+0xb8/0xc0
+[    8.630302]  clk_byte2_set_rate+0xdc/0x120
+[    8.630306]  clk_change_rate+0x550/0x59c
+[    8.630309]  clk_change_rate+0x130/0x59c
+[    8.630312]  clk_change_rate+0x130/0x59c
+[    8.630315]  clk_change_rate+0x130/0x59c
+[    8.630319]  clk_change_rate+0x130/0x59c
+[    8.630322]  clk_core_set_rate_nolock+0x1d0/0x444
+[    8.630326]  clk_set_rate+0x38/0x14c
+[    8.630329]  _set_opp+0x140/0x5c0
+[    8.630333]  dev_pm_opp_set_rate+0x134/0x2c4
+[    8.630337]  dsi_link_clk_set_rate_6g+0x58/0x144
+[    8.630341]  msm_dsi_host_power_on+0xa8/0x968
+[    8.630345]  dsi_mgr_bridge_pre_enable+0x19c/0x3bc
+[    8.630349]  drm_atomic_bridge_chain_pre_enable+0x15c/0x1c0
+[    8.630353]  drm_atomic_helper_commit_encoder_bridge_pre_enable+0xb4/0xfc
+[    8.630356]  drm_atomic_helper_commit_modeset_enables+0x28/0x58
+[    8.630359]  msm_atomic_commit_tail+0x1b8/0xe00
+[    8.630362]  commit_tail+0xa4/0x1a0
+[    8.630365]  drm_atomic_helper_commit+0x178/0x1a0
+[    8.630367]  drm_atomic_commit+0x8c/0xd0
+[    8.630370]  drm_client_modeset_commit_atomic+0x214/0x280
+[    8.630373]  drm_client_modeset_commit_locked+0x60/0x178
+[    8.630375]  drm_client_modeset_commit+0x2c/0x60
+[    8.630377]  __drm_fb_helper_restore_fbdev_mode_unlocked.part.0+0x84/0x8c
+[    8.630380]  drm_fb_helper_set_par+0x58/0x74
+[    8.630383]  fbcon_init+0x4c0/0x4e4
+[    8.630386]  visual_init+0xb4/0x104
+[    8.630389]  do_bind_con_driver.isra.0+0x1c4/0x360
+[    8.630393]  do_take_over_console+0x1c0/0x214
+[    8.630397]  do_fbcon_takeover+0x78/0xf4
+[    8.630400]  fbcon_fb_registered+0x17c/0x1e8
+[    8.630402]  do_register_framebuffer+0x19c/0x250
+[    8.630406]  register_framebuffer+0x28/0x50
+[    8.630410]  __drm_fb_helper_initial_config_and_unlock+0x324/0x5a0
+[    8.630413]  drm_fb_helper_initial_config+0x38/0x44
+[    8.630416]  drm_fbdev_client_hotplug+0x7c/0xd4
+[    8.630419]  drm_client_register+0x58/0x9c
+[    8.630423]  drm_fbdev_client_setup+0xa4/0x1c0
+[    8.630427]  drm_client_setup+0xac/0xe0
+[    8.630430]  msm_drm_kms_post_init+0x28/0x40
+[    8.630435]  msm_drm_init+0x15c/0x1d0
+[    8.630438]  msm_drm_bind+0x48/0x60
+[    8.630441]  try_to_bring_up_aggregate_device+0x16c/0x1e0
+[    8.630444]  __component_add+0xa4/0x170
+[    8.630448]  component_add+0x14/0x20
+[    8.630451]  dsi_dev_attach+0x20/0x38
+[    8.630454]  dsi_host_attach+0xec/0x178
+[    8.630457]  mipi_dsi_attach+0x2c/0x50
+[    8.630460]  essential_nt35597_probe+0x39c/0x3e0
+[    8.630463]  mipi_dsi_drv_probe+0x1c/0x28
+[    8.630465]  really_probe+0xbc/0x2c0
+[    8.630468]  __driver_probe_device+0x11c/0x17c
+[    8.630472]  driver_probe_device+0xb4/0x118
+[    8.630475]  __device_attach_driver+0xa4/0x108
+[    8.630478]  bus_for_each_drv+0x84/0xe4
+[    8.630480]  __device_attach+0x9c/0x1a0
+[    8.630483]  device_initial_probe+0x54/0x5c
+[    8.630487]  bus_probe_device+0x34/0x98
+[    8.630490]  device_add+0x608/0x828
+[    8.630492]  mipi_dsi_device_register_full+0xd8/0x168
+[    8.630495]  mipi_dsi_host_register+0xb8/0x178
+[    8.630497]  msm_dsi_host_register+0x3c/0x58
+[    8.630501]  msm_dsi_manager_register+0x148/0x220
+[    8.630505]  dsi_dev_probe+0x18c/0x220
+[    8.630508]  platform_probe+0x80/0xb8
+[    8.630512]  really_probe+0xbc/0x2c0
+[    8.630515]  __driver_probe_device+0x11c/0x17c
+[    8.630518]  driver_probe_device+0xb4/0x118
+[    8.630521]  __device_attach_driver+0xa4/0x108
+[    8.630524]  bus_for_each_drv+0x84/0xe4
+[    8.630527]  __device_attach+0x9c/0x1a0
+[    8.630530]  device_initial_probe+0x54/0x5c
+[    8.630533]  bus_probe_device+0x34/0x98
+[    8.630536]  deferred_probe_work_func+0x88/0xc0
+[    8.630539]  process_one_work+0x18c/0x4f0
+[    8.630542]  worker_thread+0x18c/0x2e8
+[    8.630545]  kthread+0x12c/0x140
+[    8.630548]  ret_from_fork+0x10/0x20
+[    8.630551] ---[ end trace 0000000000000000 ]---
+[    8.738107] qcom,pmic-typec 800f000.spmi:pmic@2:typec@1300: VBUS did not turn on
+[    8.874739] panel-essential-nt35597 c994000.dsi.0: power mode after init: 0x9c (read returned 1)
+[    8.883691] ------------[ cut here ]------------
+[    8.883712] Unbalanced enable for IRQ 117
+[    8.883784] WARNING: kernel/irq/manage.c:775 at __enable_irq+0x4c/0x80, CPU#0: kworker/0:2/79
+[    8.883841] Modules linked in:
+[    8.883871] CPU: 0 UID: 0 PID: 79 Comm: kworker/0:2 Tainted: G        W           7.3.0-rc5-ge27636697518-dirty #98 PREEMPT 
+[    8.883910] Tainted: [W]=WARN
+[    8.883921] Hardware name: Essential PH-1 (DT)
+[    8.883937] Workqueue: events wled_ovp_work
+[    8.883978] pstate: 600000c5 (nZCv daIF -PAN -UAO -TCO -DIT -SSBS BTYPE=--)
+[    8.884005] pc : __enable_irq+0x4c/0x80
+[    8.884038] lr : __enable_irq+0x4c/0x80
+[    8.884069] sp : ffff800080ac3d20
+[    8.884081] x29: ffff800080ac3d20 x28: 0000000000000000 x27: 0000000000000000
+[    8.884123] x26: 0000000000000000 x25: 0000000000000000 x24: ffff00008005e605
+[    8.884164] x23: ffff000087f02728 x22: ffff0000f9affe00 x21: ffff00008005e600
+[    8.884207] x20: ffff000087f02720 x19: 0000000000000075 x18: 000000000000000a
+[    8.884247] x17: 000000040044ffff x16: 04500072b5503510 x15: 0000000000000000
+[    8.884289] x14: 0000000000000000 x13: 3731312051524920 x12: 726f6620656c6261
+[    8.884330] x11: ffffb6593e4fea08 x10: 0000000000000319 x9 : ffffb6593e4fea08
+[    8.884372] x8 : 3fffffffffffefff x7 : ffffb6593e556a08 x6 : 0000000000000000
+[    8.884412] x5 : 0000000000000000 x4 : 0000000000000000 x3 : 00000000ffffffff
+[    8.884451] x2 : 0000000000000000 x1 : 0000000000000000 x0 : ffff000080a84100
+[    8.884493] Call trace:
+[    8.884506]  __enable_irq+0x4c/0x80 (P)
+[    8.884545]  enable_irq+0x74/0xe4
+[    8.884581]  wled_ovp_work+0x14/0x20
+[    8.884615]  process_one_work+0x18c/0x4f0
+[    8.884656]  worker_thread+0x18c/0x2e8
+[    8.884692]  kthread+0x12c/0x140
+[    8.884725]  ret_from_fork+0x10/0x20
+[    8.884761] ---[ end trace 0000000000000000 ]---
+[    8.944344] Console: switching to colour frame buffer device 164x160
+[    9.121747] msm_dpu c901000.display-controller: [drm] fb0: msmdrmfb frame buffer device
+[    9.126118] input: Volume keys as /devices/platform/gpio-keys/input/input2
+[    9.128523] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[    9.131250] Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[    9.133644] Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+[    9.137234] clk: Not disabling unused clocks
+[    9.138711] PM: genpd: Not disabling unused power domains
+[    9.144695] ALSA device list:
+[    9.146105]   No soundcards found.
+[    9.148736] Freeing unused kernel memory: 2496K
+[    9.150544] Run /init as init process
+[    9.152129]   with arguments:
+[    9.153461]     /init
+[    9.154783]   with environment:
+[    9.156299]     HOME=/
+[    9.157532]     TERM=linux
+[    9.197410] + 
+[    9.197425] mount
+[    9.198881]  -t
+[    9.200350]  configfs
+[    9.202599]  none
+[    9.204139]  /sys/kernel/config
+
+[    9.208667] xhci-hcd xhci-hcd.2.auto: xHCI Host Controller
+[    9.209934] + 
+[    9.210000] echo
+[    9.210124] xhci-hcd xhci-hcd.2.auto: new USB bus registered, assigned bus number 1
+[    9.211086]  'initramfs: setting up USB gadget'
+[    9.212367] xhci-hcd xhci-hcd.2.auto: hcc params 0x0230fe65 hci version 0x110 quirks 0x0000808002000010
+
+[    9.214571] xhci-hcd xhci-hcd.2.auto: irq 123, io mem 0x0a800000
+[    9.215565] initramfs: setting up USB gadget
+[    9.216566] xhci-hcd xhci-hcd.2.auto: xHCI Host Controller
+[    9.217423] + 
+[    9.218398] xhci-hcd xhci-hcd.2.auto: new USB bus registered, assigned bus number 2
+[    9.219399] G=/sys/kernel/config/usb_gadget/g1
+
+[    9.219450] + 
+[    9.220501] xhci-hcd xhci-hcd.2.auto: Host supports USB 3.0 SuperSpeed
+[    9.221338] mkdir
+[    9.223906] hub 1-0:1.0: USB hub found
+[    9.224258]  -p
+[    9.225363] hub 1-0:1.0: 1 port detected
+[    9.226142]  /sys/kernel/config/usb_gadget/g1/strings/0x409
+[    9.228154] usb usb2: We don't know the algorithms for LPM for this host, disabling LPM.
+[    9.229143]  /sys/kernel/config/usb_gadget/g1/configs/c.1
+[    9.231038]  /sys/kernel/config/usb_gadget/g1/functions/acm.usb0
+[    9.231098] hub 2-0:1.0: USB hub found
+
+[    9.235327] hub 2-0:1.0: 1 port detected
+[    9.235337] + 
+[    9.236374] echo
+[    9.237398]  0x1d6b
+
+[    9.240922] + 
+[    9.240943] echo
+[    9.241970]  0x0104
+
+[    9.245342] + 
+[    9.245346] echo
+[    9.246387]  Essential
+
+[    9.249535] + 
+[    9.249544] echo
+[    9.250560]  'PH-1 mainline'
+
+[    9.253568] + 
+[    9.253570] echo
+[    9.254570]  mata0001
+
+[    9.257552] + 
+[    9.257567] ln
+[    9.258567]  -s
+[    9.259555]  /sys/kernel/config/usb_gadget/g1/functions/acm.usb0
+[    9.260468]  /sys/kernel/config/usb_gadget/g1/configs/c.1/
+
+[    9.266006] + 
+[    9.266010] mkdir
+[    9.267054]  -p
+[    9.267997]  /sys/kernel/config/usb_gadget/g1/functions/ncm.usb0
+
+[    9.273854] + 
+[    9.273858] echo
+[    9.274764]  02:00:00:4d:41:01
+
+[    9.277512] + 
+[    9.277516] echo
+[    9.278413]  02:00:00:4d:41:02
+
+[    9.281131] + 
+[    9.281135] ln
+[    9.282022]  -s
+[    9.282905]  /sys/kernel/config/usb_gadget/g1/functions/ncm.usb0
+[    9.283808]  /sys/kernel/config/usb_gadget/g1/configs/c.1/
+
+[    9.292428] + 
+[    9.292432] sleep
+[    9.293319]  2
+
+[    9.771625] Bluetooth: hci0: QCA preshutdown_cmd failed (-56)
+[   10.319762] usb 1-1: new low-speed USB device number 2 using xhci-hcd
+[   10.471040] usb 1-1: No LPM exit latency info found, disabling LPM.
+[   11.300526] + 
+[   11.300543] ls
+[   11.302009]  /sys/class/udc
+
+[   11.314472] + 
+[   11.314486] cat
+[   11.317158]  /sys/kernel/config/usb_gadget/g1/UDC
+
+[   11.332567] + 
+[   11.332582] echo
+[   11.333619]  'initramfs: UDC='
+
+[   11.336723] initramfs: UDC=
+[   11.337949] + 
+[   11.337952] sleep
+[   11.338970]  1
+
+[   12.346387] + 
+[   12.346415] ip
+[   12.348309]  addr
+[   12.349284]  add
+[   12.350255]  172.16.42.1/24
+[   12.351201]  dev
+[   12.352299]  usb0
+
+[   12.361003] ip: can't find device 'usb0'
+[   12.364085] + 
+[   12.364108] ip
+[   12.366197]  link
+[   12.368017]  set
+[   12.369009]  usb0
+[   12.369987]  up
+
+[   12.377026] ip: ioctl 0x8913 failed: No such device
+[   12.380523] + 
+[   12.380536] echo
+[   12.382854]  'initramfs: usb0 up at 172.16.42.1'
+
+[   12.387734] initramfs: usb0 up at 172.16.42.1
+[   12.388964] + 
+[   12.388969] /usr/sbin/dropbear
+[   12.390052]  -R
+[   12.391126]  -E
+[   12.392242]  -p
+[   12.393358]  22
+
+[   12.404493] [233] Jan 01 21:45:12 Running in background
+[   12.404800] + 
+[   12.405358] echo
+[   12.407173]  'initramfs: dropbear started'
+
+[   12.411503] initramfs: dropbear started
+[   12.413040] + 
+[   12.413044] hostname
+[   12.414414]  mata
+
+[   12.422843] + 
+[   12.422863] ls
+[   12.423161] + 
+[   12.424522]  -d
+[   12.424530]  /sys/bus/scsi/devices/0:0:0:49488
+
+[   12.434628] head
+[   12.434636]  -1
+
+[   12.442035] + 
+[   12.442053] W=/sys/bus/scsi/devices/0:0:0:49488
+
+[   12.446539] + 
+[   12.446549] '['
+[   12.448158]  -n
+[   12.449529]  /sys/bus/scsi/devices/0:0:0:49488
+[   12.450972]  ]
+
+[   12.454933] + 
+[   12.454939] break
+
+[   12.459086] + 
+[   12.459094] '['
+[   12.460656]  -n
+[   12.461997]  /sys/bus/scsi/devices/0:0:0:49488
+[   12.463297]  ]
+
+[   12.467570] + 
+[   12.467576] echo
+[   12.468628]  on
+
+[   12.480029] + 
+[   12.480076] cat
+[   12.487559]  /sys/bus/scsi/devices/0:0:0:49488/power/control
+
+[   12.494552] + 
+[   12.494559] echo
+[   12.495565]  'initramfs: UFS device WLUN runtime PM on'
+
+[   12.498814] initramfs: UFS device WLUN runtime PM on
+[   12.500134] + 
+[   12.500145] mkdir
+[   12.501209]  -p
+[   12.502284]  /dev/disk/by-partlabel
+
+[   12.511612] + 
+[   12.511626] grep
+[   12.512298]  PARTNAME
+[   12.512456] + 
+[   12.512955]  /sys/class/block/sda1/uevent
+[   12.514608] cut
+
+[   12.516818]  '-d='
+[   12.516827]  -f2
+
+[   12.523412] + 
+[   12.523417] n=bspdata
+
+[   12.526611] + 
+[   12.526617] '['
+[   12.527558]  -n
+[   12.528762]  bspdata
+[   12.529974]  ]
+
+[   12.535962] + 
+[   12.536002] basename
+[   12.537959]  /sys/class/block/sda1
+
+[   12.543880] + 
+[   12.543888] ln
+[   12.544889]  -sf
+[   12.545866]  /dev/sda1
+[   12.546842]  /dev/disk/by-partlabel/bspdata
+
+[   12.553272] + 
+[   12.553285] grep
+[   12.553522] + 
+[   12.554650]  PARTNAME
+[   12.556196] cut
+[   12.557543]  /sys/class/block/sda10/uevent
+[   12.558911]  '-d='
+
+[   12.560951]  -f2
+
+[   12.566748] + 
+[   12.566757] n=box
+
+[   12.570139] + 
+[   12.570145] '['
+[   12.571253]  -n
+[   12.572387]  box
+[   12.572392]  ]
+
+[   12.577627] + 
+[   12.577659] basename
+[   12.580351]  /sys/class/block/sda10
+
+[   12.585015] + 
+[   12.585023] ln
+[   12.586058]  -sf
+[   12.587067]  /dev/sda10
+[   12.588102]  /dev/disk/by-partlabel/box
+
+[   12.593745] + 
+[   12.593759] grep
+[   12.594152] + 
+[   12.595030]  PARTNAME
+[   12.596475] cut
+[   12.597030]  /sys/class/block/sda11/uevent
+[   12.598398]  '-d='
+
+[   12.600422]  -f2
+
+[   12.605616] + 
+[   12.605624] n=logbk
+
+[   12.608815] + 
+[   12.608825] '['
+[   12.610115]  -n
+[   12.611335]  logbk
+[   12.612608]  ]
+
+[   12.617013] + 
+[   12.617045] basename
+[   12.621209]  /sys/class/block/sda11
+
+[   12.634204] + 
+[   12.634214] ln
+[   12.635457]  -sf
+[   12.636723]  /dev/sda11
+[   12.637957]  /dev/disk/by-partlabel/logbk
+
+[   12.645493] + 
+[   12.645498] grep
+[   12.645830] + 
+[   12.646009]  PARTNAME
+[   12.647370] cut
+[   12.648855]  /sys/class/block/sda12/uevent
+[   12.650062]  '-d='
+
+[   12.653182]  -f2
+
+[   12.660160] + 
+[   12.660170] n=ftmboot
+
+[   12.663361] + 
+[   12.663367] '['
+[   12.664459]  -n
+[   12.665889]  ftmboot
+[   12.667243]  ]
+
+[   12.671889] + 
+[   12.671896] basename
+[   12.672605]  /sys/class/block/sda12
+
+[   12.675359] + 
+[   12.675365] ln
+[   12.676066]  -sf
+[   12.676745]  /dev/sda12
+[   12.677422]  /dev/disk/by-partlabel/ftmboot
+
+[   12.682251] + 
+[   12.682269] grep
+[   12.682539] + 
+[   12.683839]  PARTNAME
+[   12.683843]  /sys/class/block/sda13/uevent
+
+[   12.690044] cut
+[   12.690053]  '-d='
+[   12.691239]  -f2
+
+[   12.696200] + 
+[   12.696235] n=ftmsys
+
+[   12.702552] + 
+[   12.702563] '['
+[   12.703974]  -n
+[   12.705367]  ftmsys
+[   12.706756]  ]
+
+[   12.711821] + 
+[   12.711833] basename
+[   12.713075]  /sys/class/block/sda13
+
+[   12.717955] + 
+[   12.717965] ln
+[   12.719085]  -sf
+[   12.720275]  /dev/sda13
+[   12.721805]  /dev/disk/by-partlabel/ftmsys
+
+[   12.729044] + 
+[   12.729057] cut
+[   12.729084] + 
+[   12.729723]  '-d='
+[   12.731297] grep
+[   12.731970]  -f2
+
+[   12.733565]  PARTNAME
+[   12.735739]  /sys/class/block/sda14/uevent
+
+[   12.739474] + 
+[   12.739480] n=ftmdata
+
+[   12.741013] + 
+[   12.741017] '['
+[   12.741515]  -n
+[   12.742008]  ftmdata
+[   12.742506]  ]
+
+[   12.744975] + 
+[   12.745016] basename
+[   12.748310]  /sys/class/block/sda14
+
+[   12.752941] + 
+[   12.752951] ln
+[   12.754068]  -sf
+[   12.755170]  /dev/sda14
+[   12.756261]  /dev/disk/by-partlabel/ftmdata
+
+[   12.764122] + 
+[   12.764139] grep
+[   12.764308] + 
+[   12.765678]  PARTNAME
+[   12.766999] cut
+[   12.768222]  /sys/class/block/sda15/uevent
+
+[   12.770876]  '-d='
+[   12.770881]  -f2
+
+[   12.773492] + 
+[   12.773497] n=raw
+
+[   12.775317] + 
+[   12.775322] '['
+[   12.776467]  -n
+[   12.777767]  raw
+[   12.779056]  ]
+
+[   12.783890] + 
+[   12.783903] basename
+[   12.785091]  /sys/class/block/sda15
+
+[   12.789775] + 
+[   12.789786] ln
+[   12.790896]  -sf
+[   12.792025]  /dev/sda15
+[   12.793063]  /dev/disk/by-partlabel/raw
+
+[   12.800225] + 
+[   12.800244] grep
+[   12.800622] + 
+[   12.801914]  PARTNAME
+[   12.802571] cut
+[   12.804266]  /sys/class/block/sda16/uevent
+[   12.804846]  '-d='
+
+[   12.806638]  -f2
+
+[   12.810415] + 
+[   12.810421] n=userdata
+
+[   12.812198] + 
+[   12.812202] '['
+[   12.812782]  -n
+[   12.813354]  userdata
+[   12.814506]  ]
+
+[   12.819897] + 
+[   12.819911] basename
+[   12.821101]  /sys/class/block/sda16
+
+[   12.825761] + 
+[   12.825771] ln
+[   12.826888]  -sf
+[   12.827988]  /dev/sda16
+[   12.829029]  /dev/disk/by-partlabel/userdata
+
+[   12.836841] + 
+[   12.836860] grep
+[   12.836888] + 
+[   12.838531]  PARTNAME
+[   12.839450] cut
+[   12.840526]  /sys/class/block/sda2/uevent
+[   12.841170]  '-d='
+
+[   12.842553]  -f2
+
+[   12.846054] + 
+[   12.846059] n=nvrf
+
+[   12.848094] + 
+[   12.848103] '['
+[   12.849172]  -n
+[   12.850230]  nvrf
+[   12.851281]  ]
+
+[   12.856044] + 
+[   12.856058] basename
+[   12.857249]  /sys/class/block/sda2
+
+[   12.861992] + 
+[   12.862002] ln
+[   12.863058]  -sf
+[   12.864462]  /dev/sda2
+[   12.866105]  /dev/disk/by-partlabel/nvrf
+
+[   12.873325] + 
+[   12.873333] cut
+[   12.873438] + 
+[   12.874006]  '-d='
+[   12.876009] grep
+[   12.876631]  -f2
+[   12.877500]  PARTNAME
+
+[   12.879017]  /sys/class/block/sda3/uevent
+
+[   12.883763] + 
+[   12.883769] n=ssd
+
+[   12.885584] + 
+[   12.885588] '['
+[   12.886189]  -n
+[   12.886784]  ssd
+[   12.887377]  ]
+
+[   12.892755] + 
+[   12.892797] basename
+[   12.897779]  /sys/class/block/sda3
+
+[   12.902409] + 
+[   12.902419] ln
+[   12.903530]  -sf
+[   12.904664]  /dev/sda3
+[   12.906442]  /dev/disk/by-partlabel/ssd
+
+[   12.916330] + 
+[   12.916338] cut
+[   12.916513] + 
+[   12.917004]  '-d='
+[   12.919170] grep
+[   12.919820]  -f2
+
+[   12.928547]  PARTNAME
+[   12.928556]  /sys/class/block/sda4/uevent
+
+[   12.933445] + 
+[   12.933453] n=persist
+
+[   12.935349] + 
+[   12.935353] '['
+[   12.936247]  -n
+[   12.937159]  persist
+[   12.938075]  ]
+
+[   12.941378] + 
+[   12.941421] basename
+[   12.946421]  /sys/class/block/sda4
+
+[   12.951180] + 
+[   12.951189] ln
+[   12.952270]  -sf
+[   12.953307]  /dev/sda4
+[   12.954341]  /dev/disk/by-partlabel/persist
+
+[   12.961195] + 
+[   12.961203] cut
+[   12.961320] + 
+[   12.961870]  '-d='
+[   12.963829] grep
+[   12.964442]  -f2
+[   12.965373]  PARTNAME
+
+[   12.966919]  /sys/class/block/sda5/uevent
+
+[   12.971721] + 
+[   12.971726] n=misc
+
+[   12.973241] + 
+[   12.973245] '['
+[   12.973742]  -n
+[   12.974236]  misc
+[   12.974726]  ]
+
+[   12.979036] + 
+[   12.979080] basename
+[   12.984052]  /sys/class/block/sda5
+
+[   12.989539] + 
+[   12.989549] ln
+[   12.990615]  -sf
+[   12.991783]  /dev/sda5
+[   12.993667]  /dev/disk/by-partlabel/misc
+
+[   13.002381] + 
+[   13.002389] grep
+[   13.003058]  PARTNAME
+[   13.003328] + 
+[   13.003736]  /sys/class/block/sda6/uevent
+[   13.004893] cut
+
+[   13.006631]  '-d='
+[   13.008458]  -f2
+
+[   13.013362] + 
+[   13.013373] n=keystore
+
+[   13.016775] + 
+[   13.016786] '['
+[   13.018190]  -n
+[   13.019608]  keystore
+[   13.021542]  ]
+
+[   13.028312] + 
+[   13.028345] basename
+[   13.031483]  /sys/class/block/sda6
+
+[   13.036798] + 
+[   13.036803] ln
+[   13.037407]  -sf
+[   13.038007]  /dev/sda6
+[   13.038608]  /dev/disk/by-partlabel/keystore
+
+[   13.046240] + 
+[   13.046259] + 
+[   13.046266] grep
+[   13.046279]  PARTNAME
+[   13.047496] cut
+[   13.048297]  /sys/class/block/sda7/uevent
+[   13.049460]  '-d='
+
+[   13.051210]  -f2
+
+[   13.057868] + 
+[   13.057879] n=frp
+
+[   13.062489] + 
+[   13.062506] '['
+[   13.064701]  -n
+[   13.066833]  frp
+[   13.068982]  ]
+
+[   13.076467] + 
+[   13.076500] basename
+[   13.079721]  /sys/class/block/sda7
+
+[   13.082455] + 
+[   13.082460] ln
+[   13.083092]  -sf
+[   13.083733]  /dev/sda7
+[   13.084356]  /dev/disk/by-partlabel/frp
+
+[   13.089772] + 
+[   13.089795] grep
+[   13.089854] + 
+[   13.091741]  PARTNAME
+[   13.091745]  /sys/class/block/sda8/uevent
+
+[   13.097496] cut
+[   13.097504]  '-d='
+[   13.098549]  -f2
+
+[   13.103220] + 
+[   13.103229] n=system_a
+
+[   13.108640] + 
+[   13.108656] '['
+[   13.110810]  -n
+[   13.112994]  system_a
+[   13.115140]  ]
+
+[   13.122228] + 
+[   13.122261] basename
+[   13.124137]  /sys/class/block/sda8
+
+[   13.126748] + 
+[   13.126754] ln
+[   13.127386]  -sf
+[   13.128053]  /dev/sda8
+[   13.128678]  /dev/disk/by-partlabel/system_a
+
+[   13.133783] + 
+[   13.133805] grep
+[   13.133852] + 
+[   13.135768]  PARTNAME
+[   13.136949] cut
+[   13.137374]  /sys/class/block/sda9/uevent
+[   13.138538]  '-d='
+
+[   13.140179]  -f2
+
+[   13.145328] + 
+[   13.145340] n=system_b
+
+[   13.149169] + 
+[   13.149183] '['
+[   13.151133]  -n
+[   13.153109]  system_b
+[   13.155058]  ]
+
+[   13.161908] + 
+[   13.161940] basename
+[   13.164064]  /sys/class/block/sda9
+
+[   13.166658] + 
+[   13.166664] ln
+[   13.167300]  -sf
+[   13.167955]  /dev/sda9
+[   13.168539]  /dev/disk/by-partlabel/system_b
+
+[   13.173407] + 
+[   13.173414] grep
+[   13.173528] + 
+[   13.174001]  PARTNAME
+[   13.175196] cut
+[   13.175779]  /sys/class/block/sdb1/uevent
+[   13.176961]  '-d='
+
+[   13.178699]  -f2
+
+[   13.184017] + 
+[   13.184028] n=xbl_a
+
+[   13.187058] + 
+[   13.187065] '['
+[   13.188489]  -n
+[   13.190259]  xbl_a
+[   13.192059]  ]
+
+[   13.198374] + 
+[   13.198408] basename
+[   13.200170]  /sys/class/block/sdb1
+
+[   13.202514] + 
+[   13.202518] ln
+[   13.202970]  -sf
+[   13.203413]  /dev/sdb1
+[   13.204798]  /dev/disk/by-partlabel/xbl_a
+
+[   13.213967] + 
+[   13.213987] grep
+[   13.214099] + 
+[   13.215703]  PARTNAME
+[   13.216885] cut
+[   13.217453]  /sys/class/block/sdc1/uevent
+[   13.218624]  '-d='
+
+[   13.220406]  -f2
+
+[   13.225678] + 
+[   13.225688] n=xbl_b
+
+[   13.229869] + 
+[   13.229883] '['
+[   13.231850]  -n
+[   13.233779]  xbl_b
+[   13.235725]  ]
+
+[   13.242537] + 
+[   13.242568] basename
+[   13.245808]  /sys/class/block/sdc1
+
+[   13.249812] + 
+[   13.249830] ln
+[   13.251786]  -sf
+[   13.253683]  /dev/sdc1
+[   13.255603]  /dev/disk/by-partlabel/xbl_b
+
+[   13.265942] + 
+[   13.265944] + 
+[   13.265960] cut
+[   13.266902] grep
+[   13.268111]  '-d='
+[   13.268758]  PARTNAME
+[   13.269918]  -f2
+[   13.270487]  /sys/class/block/sdd1/uevent
+
+
+[   13.275690] + 
+[   13.275699] n=cdt
+
+[   13.278231] + 
+[   13.278237] '['
+[   13.279073]  -n
+[   13.280573]  cdt
+[   13.282693]  ]
+
+[   13.290142] + 
+[   13.290174] basename
+[   13.293477]  /sys/class/block/sdd1
+
+[   13.296163] + 
+[   13.296169] ln
+[   13.296799]  -sf
+[   13.297420]  /dev/sdd1
+[   13.298042]  /dev/disk/by-partlabel/cdt
+
+[   13.305309] + 
+[   13.305332] grep
+[   13.305390] + 
+[   13.307238]  PARTNAME
+[   13.308459] cut
+[   13.309001]  /sys/class/block/sdd2/uevent
+[   13.310088]  '-d='
+
+[   13.311778]  -f2
+
+[   13.316963] + 
+[   13.316974] n=ddr
+
+[   13.320305] + 
+[   13.320319] '['
+[   13.322060]  -n
+[   13.323823]  ddr
+[   13.325553]  ]
+
+[   13.331809] + 
+[   13.331817] basename
+[   13.332477]  /sys/class/block/sdd2
+
+[   13.335109] + 
+[   13.335115] ln
+[   13.335761]  -sf
+[   13.336384]  /dev/sdd2
+[   13.337601]  /dev/disk/by-partlabel/ddr
+
+[   13.346167] + 
+[   13.346190] grep
+[   13.346249] + 
+[   13.347857]  PARTNAME
+[   13.347861]  /sys/class/block/sde1/uevent
+
+[   13.353613] cut
+[   13.353621]  '-d='
+[   13.354663]  -f2
+
+[   13.359278] + 
+[   13.359287] n=rpm_a
+
+[   13.364232] + 
+[   13.364246] '['
+[   13.366176]  -n
+[   13.368100]  rpm_a
+[   13.369983]  ]
+
+[   13.376679] + 
+[   13.376711] basename
+[   13.380006]  /sys/class/block/sde1
+
+[   13.382704] + 
+[   13.382711] ln
+[   13.383311]  -sf
+[   13.383939]  /dev/sde1
+[   13.384571]  /dev/disk/by-partlabel/rpm_a
+
+[   13.389050] + 
+[   13.389058] grep
+[   13.389360] + 
+[   13.389690]  PARTNAME
+[   13.390862] cut
+[   13.391466]  /sys/class/block/sde10/uevent
+[   13.392664]  '-d='
+
+[   13.394279]  -f2
+
+[   13.399361] + 
+[   13.399371] n=keymaster_a
+
+[   13.402385] + 
+[   13.402392] '['
+[   13.403365]  -n
+[   13.405138]  keymaster_a
+[   13.407024]  ]
+
+[   13.413809] + 
+[   13.413844] basename
+[   13.416045]  /sys/class/block/sde10
+
+[   13.418641] + 
+[   13.418648] ln
+[   13.419277]  -sf
+[   13.419932]  /dev/sde10
+[   13.420558]  /dev/disk/by-partlabel/keymaster_a
+
+[   13.425537] + 
+[   13.425557] grep
+[   13.425643] + 
+[   13.427216]  PARTNAME
+[   13.428435] cut
+[   13.428977]  /sys/class/block/sde11/uevent
+[   13.430080]  '-d='
+
+[   13.431644]  -f2
+
+[   13.436618] + 
+[   13.436628] n=boot_a
+
+[   13.439731] + 
+[   13.439752] '['
+[   13.441503]  -n
+[   13.443236]  boot_a
+[   13.444996]  ]
+
+[   13.451233] + 
+[   13.451265] basename
+[   13.452341]  /sys/class/block/sde11
+
+[   13.454917] + 
+[   13.454923] ln
+[   13.455570]  -sf
+[   13.456196]  /dev/sde11
+[   13.456823]  /dev/disk/by-partlabel/boot_a
+
+[   13.461625] + 
+[   13.461644] grep
+[   13.461755] + 
+[   13.462886]  PARTNAME
+[   13.464094] cut
+[   13.464649]  /sys/class/block/sde12/uevent
+[   13.465806]  '-d='
+
+[   13.467504]  -f2
+
+[   13.472632] + 
+[   13.472642] n=cmnlib_a
+
+[   13.475712] + 
+[   13.475727] '['
+[   13.477396]  -n
+[   13.479041]  cmnlib_a
+[   13.480726]  ]
+
+[   13.486606] + 
+[   13.486638] basename
+[   13.488211]  /sys/class/block/sde12
+
+[   13.490809] + 
+[   13.490815] ln
+[   13.491456]  -sf
+[   13.492102]  /dev/sde12
+[   13.492734]  /dev/disk/by-partlabel/cmnlib_a
+
+[   13.497564] + 
+[   13.497585] grep
+[   13.497675] + 
+[   13.499273]  PARTNAME
+[   13.500516] cut
+[   13.502243]  /sys/class/block/sde13/uevent
+[   13.503264]  '-d='
+
+[   13.507094]  -f2
+
+[   13.510410] + 
+[   13.510419] n=cmnlib64_a
+
+[   13.513385] + 
+[   13.513402] '['
+[   13.515101]  -n
+[   13.516790]  cmnlib64_a
+[   13.518437]  ]
+
+[   13.524262] + 
+[   13.524295] basename
+[   13.527475]  /sys/class/block/sde13
+
+[   13.530450] + 
+[   13.530456] ln
+[   13.531097]  -sf
+[   13.531751]  /dev/sde13
+[   13.532389]  /dev/disk/by-partlabel/cmnlib64_a
+
+[   13.541633] + 
+[   13.541656] grep
+[   13.541731] + 
+[   13.543650]  PARTNAME
+[   13.544856] cut
+[   13.545431]  /sys/class/block/sde14/uevent
+[   13.546623]  '-d='
+
+[   13.548435]  -f2
+
+[   13.553802] + 
+[   13.553819] n=devcfg_a
+
+[   13.558974] + 
+[   13.558987] '['
+[   13.560742]  -n
+[   13.561365]  devcfg_a
+[   13.561811]  ]
+
+[   13.563789] + 
+[   13.563804] basename
+[   13.565020]  /sys/class/block/sde14
+
+[   13.569766] + 
+[   13.569777] ln
+[   13.570925]  -sf
+[   13.572134]  /dev/sde14
+[   13.573854]  /dev/disk/by-partlabel/devcfg_a
+
+[   13.581265] + 
+[   13.581278] cut
+[   13.581303] + 
+[   13.581964]  '-d='
+[   13.583533] grep
+[   13.584214]  -f2
+
+[   13.590542]  PARTNAME
+[   13.590553]  /sys/class/block/sde15/uevent
+
+[   13.594562] + 
+[   13.594566] n=dsp_a
+
+[   13.596333] + 
+[   13.596339] '['
+[   13.597129]  -n
+[   13.597911]  dsp_a
+[   13.598686]  ]
+
+[   13.603847] + 
+[   13.603860] basename
+[   13.605083]  /sys/class/block/sde15
+
+[   13.609862] + 
+[   13.609873] ln
+[   13.611012]  -sf
+[   13.612524]  /dev/sde15
+[   13.614323]  /dev/disk/by-partlabel/dsp_a
+
+[   13.624204] + 
+[   13.624212] cut
+[   13.624295] + 
+[   13.624892]  '-d='
+[   13.626716] grep
+[   13.627146]  -f2
+[   13.628417]  PARTNAME
+
+[   13.630035]  /sys/class/block/sde16/uevent
+
+[   13.635057] + 
+[   13.635062] n=nvdef_a
+
+[   13.636430] + 
+[   13.636433] '['
+[   13.636881]  -n
+[   13.637324]  nvdef_a
+[   13.637765]  ]
+
+[   13.639459] + 
+[   13.639472] basename
+[   13.640699]  /sys/class/block/sde16
+
+[   13.645433] + 
+[   13.645443] ln
+[   13.646578]  -sf
+[   13.647711]  /dev/sde16
+[   13.648771]  /dev/disk/by-partlabel/nvdef_a
+
+[   13.655030] + 
+[   13.655046] grep
+[   13.655221] + 
+[   13.656273]  PARTNAME
+[   13.656926] cut
+[   13.657810]  /sys/class/block/sde17/uevent
+[   13.658473]  '-d='
+
+[   13.659826]  -f2
+
+[   13.664657] + 
+[   13.664663] n=vendor_a
+
+[   13.666693] + 
+[   13.666698] '['
+[   13.667368]  -n
+[   13.668051]  vendor_a
+[   13.668712]  ]
+
+[   13.671784] + 
+[   13.671797] basename
+[   13.673011]  /sys/class/block/sde17
+
+[   13.677698] + 
+[   13.677707] ln
+[   13.678841]  -sf
+[   13.680009]  /dev/sde17
+[   13.681070]  /dev/disk/by-partlabel/vendor_a
+
+[   13.688925] + 
+[   13.688941] grep
+[   13.689092] + 
+[   13.690508]  PARTNAME
+[   13.691649] cut
+[   13.691653]  '-d='
+[   13.691655]  -f2
+[   13.692598]  /sys/class/block/sde18/uevent
+
+
+[   13.699395] + 
+[   13.699400] n=rpm_b
+
+[   13.700854] + 
+[   13.700857] '['
+[   13.701330]  -n
+[   13.701800]  rpm_b
+[   13.702263]  ]
+
+[   13.705211] + 
+[   13.705255] basename
+[   13.710332]  /sys/class/block/sde18
+
+[   13.715105] + 
+[   13.715114] ln
+[   13.716228]  -sf
+[   13.717281]  /dev/sde18
+[   13.718330]  /dev/disk/by-partlabel/rpm_b
+
+[   13.725589] + 
+[   13.725607] grep
+[   13.725694] + 
+[   13.727298]  PARTNAME
+[   13.727981] cut
+[   13.729631]  /sys/class/block/sde19/uevent
+[   13.730253]  '-d='
+
+[   13.732483]  -f2
+
+[   13.735957] + 
+[   13.735962] n=tz_b
+
+[   13.737720] + 
+[   13.737724] '['
+[   13.738303]  -n
+[   13.738880]  tz_b
+[   13.739453]  ]
+
+[   13.744967] + 
+[   13.745013] basename
+[   13.748375]  /sys/class/block/sde19
+
+[   13.753044] + 
+[   13.753053] ln
+[   13.754173]  -sf
+[   13.755276]  /dev/sde19
+[   13.756727]  /dev/disk/by-partlabel/tz_b
+
+[   13.759624] random: crng init done
+[   13.762462] + 
+[   13.763120] + 
+[   13.764281] grep
+[   13.764951] cut
+[   13.766127]  PARTNAME
+[   13.766790]  '-d='
+[   13.767995]  /sys/class/block/sde2/uevent
+[   13.768609]  -f2
+
+
+[   13.773585] + 
+[   13.773591] n=tz_a
+
+[   13.775369] + 
+[   13.775373] '['
+[   13.776785]  -n
+[   13.778463]  tz_a
+[   13.780154]  ]
+
+[   13.786377] + 
+[   13.786421] basename
+[   13.788684]  /sys/class/block/sde2
+
+[   13.793430] + 
+[   13.793441] ln
+[   13.794515]  -sf
+[   13.795586]  /dev/sde2
+[   13.797389]  /dev/disk/by-partlabel/tz_a
+
+[   13.805296] + 
+[   13.805304] cut
+[   13.805403] + 
+[   13.805923]  '-d='
+[   13.807925] grep
+[   13.808497]  -f2
+[   13.809443]  PARTNAME
+
+[   13.810987]  /sys/class/block/sde20/uevent
+
+[   13.815981] + 
+[   13.815988] n=hyp_b
+
+[   13.818007] + 
+[   13.818011] '['
+[   13.818677]  -n
+[   13.819341]  hyp_b
+[   13.820020]  ]
+
+[   13.823090] + 
+[   13.823133] basename
+[   13.828188]  /sys/class/block/sde20
+
+[   13.832924] + 
+[   13.832939] ln
+[   13.834430]  -sf
+[   13.835945]  /dev/sde20
+[   13.837422]  /dev/disk/by-partlabel/hyp_b
+
+[   13.845673] + 
+[   13.845693] grep
+[   13.845822] + 
+[   13.847379]  PARTNAME
+[   13.848625] cut
+[   13.850353]  /sys/class/block/sde21/uevent
+[   13.851396]  '-d='
+
+[   13.855217]  -f2
+
+[   13.858881] + 
+[   13.858890] n=pmic_b
+
+[   13.863301] + 
+[   13.863313] '['
+[   13.865043]  -n
+[   13.866559]  pmic_b
+[   13.868166]  ]
+
+[   13.874075] + 
+[   13.874109] basename
+[   13.877373]  /sys/class/block/sde21
+
+[   13.880088] + 
+[   13.880094] ln
+[   13.880736]  -sf
+[   13.881369]  /dev/sde21
+[   13.882002]  /dev/disk/by-partlabel/pmic_b
+
+[   13.888701] + 
+[   13.888707] grep
+[   13.889054] + 
+[   13.889161]  PARTNAME
+[   13.890355] cut
+[   13.890787]  /sys/class/block/sde22/uevent
+[   13.891992]  '-d='
+
+[   13.893574]  -f2
+
+[   13.899114] + 
+[   13.899123] n=modem_b
+
+[   13.903533] + 
+[   13.903567] '['
+[   13.905229]  -n
+[   13.906889]  modem_b
+[   13.908561]  ]
+
+[   13.914271] + 
+[   13.914302] basename
+[   13.916145]  /sys/class/block/sde22
+
+[   13.918768] + 
+[   13.918774] ln
+[   13.919414]  -sf
+[   13.920070]  /dev/sde22
+[   13.920728]  /dev/disk/by-partlabel/modem_b
+
+[   13.929829] + 
+[   13.929847] grep
+[   13.930647] + 
+[   13.931339]  PARTNAME
+[   13.932581] cut
+[   13.932590]  '-d='
+[   13.932596]  -f2
+
+[   13.941564]  /sys/class/block/sde23/uevent
+
+[   13.943714] + 
+[   13.943720] n=bluetooth_b
+
+[   13.945420] + 
+[   13.945425] '['
+[   13.945984]  -n
+[   13.946540]  bluetooth_b
+[   13.947097]  ]
+
+[   13.951961] + 
+[   13.951975] basename
+[   13.953195]  /sys/class/block/sde23
+
+[   13.957997] + 
+[   13.958013] ln
+[   13.959509]  -sf
+[   13.961031]  /dev/sde23
+[   13.962510]  /dev/disk/by-partlabel/bluetooth_b
+
+[   13.969863] + 
+[   13.969881] grep
+[   13.970031] + 
+[   13.971378]  PARTNAME
+[   13.972641] cut
+[   13.974171]  /sys/class/block/sde24/uevent
+[   13.975263]  '-d='
+
+[   13.979175]  -f2
+
+[   13.982918] + 
+[   13.982939] n=mdtpsecapp_b
+
+[   13.989195] + 
+[   13.989209] '['
+[   13.990999]  -n
+[   13.992807]  mdtpsecapp_b
+[   13.994579]  ]
+
+[   14.000874] + 
+[   14.000907] basename
+[   14.003859]  /sys/class/block/sde24
+
+[   14.006529] + 
+[   14.006535] ln
+[   14.007178]  -sf
+[   14.007844]  /dev/sde24
+[   14.008483]  /dev/disk/by-partlabel/mdtpsecapp_b
+
+[   14.013502] + 
+[   14.013521] grep
+[   14.013605] + 
+[   14.015230]  PARTNAME
+[   14.016489] cut
+[   14.016499]  '-d='
+[   14.016504]  -f2
+[   14.018252]  /sys/class/block/sde25/uevent
+
+
+[   14.026590] + 
+[   14.026601] n=mdtp_b
+
+[   14.029559] + 
+[   14.029566] '['
+[   14.030533]  -n
+[   14.031497]  mdtp_b
+[   14.033519]  ]
+
+[   14.040502] + 
+[   14.040534] basename
+[   14.043892]  /sys/class/block/sde25
+
+[   14.051262] + 
+[   14.051266] ln
+[   14.051735]  -sf
+[   14.052182]  /dev/sde25
+[   14.052630]  /dev/disk/by-partlabel/mdtp_b
+
+[   14.057786] + 
+[   14.057804] grep
+[   14.057941] + 
+[   14.059310]  PARTNAME
+[   14.060576] cut
+[   14.061090]  /sys/class/block/sde26/uevent
+[   14.062216]  '-d='
+
+[   14.063915]  -f2
+
+[   14.068970] + 
+[   14.068979] n=abl_b
+
+[   14.072573] + 
+[   14.072588] '['
+[   14.074581]  -n
+[   14.076596]  abl_b
+[   14.078557]  ]
+
+[   14.084879] + 
+[   14.084884] basename
+[   14.085334]  /sys/class/block/sde26
+
+[   14.087397] + 
+[   14.087413] ln
+[   14.089152]  -sf
+[   14.090836]  /dev/sde26
+[   14.092542]  /dev/disk/by-partlabel/abl_b
+
+[   14.101875] + 
+[   14.101898] grep
+[   14.101945] + 
+[   14.103783]  PARTNAME
+[   14.103787]  /sys/class/block/sde27/uevent
+
+[   14.109877] cut
+[   14.109887]  '-d='
+[   14.110969]  -f2
+
+[   14.115591] + 
+[   14.115601] n=keymaster_b
+
+[   14.118352] + 
+[   14.118359] '['
+[   14.119259]  -n
+[   14.121023]  keymaster_b
+[   14.122989]  ]
+
+[   14.129984] + 
+[   14.130016] basename
+[   14.132116]  /sys/class/block/sde27
+
+[   14.134769] + 
+[   14.134775] ln
+[   14.135420]  -sf
+[   14.136083]  /dev/sde27
+[   14.136727]  /dev/disk/by-partlabel/keymaster_b
+
+[   14.141870] + 
+[   14.141891] grep
+[   14.141974] + 
+[   14.143914]  PARTNAME
+[   14.145110] cut
+[   14.145687]  /sys/class/block/sde28/uevent
+[   14.146886]  '-d='
+
+[   14.148713]  -f2
+
+[   14.153835] + 
+[   14.153844] n=boot_b
+
+[   14.158340] + 
+[   14.158355] '['
+[   14.160393]  -n
+[   14.162398]  boot_b
+[   14.164430]  ]
+
+[   14.171295] + 
+[   14.171327] basename
+[   14.174702]  /sys/class/block/sde28
+
+[   14.177469] + 
+[   14.177475] ln
+[   14.178125]  -sf
+[   14.178768]  /dev/sde28
+[   14.179412]  /dev/disk/by-partlabel/boot_b
+
+[   14.185846] + 
+[   14.185869] grep
+[   14.185920] + 
+[   14.187174]  PARTNAME
+[   14.188431] cut
+[   14.189003]  /sys/class/block/sde29/uevent
+[   14.190134]  '-d='
+
+[   14.191867]  -f2
+
+[   14.197098] + 
+[   14.197109] n=cmnlib_b
+
+[   14.200872] + 
+[   14.200887] '['
+[   14.202887]  -n
+[   14.204907]  cmnlib_b
+[   14.206874]  ]
+
+[   14.213861] + 
+[   14.213893] basename
+[   14.217275]  /sys/class/block/sde29
+
+[   14.220047] + 
+[   14.220054] ln
+[   14.220701]  -sf
+[   14.221340]  /dev/sde29
+[   14.221979]  /dev/disk/by-partlabel/cmnlib_b
+
+[   14.229774] + 
+[   14.229797] grep
+[   14.230482] + 
+[   14.231813]  PARTNAME
+[   14.233009] cut
+[   14.233609]  /sys/class/block/sde3/uevent
+[   14.234803]  '-d='
+
+[   14.236637]  -f2
+
+[   14.241975] + 
+[   14.241986] n=hyp_a
+
+[   14.245132] + 
+[   14.245146] '['
+[   14.246704]  -n
+[   14.248319]  hyp_a
+[   14.250310]  ]
+
+[   14.257218] + 
+[   14.257251] basename
+[   14.260522]  /sys/class/block/sde3
+
+[   14.265908] + 
+[   14.265914] ln
+[   14.266557]  -sf
+[   14.267194]  /dev/sde3
+[   14.268461]  /dev/disk/by-partlabel/hyp_a
+
+[   14.278173] + 
+[   14.278181] + 
+[   14.278200] grep
+[   14.279444] cut
+[   14.281747]  PARTNAME
+[   14.281762]  /sys/class/block/sde30/uevent
+
+[   14.282917]  '-d='
+[   14.286694]  -f2
+
+[   14.291727] + 
+[   14.291736] n=cmnlib64_b
+
+[   14.294642] + 
+[   14.294649] '['
+[   14.295653]  -n
+[   14.297921]  cmnlib64_b
+[   14.300142]  ]
+
+[   14.307837] + 
+[   14.307844] basename
+[   14.308515]  /sys/class/block/sde30
+
+[   14.311158] + 
+[   14.311164] ln
+[   14.311825]  -sf
+[   14.312467]  /dev/sde30
+[   14.313107]  /dev/disk/by-partlabel/cmnlib64_b
+
+[   14.318109] + 
+[   14.318133] grep
+[   14.318164] + 
+[   14.320155]  PARTNAME
+[   14.321344] cut
+[   14.322002]  /sys/class/block/sde31/uevent
+[   14.323193]  '-d='
+
+[   14.327314]  -f2
+
+[   14.331024] + 
+[   14.331046] n=devcfg_b
+
+[   14.337732] + 
+[   14.337747] '['
+[   14.339755]  -n
+[   14.341717]  devcfg_b
+[   14.343743]  ]
+
+[   14.350353] + 
+[   14.350385] basename
+[   14.351083]  /sys/class/block/sde31
+
+[   14.353870] + 
+[   14.353901] ln
+[   14.355657]  -sf
+[   14.356365]  /dev/sde31
+[   14.357010]  /dev/disk/by-partlabel/devcfg_b
+
+[   14.361868] + 
+[   14.361888] grep
+[   14.361984] + 
+[   14.363653]  PARTNAME
+[   14.364906] cut
+[   14.365440]  /sys/class/block/sde32/uevent
+[   14.366565]  '-d='
+
+[   14.368311]  -f2
+
+[   14.373451] + 
+[   14.373468] n=dsp_b
+
+[   14.378663] + 
+[   14.378676] '['
+[   14.379260]  -n
+[   14.379736]  dsp_b
+[   14.381521]  ]
+
+[   14.387353] + 
+[   14.387397] basename
+[   14.388884]  /sys/class/block/sde32
+
+[   14.393589] + 
+[   14.393600] ln
+[   14.394733]  -sf
+[   14.396053]  /dev/sde32
+[   14.397731]  /dev/disk/by-partlabel/dsp_b
+
+[   14.408215] + 
+[   14.408233] grep
+[   14.408635] + 
+[   14.409938]  PARTNAME
+[   14.410604] cut
+[   14.410609]  '-d='
+[   14.410612]  -f2
+
+[   14.417981]  /sys/class/block/sde33/uevent
+
+[   14.422043] + 
+[   14.422050] n=nvdef_b
+
+[   14.424025] + 
+[   14.424031] '['
+[   14.424772]  -n
+[   14.425505]  nvdef_b
+[   14.426231]  ]
+
+[   14.430939] + 
+[   14.430983] basename
+[   14.436068]  /sys/class/block/sde33
+
+[   14.440843] + 
+[   14.440857] ln
+[   14.442353]  -sf
+[   14.443949]  /dev/sde33
+[   14.444566]  /dev/disk/by-partlabel/nvdef_b
+
+[   14.449634] + 
+[   14.449651] grep
+[   14.449815] + 
+[   14.451153]  PARTNAME
+[   14.452415] cut
+[   14.453945]  /sys/class/block/sde34/uevent
+[   14.455001]  '-d='
+
+[   14.456726]  -f2
+
+[   14.461590] + 
+[   14.461599] n=vendor_b
+
+[   14.465142] + 
+[   14.465156] '['
+[   14.466949]  -n
+[   14.468762]  vendor_b
+[   14.470530]  ]
+
+[   14.476343] + 
+[   14.476348] basename
+[   14.476806]  /sys/class/block/sde34
+
+[   14.478870] + 
+[   14.478876] ln
+[   14.479498]  -sf
+[   14.480159]  /dev/sde34
+[   14.481910]  /dev/disk/by-partlabel/vendor_b
+
+[   14.490012] + 
+[   14.490030] grep
+[   14.490199] + 
+[   14.491558]  PARTNAME
+[   14.492797] cut
+[   14.493299]  /sys/class/block/sde35/uevent
+[   14.494422]  '-d='
+
+[   14.496124]  -f2
+
+[   14.501290] + 
+[   14.501299] n=fsg
+
+[   14.504863] + 
+[   14.504877] '['
+[   14.506678]  -n
+[   14.508503]  fsg
+[   14.510287]  ]
+
+[   14.516640] + 
+[   14.516673] basename
+[   14.519829]  /sys/class/block/sde35
+
+[   14.526914] + 
+[   14.526930] ln
+[   14.528661]  -sf
+[   14.530346]  /dev/sde35
+[   14.532036]  /dev/disk/by-partlabel/fsg
+
+[   14.541643] + 
+[   14.541649] grep
+[   14.541787] + 
+[   14.542105]  PARTNAME
+[   14.543311] cut
+[   14.543772]  /sys/class/block/sde36/uevent
+[   14.544948]  '-d='
+
+[   14.546703]  -f2
+
+[   14.551970] + 
+[   14.551982] n=sec
+
+[   14.555038] + 
+[   14.555045] '['
+[   14.556579]  -n
+[   14.558527]  sec
+[   14.560493]  ]
+
+[   14.567369] + 
+[   14.567401] basename
+[   14.568683]  /sys/class/block/sde36
+
+[   14.572857] + 
+[   14.572866] ln
+[   14.573868]  -sf
+[   14.574895]  /dev/sde36
+[   14.575474]  /dev/disk/by-partlabel/sec
+
+[   14.585207] + 
+[   14.585229] grep
+[   14.585291] + 
+[   14.587160]  PARTNAME
+[   14.588413] cut
+[   14.588423]  '-d='
+[   14.588429]  -f2
+[   14.590413]  /sys/class/block/sde37/uevent
+
+
+[   14.598730] + 
+[   14.598739] n=devinfo
+
+[   14.603775] + 
+[   14.603790] '['
+[   14.605743]  -n
+[   14.607712]  devinfo
+[   14.609633]  ]
+
+[   14.616499] + 
+[   14.616531] basename
+[   14.619790]  /sys/class/block/sde37
+
+[   14.622815] + 
+[   14.622822] ln
+[   14.623521]  -sf
+[   14.624232]  /dev/sde37
+[   14.624926]  /dev/disk/by-partlabel/devinfo
+
+[   14.629882] + 
+[   14.629902] grep
+[   14.630011] + 
+[   14.631669]  PARTNAME
+[   14.632813] cut
+[   14.633357]  /sys/class/block/sde38/uevent
+[   14.634533]  '-d='
+
+[   14.636299]  -f2
+
+[   14.641260] + 
+[   14.641270] n=dip
+
+[   14.645064] + 
+[   14.645078] '['
+[   14.647032]  -n
+[   14.649013]  dip
+[   14.650965]  ]
+
+[   14.657880] + 
+[   14.657912] basename
+[   14.661257]  /sys/class/block/sde38
+
+[   14.663863] + 
+[   14.663869] ln
+[   14.664480]  -sf
+[   14.665084]  /dev/sde38
+[   14.665688]  /dev/disk/by-partlabel/dip
+
+[   14.672974] + 
+[   14.672979] grep
+[   14.673313] + 
+[   14.673434]  PARTNAME
+[   14.674630] cut
+[   14.675062]  /sys/class/block/sde39/uevent
+[   14.676264]  '-d='
+
+[   14.678011]  -f2
+
+[   14.683467] + 
+[   14.683477] n=apdp
+
+[   14.688548] + 
+[   14.688563] '['
+[   14.690513]  -n
+[   14.692496]  apdp
+[   14.694418]  ]
+
+[   14.700855] + 
+[   14.700887] basename
+[   14.704176]  /sys/class/block/sde39
+
+[   14.706914] + 
+[   14.706930] ln
+[   14.708672]  -sf
+[   14.710325]  /dev/sde39
+[   14.712003]  /dev/disk/by-partlabel/apdp
+
+[   14.721761] + 
+[   14.721780] + 
+[   14.721787] grep
+[   14.721800]  PARTNAME
+[   14.723022] cut
+[   14.724167]  /sys/class/block/sde4/uevent
+
+[   14.729676]  '-d='
+[   14.729683]  -f2
+
+[   14.734257] + 
+[   14.734269] n=pmic_a
+
+[   14.738561] + 
+[   14.738574] '['
+[   14.740357]  -n
+[   14.742101]  pmic_a
+[   14.743853]  ]
+
+[   14.750061] + 
+[   14.750094] basename
+[   14.752156]  /sys/class/block/sde4
+
+[   14.754766] + 
+[   14.754772] ln
+[   14.755404]  -sf
+[   14.756057]  /dev/sde4
+[   14.756687]  /dev/disk/by-partlabel/pmic_a
+
+[   14.761735] + 
+[   14.761755] grep
+[   14.761877] + 
+[   14.763427]  PARTNAME
+[   14.764666] cut
+[   14.765355]  /sys/class/block/sde40/uevent
+[   14.766453]  '-d='
+
+[   14.768128]  -f2
+
+[   14.773276] + 
+[   14.773286] n=msadp
+
+[   14.777037] + 
+[   14.777051] '['
+[   14.778994]  -n
+[   14.780952]  msadp
+[   14.782861]  ]
+
+[   14.789667] + 
+[   14.789703] basename
+[   14.793079]  /sys/class/block/sde40
+
+[   14.795743] + 
+[   14.795749] ln
+[   14.796391]  -sf
+[   14.797020]  /dev/sde40
+[   14.797651]  /dev/disk/by-partlabel/msadp
+
+[   14.802254] + 
+[   14.802261] grep
+[   14.802908]  PARTNAME
+[   14.803226] + 
+[   14.803410]  /sys/class/block/sde41/uevent
+[   14.804610] cut
+
+[   14.806383]  '-d='
+[   14.808204]  -f2
+
+[   14.813168] + 
+[   14.813179] n=dpo
+
+[   14.816909] + 
+[   14.816924] '['
+[   14.818869]  -n
+[   14.820862]  dpo
+[   14.822810]  ]
+
+[   14.829651] + 
+[   14.829682] basename
+[   14.832982]  /sys/class/block/sde41
+
+[   14.835726] + 
+[   14.835732] ln
+[   14.836186]  -sf
+[   14.836627]  /dev/sde41
+[   14.837067]  /dev/disk/by-partlabel/dpo
+
+[   14.841496] + 
+[   14.841516] grep
+[   14.841585] + 
+[   14.843186]  PARTNAME
+[   14.844412] cut
+[   14.845040]  /sys/class/block/sde42/uevent
+[   14.846135]  '-d='
+
+[   14.847917]  -f2
+
+[   14.853150] + 
+[   14.853161] n=splash
+
+[   14.856656] + 
+[   14.856669] '['
+[   14.858424]  -n
+[   14.860205]  splash
+[   14.861933]  ]
+
+[   14.867913] + 
+[   14.867920] basename
+[   14.868576]  /sys/class/block/sde42
+
+[   14.871197] + 
+[   14.871203] ln
+[   14.871851]  -sf
+[   14.872475]  /dev/sde42
+[   14.873099]  /dev/disk/by-partlabel/splash
+
+[   14.877876] + 
+[   14.877895] grep
+[   14.878011] + 
+[   14.879591]  PARTNAME
+[   14.880774] cut
+[   14.882394]  /sys/class/block/sde43/uevent
+[   14.883583]  '-d='
+[   14.883591]  -f2
+
+
+[   14.890411] + 
+[   14.890421] n=limits
+
+[   14.894150] + 
+[   14.894163] '['
+[   14.895948]  -n
+[   14.897689]  limits
+[   14.899414]  ]
+
+[   14.905667] + 
+[   14.905698] basename
+[   14.908971]  /sys/class/block/sde43
+
+[   14.911718] + 
+[   14.911724] ln
+[   14.912353]  -sf
+[   14.912975]  /dev/sde43
+[   14.913600]  /dev/disk/by-partlabel/limits
+
+[   14.921230] + 
+[   14.921254] grep
+[   14.921294] + 
+[   14.923160]  PARTNAME
+[   14.924393] cut
+[   14.924403]  '-d='
+[   14.924409]  -f2
+[   14.925120]  /sys/class/block/sde44/uevent
+
+
+[   14.931353] + 
+[   14.931365] n=toolsfv
+
+[   14.936199] + 
+[   14.936213] '['
+[   14.937973]  -n
+[   14.939757]  toolsfv
+[   14.941382]  ]
+
+[   14.947166] + 
+[   14.947199] basename
+[   14.948325]  /sys/class/block/sde44
+
+[   14.950931] + 
+[   14.950938] ln
+[   14.951595]  -sf
+[   14.952219]  /dev/sde44
+[   14.952844]  /dev/disk/by-partlabel/toolsfv
+
+[   14.957595] + 
+[   14.957612] grep
+[   14.957744] + 
+[   14.959083]  PARTNAME
+[   14.960315] cut
+[   14.961022]  /sys/class/block/sde45/uevent
+[   14.962119]  '-d='
+
+[   14.963808]  -f2
+
+[   14.968452] + 
+[   14.968471] n=logfs
+
+[   14.973955] + 
+[   14.973969] '['
+[   14.975648]  -n
+[   14.977286]  logfs
+[   14.978907]  ]
+
+[   14.983968] + 
+[   14.983975] basename
+[   14.984632]  /sys/class/block/sde45
+
+[   14.987256] + 
+[   14.987263] ln
+[   14.987924]  -sf
+[   14.988552]  /dev/sde45
+[   14.989176]  /dev/disk/by-partlabel/logfs
+
+[   14.993930] + 
+[   14.993947] grep
+[   14.994112] + 
+[   14.995418]  PARTNAME
+[   14.996643] cut
+[   14.997349]  /sys/class/block/sde46/uevent
+[   14.998444]  '-d='
+
+[   15.000140]  -f2
+
+[   15.005136] + 
+[   15.005147] n=sti
+
+[   15.008575] + 
+[   15.008588] '['
+[   15.010226]  -n
+[   15.011878]  sti
+[   15.013503]  ]
+
+[   15.019374] + 
+[   15.019408] basename
+[   15.022881]  /sys/class/block/sde46
+
+[   15.025524] + 
+[   15.025538] ln
+[   15.027005]  -sf
+[   15.028494]  /dev/sde46
+[   15.029947]  /dev/disk/by-partlabel/sti
+
+[   15.037321] + 
+[   15.037337] grep
+[   15.037482] + 
+[   15.038665]  PARTNAME
+[   15.039901] cut
+[   15.040524]  /sys/class/block/sde47/uevent
+[   15.041624]  '-d='
+
+[   15.043388]  -f2
+
+[   15.048619] + 
+[   15.048629] n=storsec
+
+[   15.051728] + 
+[   15.051739] '['
+[   15.053151]  -n
+[   15.054550]  storsec
+[   15.055955]  ]
+
+[   15.061166] + 
+[   15.061198] basename
+[   15.064609]  /sys/class/block/sde47
+
+[   15.067291] + 
+[   15.067297] ln
+[   15.067951]  -sf
+[   15.068579]  /dev/sde47
+[   15.069205]  /dev/disk/by-partlabel/storsec
+
+[   15.073800] + 
+[   15.073817] grep
+[   15.073956] + 
+[   15.075300]  PARTNAME
+[   15.076542] cut
+[   15.077986]  /sys/class/block/sde48/uevent
+[   15.079089]  '-d='
+
+[   15.083300]  -f2
+
+[   15.086606] + 
+[   15.086615] n=nvcust
+
+[   15.089527] + 
+[   15.089535] '['
+[   15.090481]  -n
+[   15.091418]  nvcust
+[   15.092394]  ]
+
+[   15.097496] + 
+[   15.097501] basename
+[   15.097950]  /sys/class/block/sde48
+
+[   15.099976] + 
+[   15.099982] ln
+[   15.100572]  -sf
+[   15.101153]  /dev/sde48
+[   15.101735]  /dev/disk/by-partlabel/nvcust
+
+[   15.107034] + 
+[   15.107051] grep
+[   15.107188] + 
+[   15.108593]  PARTNAME
+[   15.109810] cut
+[   15.110358]  /sys/class/block/sde5/uevent
+[   15.111531]  '-d='
+
+[   15.115490]  -f2
+
+[   15.119239] + 
+[   15.119249] n=modem_a
+
+[   15.123502] + 
+[   15.123514] '['
+[   15.125072]  -n
+[   15.126599]  modem_a
+[   15.128144]  ]
+
+[   15.133697] + 
+[   15.133733] basename
+[   15.137044]  /sys/class/block/sde5
+
+[   15.139787] + 
+[   15.139793] ln
+[   15.140431]  -sf
+[   15.141064]  /dev/sde5
+[   15.141696]  /dev/disk/by-partlabel/modem_a
+
+[   15.146976] + 
+[   15.146994] grep
+[   15.147143] + 
+[   15.148535]  PARTNAME
+[   15.149721] cut
+[   15.150288]  /sys/class/block/sde6/uevent
+[   15.151462]  '-d='
+
+[   15.153194]  -f2
+
+[   15.158652] + 
+[   15.158662] n=bluetooth_a
+
+[   15.161799] + 
+[   15.161821] '['
+[   15.163383]  -n
+[   15.164934]  bluetooth_a
+[   15.166448]  ]
+
+[   15.171817] + 
+[   15.171829] basename
+[   15.172905]  /sys/class/block/sde6
+
+[   15.177097] + 
+[   15.177107] ln
+[   15.178109]  -sf
+[   15.179101]  /dev/sde6
+[   15.180514]  /dev/disk/by-partlabel/bluetooth_a
+
+[   15.189818] + 
+[   15.189841] grep
+[   15.189914] + 
+[   15.191879]  PARTNAME
+[   15.193036] cut
+[   15.193611]  /sys/class/block/sde7/uevent
+[   15.194799]  '-d='
+
+[   15.198821]  -f2
+
+[   15.202705] + 
+[   15.202715] n=mdtpsecapp_a
+
+[   15.207450] + 
+[   15.207464] '['
+[   15.209293]  -n
+[   15.211079]  mdtpsecapp_a
+[   15.212873]  ]
+
+[   15.219230] + 
+[   15.219262] basename
+[   15.220454]  /sys/class/block/sde7
+
+[   15.223943] + 
+[   15.223950] ln
+[   15.224787]  -sf
+[   15.225615]  /dev/sde7
+[   15.226445]  /dev/disk/by-partlabel/mdtpsecapp_a
+
+[   15.233829] + 
+[   15.233853] grep
+[   15.233890] + 
+[   15.235823]  PARTNAME
+[   15.237056] cut
+[   15.237826]  /sys/class/block/sde8/uevent
+[   15.239022]  '-d='
+
+[   15.243094]  -f2
+
+[   15.247020] + 
+[   15.247046] n=mdtp_a
+
+[   15.254158] + 
+[   15.254173] '['
+[   15.256214]  -n
+[   15.258200]  mdtp_a
+[   15.260196]  ]
+
+[   15.267268] + 
+[   15.267301] basename
+[   15.268396]  /sys/class/block/sde8
+
+[   15.271062] + 
+[   15.271068] ln
+[   15.271712]  -sf
+[   15.272337]  /dev/sde8
+[   15.272956]  /dev/disk/by-partlabel/mdtp_a
+
+[   15.278330] + 
+[   15.278353] grep
+[   15.278502] + 
+[   15.280382]  PARTNAME
+[   15.281592] cut
+[   15.282173]  /sys/class/block/sde9/uevent
+
+[   15.286815]  '-d='
+[   15.286822]  -f2
+
+[   15.291656] + 
+[   15.291665] n=abl_a
+
+[   15.294598] + 
+[   15.294605] '['
+[   15.295633]  -n
+[   15.297700]  abl_a
+[   15.299706]  ]
+
+[   15.306759] + 
+[   15.306791] basename
+[   15.309144]  /sys/class/block/sde9
+
+[   15.315770] + 
+[   15.315786] ln
+[   15.317482]  -sf
+[   15.319164]  /dev/sde9
+[   15.320883]  /dev/disk/by-partlabel/abl_a
+
+[   15.331839] + 
+[   15.331863] grep
+[   15.332546] + 
+[   15.333831]  PARTNAME
+[   15.335956] cut
+[   15.337141]  /sys/class/block/sdf1/uevent
+[   15.338336]  '-d='
+
+[   15.340768]  -f2
+
+[   15.346693] + 
+[   15.346704] n=modemst1
+
+[   15.351459] + 
+[   15.351472] '['
+[   15.353314]  -n
+[   15.355112]  modemst1
+[   15.356931]  ]
+
+[   15.362735] + 
+[   15.362741] basename
+[   15.363195]  /sys/class/block/sdf1
+
+[   15.366003] + 
+[   15.366009] ln
+[   15.366696]  -sf
+[   15.367372]  /dev/sdf1
+[   15.368875]  /dev/disk/by-partlabel/modemst1
+
+[   15.377730] + 
+[   15.377752] grep
+[   15.377918] + 
+[   15.379780]  PARTNAME
+[   15.381013] cut
+[   15.381563]  /sys/class/block/sdf2/uevent
+[   15.382764]  '-d='
+
+[   15.384586]  -f2
+
+[   15.390009] + 
+[   15.390029] n=modemst2
+
+[   15.396034] + 
+[   15.396049] '['
+[   15.398006]  -n
+[   15.399973]  modemst2
+[   15.401905]  ]
+
+[   15.408975] + 
+[   15.409021] basename
+[   15.412320]  /sys/class/block/sdf2
+
+[   15.417099] + 
+[   15.417109] ln
+[   15.418256]  -sf
+[   15.419383]  /dev/sdf2
+[   15.420593]  /dev/disk/by-partlabel/modemst2
+
+[   15.429582] + 
+[   15.429604] grep
+[   15.429999] + 
+[   15.431698]  PARTNAME
+[   15.432301] cut
+[   15.433254]  /sys/class/block/sdf3/uevent
+[   15.433892]  '-d='
+
+[   15.435497]  -f2
+
+[   15.439113] + 
+[   15.439118] n=fsc
+
+[   15.440932] + 
+[   15.440936] '['
+[   15.441529]  -n
+[   15.442114]  fsc
+[   15.442695]  ]
+
+[   15.445812] + 
+[   15.445854] basename
+[   15.450961]  /sys/class/block/sdf3
+
+[   15.455797] + 
+[   15.455813] ln
+[   15.457510]  -sf
+[   15.459185]  /dev/sdf3
+[   15.460951]  /dev/disk/by-partlabel/fsc
+
+[   15.469631] + 
+[   15.469645] seq
+[   15.470882]  1
+[   15.472161]  15
+
+[   15.480479] + 
+[   15.480495] grep
+[   15.482176]  -qx
+[   15.483947]  'Volume keys'
+[   15.485867]  /sys/class/input/event0/device/name
+[   15.487810]  /sys/class/input/event1/device/name
+[   15.489788]  /sys/class/input/event2/device/name
+
+[   15.493549] + 
+[   15.493565] break
+
+[   15.498697] + 
+[   15.498709] keyheld
+[   15.500385]  115
+
+[   15.621444] + 
+[   15.621494] sed
+[   15.626649]  -n
+[   15.627777]  's/.*mata\.root=\([^ ]*\).*/\1/p'
+[   15.628874]  /proc/cmdline
+
+[   15.636019] + 
+[   15.636030] root=userdata
+
+[   15.639175] + 
+[   15.639184] '['
+[   15.640215]  -n
+[   15.641219]  userdata
+[   15.642212]  ]
+
+[   15.645289] + 
+[   15.645305] '['
+[   15.646974]  -e
+[   15.648667]  /dev/disk/by-partlabel/userdata
+[   15.650314]  ]
+
+[   15.655397] + 
+[   15.655409] mkdir
+[   15.657111]  -p
+[   15.658777]  /sysroot
+
+[   15.665396] + 
+[   15.665411] mount
+[   15.667070]  -t
+[   15.668769]  ext4
+[   15.670472]  /dev/disk/by-partlabel/userdata
+[   15.671084]  /sysroot
+
+[   16.211279] EXT4-fs (sda16): warning: mounting fs with errors, running e2fsck is recommended
+[   16.308364] EXT4-fs (sda16): recovery complete
+[   16.309303] EXT4-fs (sda16): mounted filesystem 28fbe0ae-e570-4424-841b-c1b981ebfbe9 r/w with ordered data mode. Quota mode: none.
+[   16.310138] + 
+[   16.310155] '['
+[   16.310933]  -x
+[   16.311893]  /sysroot/usr/lib/systemd/systemd
+[   16.313225]  ]
+
+[   16.320059] + 
+[   16.320080] echo
+[   16.322619]  'initramfs: switching to userdata'
+
+[   16.332088] initramfs: switching to userdata
+[   16.335832] + 
+[   16.335855] killall
+[   16.339619]  dropbear
+
+[   16.357653] [233] Jan 01 21:45:16 Early exit: Terminated by signal
+[   16.357703] + 
+[   16.358401] mount
+[   16.359151]  --move
+[   16.360775]  /dev
+[   16.363406]  /sysroot/dev
+
+[   16.376623] + 
+[   16.376650] mount
+[   16.379912]  --move
+[   16.382540]  /proc
+[   16.385216]  /sysroot/proc
+
+[   16.399075] + 
+[   16.399101] mount
+[   16.401914]  --move
+[   16.404612]  /sys
+[   16.407336]  /sysroot/sys
+
+[   16.414100] + 
+[   16.414121] exec
+[   16.416732]  switch_root
+[   16.419048]  /sysroot
+[   16.421372]  /usr/lib/systemd/systemd
+
+[   16.559129] systemd[1]: System time advanced to built-in epoch: Sun 2026-09-13 17:00:00 PDT
+[   16.618709] systemd[1]: systemd 259.9-1.fc44 running in system mode (+PAM +AUDIT +SELINUX -APPARMOR +IMA +IPE +SMACK +SECCOMP -GCRYPT +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +KMOD +LIBCRYPTSETUP +LIBCRYPTSETUP_PLUGINS +LIBFDISK +PCRE2 +PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD +BPF_FRAMEWORK +BTF +XKBCOMMON +UTMP +SYSVINIT +LIBARCHIVE)
+[   16.623624] systemd[1]: Detected architecture arm64.
+[   16.803911] systemd[1]: bpf-restrict-fs: Failed to load BPF object: No such process
+[   17.173912] systemd[1]: Queued start job for default target graphical.target.
+[   17.195021] systemd[1]: Created slice system-getty.slice - Slice /system/getty.
+[   17.197267] systemd[1]: Created slice system-modprobe.slice - Slice /system/modprobe.
+[   17.199374] systemd[1]: Created slice system-sshd\x2dkeygen.slice - Slice /system/sshd-keygen.
+[   17.201349] systemd[1]: Created slice user.slice - User and Session Slice.
+[   17.202884] systemd[1]: Started systemd-ask-password-console.path - Dispatch Password Requests to Console Directory Watch.
+[   17.205338] systemd[1]: Started systemd-ask-password-wall.path - Forward Password Requests to Wall Directory Watch.
+[   17.207547] systemd[1]: proc-sys-fs-binfmt_misc.automount - Arbitrary Executable File Formats File System Automount Point skipped, unmet condition check ConditionPathExists=/proc/sys/fs/binfmt_misc
+[   17.209576] systemd[1]: Expecting device dev-disk-by\x2dpartlabel-modem_a.device - /dev/disk/by-partlabel/modem_a...
+[   17.211770] systemd[1]: Expecting device dev-disk-by\x2dpartlabel-persist.device - /dev/disk/by-partlabel/persist...
+[   17.214060] systemd[1]: Expecting device dev-disk-by\x2dpartlabel-vendor_a.device - /dev/disk/by-partlabel/vendor_a...
+[   17.216406] systemd[1]: Reached target getty.target - Login Prompts.
+[   17.218891] systemd[1]: Reached target imports.target - Image Downloads.
+[   17.221285] systemd[1]: Reached target integritysetup.target - Local Integrity Protected Volumes.
+[   17.223626] systemd[1]: Reached target paths.target - Path Units.
+[   17.226131] systemd[1]: Reached target remote-cryptsetup.target - Remote Encrypted Volumes.
+[   17.228500] systemd[1]: Reached target remote-fs.target - Remote File Systems.
+[   17.230856] systemd[1]: Reached target remote-veritysetup.target - Remote Verity Protected Volumes.
+[   17.233308] systemd[1]: Reached target slices.target - Slice Units.
+[   17.235637] systemd[1]: Reached target swap.target - Swaps.
+[   17.238112] systemd[1]: Reached target veritysetup.target - Local Verity Protected Volumes.
+[   17.243565] systemd[1]: Listening on systemd-ask-password.socket - Query the User Interactively for a Password.
+[   17.247870] systemd[1]: Listening on systemd-coredump.socket - Process Core Dump Socket.
+[   17.251511] systemd[1]: Listening on systemd-creds.socket - Credential Encryption/Decryption.
+[   17.257252] systemd[1]: Listening on systemd-factory-reset.socket - Factory Reset Management.
+[   17.271022] systemd[1]: Listening on systemd-journald-audit.socket - Journal Audit Socket.
+[   17.275849] systemd[1]: Listening on systemd-journald-dev-log.socket - Journal Socket (/dev/log).
+[   17.279881] systemd[1]: Listening on systemd-journald.socket - Journal Sockets.
+[   17.289595] systemd[1]: Listening on systemd-mute-console.socket - Console Output Muting Service Socket.
+[   17.293860] systemd[1]: Listening on systemd-oomd.socket - Userspace Out-Of-Memory (OOM) Killer Socket.
+[   17.296934] systemd[1]: systemd-pcrextend.socket - TPM PCR Measurements skipped, unmet condition check ConditionSecurity=measured-uki
+[   17.298357] systemd[1]: systemd-pcrlock.socket - Make TPM PCR Policy skipped, unmet condition check ConditionSecurity=measured-uki
+[   17.304325] systemd[1]: Listening on systemd-repart.socket - Disk Repartitioning Service Socket.
+[   17.308522] systemd[1]: Listening on systemd-udevd-control.socket - udev Control Socket.
+[   17.311922] systemd[1]: Listening on systemd-udevd-kernel.socket - udev Kernel Socket.
+[   17.315779] systemd[1]: Listening on systemd-udevd-varlink.socket - udev Varlink Socket.
+[   17.319726] systemd[1]: Listening on systemd-userdbd.socket - User Database Manager Socket.
+[   17.332248] systemd[1]: Mounting dev-hugepages.mount - Huge Pages File System...
+[   17.342860] systemd[1]: Mounting dev-mqueue.mount - POSIX Message Queue File System...
+[   17.351706] systemd[1]: Mounting sys-kernel-debug.mount - Kernel Debug File System...
+[   17.390587] systemd[1]: Mounting sys-kernel-tracing.mount - Kernel Trace File System...
+[   17.394819] systemd[1]: tmp.mount: x-systemd.graceful-option=usrquota specified, but option is not available, suppressing.
+[   17.398789] systemd[1]: Mounting tmp.mount - Temporary Directory /tmp...
+[   17.402683] systemd[1]: fips-crypto-policy-overlay.service - Bind-mount FIPS crypto-policy in FIPS mode skipped, unmet condition check ConditionKernelCommandLine=fips=1
+[   17.406086] systemd[1]: kmod-static-nodes.service - Create List of Static Device Nodes skipped, unmet condition check ConditionFileNotEmpty=/lib/modules/7.3.0-rc5-ge27636697518-dirty/modules.devname
+[   17.409486] systemd[1]: modprobe@configfs.service - Load Kernel Module configfs skipped, unmet condition check ConditionKernelModuleLoaded=!configfs
+[   17.411037] systemd[1]: modprobe@drm.service - Load Kernel Module drm skipped, unmet condition check ConditionKernelModuleLoaded=!drm
+[   17.412679] systemd[1]: modprobe@efi_pstore.service - Load Kernel Module efi_pstore skipped, unmet condition check ConditionKernelModuleLoaded=!efi_pstore
+[   17.417666] systemd[1]: Starting modprobe@fuse.service - Load Kernel Module fuse...
+[   17.421743] systemd[1]: systemd-boot-clear-sysfail.service - Clear SysFail Entry If The Boot Is Successful skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/LoaderEntrySysFail-4a67b082-0a4c-41cf-b6c7-440b29bb8c4f
+[   17.425268] systemd[1]: systemd-fsck-root.service - File System Check on Root Device skipped, unmet condition check ConditionPathIsReadWrite=!/
+[   17.426979] systemd[1]: systemd-hibernate-clear.service - Clear Stale Hibernate Storage Info skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/HibernateLocation-8cf2644b-4b0b-428f-9387-6d876050dc67
+[   17.439783] systemd[1]: Starting systemd-journald.service - Journal Service...
+[   17.447075] systemd[1]: systemd-modules-load.service - Load Kernel Modules skipped, no trigger condition checks were met.
+[   17.456344] systemd[1]: Starting systemd-network-generator.service - Generate Network Units from Kernel Command Line...
+[   17.460845] systemd[1]: systemd-pcrmachine.service - TPM PCR Machine ID Measurement skipped, unmet condition check ConditionSecurity=measured-uki
+[   17.467829] systemd[1]: Starting systemd-remount-fs.service - Remount Root and Kernel File Systems...
+[   17.476008] systemd[1]: Starting systemd-sysctl.service - Apply Kernel Variables...
+[   17.482609] systemd[1]: Starting systemd-tmpfiles-setup-dev-early.service - Create Static Device Nodes in /dev gracefully...
+[   17.486715] systemd[1]: systemd-tpm2-setup-early.service - Early TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-uki
+[   17.488854] systemd[1]: systemd-pcrnvdone.service - TPM PCR NvPCR Initialization Separator skipped, unmet condition check ConditionPathExists=/etc/initrd-release
+[   17.488942] systemd[1]: Reached target cryptsetup.target - Local Encrypted Volumes.
+[   17.502350] systemd[1]: systemd-pcrproduct.service - TPM NvPCR Product ID Measurement skipped, unmet condition check ConditionSecurity=measured-uki
+[   17.506980] systemd[1]: Starting systemd-udev-load-credentials.service - Load udev Rules from Credentials...
+[   17.514937] systemd[1]: Starting systemd-udev-trigger.service - Coldplug All udev Devices...
+[   17.524011] systemd-journald[638]: Collecting audit messages is enabled.
+[   17.525104] systemd[1]: Mounted dev-hugepages.mount - Huge Pages File System.
+[   17.527843] EXT4-fs (sda16): re-mounted 28fbe0ae-e570-4424-841b-c1b981ebfbe9.
+[   17.536538] systemd[1]: Mounted dev-mqueue.mount - POSIX Message Queue File System.
+[   17.540820] systemd[1]: Mounted sys-kernel-debug.mount - Kernel Debug File System.
+[   17.545274] systemd[1]: Mounted sys-kernel-tracing.mount - Kernel Trace File System.
+[   17.549499] systemd[1]: Mounted tmp.mount - Temporary Directory /tmp.
+[   17.554322] systemd[1]: modprobe@fuse.service: Deactivated successfully.
+[   17.557038] systemd[1]: Finished modprobe@fuse.service - Load Kernel Module fuse.
+[   17.561417] audit: type=1130 audit(1789344000.999:2): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=modprobe@fuse comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   17.608313] audit: type=1131 audit(1789344000.999:3): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=modprobe@fuse comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   17.608459] systemd[1]: Finished systemd-network-generator.service - Generate Network Units from Kernel Command Line.
+[   17.642192] audit: type=1130 audit(1789344001.079:4): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-network-generator comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   17.642690] systemd[1]: Finished systemd-remount-fs.service - Remount Root and Kernel File Systems.
+[   17.668569] audit: type=1130 audit(1789344001.107:5): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-remount-fs comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   17.668693] systemd[1]: Started systemd-journald.service - Journal Service.
+[   17.694631] audit: type=1130 audit(1789344001.131:6): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-journald comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   17.718870] audit: type=1130 audit(1789344001.155:7): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-sysctl comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   17.741273] audit: type=1130 audit(1789344001.179:8): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-udev-load-credentials comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   17.830888] audit: type=1334 audit(1789344001.267:9): prog-id=18 op=LOAD
+[   17.837127] audit: type=1334 audit(1789344001.275:10): prog-id=19 op=LOAD
+[   17.843115] audit: type=1334 audit(1789344001.279:11): prog-id=20 op=LOAD
+[   17.856212] systemd-journald[638]: Received client request to flush runtime journal.
+[   17.864926] systemd-journald[638]: File /var/log/journal/a0a1936a9508451fbf7518c7a488c373/system.journal corrupted or uncleanly shut down, renaming and replacing.
+[   19.173443] platform 800f000.spmi:pmic@0:temp-alarm@2400: deferred probe pending: (reason unknown)
+[   19.176136] platform sound: deferred probe pending: msm-snd-apq8096: MultiMedia1: error getting cpu dai name
+[   20.233190] EXT4-fs (sde17): mounted filesystem 2b96c597-1e2f-5ee1-9851-c4a9fa9de36e ro without journal. Quota mode: none.
+[   20.258250] EXT4-fs (sda4): mounted filesystem 57f8f4bc-abf4-655f-bf67-946fc0f9f25b ro without journal. Quota mode: none.
+[   20.262827] Bluetooth: MGMT ver 1.23
+[   20.280276] Bluetooth: hci0: setting up wcn399x
+[   20.418756] Bluetooth: hci0: QCA Product ID   :0x0000000a
+[   20.423085] Bluetooth: hci0: QCA SOC Version  :0x40010214
+[   20.427280] Bluetooth: hci0: QCA ROM Version  :0x00000201
+[   20.431337] Bluetooth: hci0: QCA Patch Version:0x00000001
+[   20.452261] Bluetooth: hci0: QCA controller version 0x02140201
+[   20.456287] Bluetooth: hci0: QCA Downloading qca/crbtfw21.tlv
+[   20.979357] ipa 1e40000.ipa: IPA driver initialized
+[   21.021617] ipa 1e40000.ipa: IPA driver setup completed successfully
+[   21.104536] remoteproc remoteproc1: powering up slpi
+[   21.106654] remoteproc remoteproc1: Booting fw image slpi_v2.mdt, size 7452
+[   21.151467] remoteproc remoteproc2: powering up adsp
+[   21.172146] remoteproc remoteproc2: Booting fw image adsp.mdt, size 7260
+[   21.241410] remoteproc remoteproc0: powering up 4080000.remoteproc
+[   21.246869] remoteproc remoteproc0: Booting fw image mba.mbn, size 230056
+[   21.249570] ipa 1e40000.ipa: received modem starting event
+[   21.267675] Bluetooth: hci0: QCA Downloading qca/crnv21.bin
+[   21.275450] remoteproc remoteproc1: remote processor slpi is now up
+[   21.276179] qcom,fastrpc 5800000.remoteproc:glink-edge.fastrpcglink-apps-dsp.-1.-1: assigned reserved memory node fastrpc
+[   21.315493] Bluetooth: hci0: QCA setup on UART is completed
+[   21.343857] qcom-q6v5-mss 4080000.remoteproc: MBA booted without debug policy, loading mpss
+[   21.474691] remoteproc remoteproc2: remote processor adsp is now up
+[   21.488391] qcom,apr 17300000.remoteproc:glink-edge.apr_audio_svc.-1.-1: Adding APR/GPR dev: aprsvc:service:4:3
+[   21.491934] qcom,apr 17300000.remoteproc:glink-edge.apr_audio_svc.-1.-1: Adding APR/GPR dev: aprsvc:service:4:4
+[   21.496310] qcom,slim-ngd-ctrl 171c0000.slim-ngd: SLIM SAT: Rcvd master capability
+[   21.497404] qcom,apr 17300000.remoteproc:glink-edge.apr_audio_svc.-1.-1: Adding APR/GPR dev: aprsvc:service:4:7
+[   21.502254] platform 17300000.remoteproc:glink-edge:apr:service@7:dais: Adding to iommu group 4
+[   21.507148] qcom,apr 17300000.remoteproc:glink-edge.apr_audio_svc.-1.-1: Adding APR/GPR dev: aprsvc:service:4:8
+[   21.512157] qcom,apr 17300000.remoteproc:glink-edge.apr_audio_svc.-1.-1: Adding APR/GPR dev: aprsvc:service:4:9
+[   21.515599] qcom,apr 17300000.remoteproc:glink-edge.apr_audio_svc.-1.-1: Adding APR/GPR dev: aprsvc:service:4:a
+[   21.518999] qcom,apr 17300000.remoteproc:glink-edge.apr_audio_svc.-1.-1: Adding APR/GPR dev: aprsvc:service:4:b
+[   21.548259] wcd9335-slim 217:1a0:1:0: WCD9335 CODEC version is v2.0
+[   21.553922] qcom,slim-ngd-ctrl 171c0000.slim-ngd: SLIM controller Registered
+[   22.541972] ipa 1e40000.ipa: received modem running event
+[   22.549918] remoteproc remoteproc0: remote processor 4080000.remoteproc is now up
+[   23.699273] systemd-journald[638]: File /var/log/journal/a0a1936a9508451fbf7518c7a488c373/user-1000.journal corrupted or uncleanly shut down, renaming and replacing.
+[   23.723901] ath10k_snoc 18800000.wifi: qmi chip_id 0x30214 chip_family 0x4001 board_id 0xff soc_id 0x40010002
+[   23.725678] ath10k_snoc 18800000.wifi: qmi fw_version 0x10070516 fw_build_timestamp 2017-11-14 12:54 fw_build_id QC_IMAGE_VERSION_STRING=WLAN.HL.1.0-01302-QCAHLSWMTPLZ-1
+[   23.729109] ath10k_snoc 18800000.wifi: qmi not waiting for msa_ready indicator
+[   23.770684] kauditd_printk_skb: 82 callbacks suppressed
+[   23.770700] audit: type=1130 audit(1789344007.207:90): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=user@1000 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   23.860968] audit: type=1105 audit(1789344007.299:91): pid=1144 uid=0 auid=1000 ses=1 msg='op=PAM:session_open grantors=pam_selinux,pam_loginuid,pam_selinux,pam_keyinit,pam_namespace,pam_keyinit,pam_limits,pam_systemd,pam_unix,pam_gnome_keyring,pam_umask acct="ankur" exe="/usr/libexec/gdm-session-worker" hostname=mata addr=? terminal=/dev/tty2 res=success'
+[   23.870831] audit: type=1112 audit(1789344007.299:92): pid=1144 uid=0 auid=1000 ses=1 msg='uid=1000 exe="/usr/libexec/gdm-session-worker" hostname=? addr=? terminal=? res=success'
+[   24.454151] audit: type=1131 audit(1789344007.891:93): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=mata-gps-unlock comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   25.241941] audit: type=1131 audit(1789344008.679:94): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-rfkill comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   25.441432] msm_dpu c901000.display-controller: [drm:adreno_request_fw] loaded a530_pm4.fw from legacy location
+[   25.441653] msm_dpu c901000.display-controller: [drm:adreno_request_fw] loaded a530_pfp.fw from legacy location
+[   25.441844] msm_dpu c901000.display-controller: [drm:adreno_request_fw] loaded a540_gpmu.fw2 from legacy location
+[   25.467298] debugfs: 'pfp' already exists in 'c901000.display-controller'
+[   25.467327] debugfs: 'me' already exists in 'c901000.display-controller'
+[   25.467337] debugfs: 'meq' already exists in 'c901000.display-controller'
+[   25.467347] debugfs: 'roq' already exists in 'c901000.display-controller'
+[   25.467355] debugfs: 'reset' already exists in 'c901000.display-controller'
+[   26.150998] audit: type=1130 audit(1789344009.587:95): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=colord comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   26.387042] ath10k_snoc 18800000.wifi: wcn3990 hw1.0 target 0x00000008 chip_id 0x00000000 sub 0000:0000
+[   26.387072] ath10k_snoc 18800000.wifi: kconfig debug 0 debugfs 0 tracing 0 dfs 0 testmode 0
+[   26.387083] ath10k_snoc 18800000.wifi: firmware ver  api 5 features wowlan,mgmt-tx-by-reference,non-bmi crc32 b3d4b790
+[   26.427446] ath10k_snoc 18800000.wifi: htt-ver 3.47 wmi-op 4 htt-op 3 cal file max-sta 32 raw 0 hwcrypto 1
+[   26.496871] ath10k_snoc 18800000.wifi: invalid MAC address; choosing random
+[   26.497057] ath: EEPROM regdomain: 0x0
+[   26.497070] ath: EEPROM indicates default country code should be used
+[   26.497075] ath: doing EEPROM country->regdmn map search
+[   26.497081] ath: country maps to regdmn code: 0x3a
+[   26.497086] ath: Country alpha2 being used: US
+[   26.497091] ath: Regpair used: 0x3a
+[   26.604103] audit: type=1130 audit(1789344010.043:96): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-rfkill comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   26.938665] audit: type=1130 audit(1789344010.375:97): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=wpa_supplicant comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   27.967365] rfkill: input handler disabled
+[   27.985542] audit: type=1334 audit(1789344011.423:98): prog-id=39 op=LOAD
+[   27.988700] audit: type=1334 audit(1789344011.427:99): prog-id=40 op=LOAD
+[   29.187274] qcom-q6afe aprsvc:service:4:4: cmd = 0x100e5 returned error = 0x9
+[   29.187315] qcom-q6afe aprsvc:service:4:4: DSP returned error[9]
+[   29.187328] qcom-q6afe aprsvc:service:4:4: AFE enable for port 0x400c failed -22
+[   29.187336] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: fail to start AFE port e
+[   29.187341] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: ASoC error (-22): at snd_soc_dai_prepare() on SLIMBUS_6_RX
+[   29.188423] qcom-q6afe aprsvc:service:4:4: cmd = 0x100e5 returned error = 0x9
+[   29.188472] qcom-q6afe aprsvc:service:4:4: DSP returned error[9]
+[   29.188494] qcom-q6afe aprsvc:service:4:4: AFE enable for port 0x400c failed -22
+[   29.188510] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: fail to start AFE port e
+[   29.188520] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: ASoC error (-22): at snd_soc_dai_prepare() on SLIMBUS_6_RX
+[   29.189534] qcom-q6afe aprsvc:service:4:4: cmd = 0x100e5 returned error = 0x9
+[   29.189577] qcom-q6afe aprsvc:service:4:4: DSP returned error[9]
+[   29.189587] qcom-q6afe aprsvc:service:4:4: AFE enable for port 0x400c failed -22
+[   29.189597] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: fail to start AFE port e
+[   29.189602] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: ASoC error (-22): at snd_soc_dai_prepare() on SLIMBUS_6_RX
+[   29.190398] qcom-q6afe aprsvc:service:4:4: cmd = 0x100e5 returned error = 0x9
+[   29.190446] qcom-q6afe aprsvc:service:4:4: DSP returned error[9]
+[   29.190462] qcom-q6afe aprsvc:service:4:4: AFE enable for port 0x400c failed -22
+[   29.190472] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: fail to start AFE port e
+[   29.190477] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: ASoC error (-22): at snd_soc_dai_prepare() on SLIMBUS_6_RX
+[   29.191145] qcom-q6afe aprsvc:service:4:4: cmd = 0x100e5 returned error = 0x9
+[   29.191165] qcom-q6afe aprsvc:service:4:4: DSP returned error[9]
+[   29.191172] qcom-q6afe aprsvc:service:4:4: AFE enable for port 0x400c failed -22
+[   29.191178] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: fail to start AFE port e
+[   29.191182] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: ASoC error (-22): at snd_soc_dai_prepare() on SLIMBUS_6_RX
+[   29.193075] qcom-q6afe aprsvc:service:4:4: cmd = 0x100e5 returned error = 0x9
+[   29.193107] qcom-q6afe aprsvc:service:4:4: DSP returned error[9]
+[   29.193134] qcom-q6afe aprsvc:service:4:4: AFE enable for port 0x400c failed -22
+[   29.193145] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: fail to start AFE port e
+[   29.193154] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: ASoC error (-22): at snd_soc_dai_prepare() on SLIMBUS_6_RX
+[   29.193953] qcom-q6afe aprsvc:service:4:4: cmd = 0x100e5 returned error = 0x9
+[   29.193988] qcom-q6afe aprsvc:service:4:4: DSP returned error[9]
+[   29.194000] qcom-q6afe aprsvc:service:4:4: AFE enable for port 0x400c failed -22
+[   29.194010] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: fail to start AFE port e
+[   29.194015] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: ASoC error (-22): at snd_soc_dai_prepare() on SLIMBUS_6_RX
+[   29.194720] qcom-q6afe aprsvc:service:4:4: cmd = 0x100e5 returned error = 0x9
+[   29.194765] qcom-q6afe aprsvc:service:4:4: DSP returned error[9]
+[   29.194783] qcom-q6afe aprsvc:service:4:4: AFE enable for port 0x400c failed -22
+[   29.194788] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: fail to start AFE port e
+[   29.194793] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: ASoC error (-22): at snd_soc_dai_prepare() on SLIMBUS_6_RX
+[   29.195392] qcom-q6afe aprsvc:service:4:4: cmd = 0x100e5 returned error = 0x9
+[   29.195413] qcom-q6afe aprsvc:service:4:4: DSP returned error[9]
+[   29.195420] qcom-q6afe aprsvc:service:4:4: AFE enable for port 0x400c failed -22
+[   29.195425] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: fail to start AFE port e
+[   29.195430] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: ASoC error (-22): at snd_soc_dai_prepare() on SLIMBUS_6_RX
+[   29.196453] qcom-q6afe aprsvc:service:4:4: cmd = 0x100e5 returned error = 0x9
+[   29.196504] qcom-q6afe aprsvc:service:4:4: DSP returned error[9]
+[   29.196556] qcom-q6afe aprsvc:service:4:4: AFE enable for port 0x400c failed -22
+[   29.196563] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: fail to start AFE port e
+[   29.196568] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: ASoC error (-22): at snd_soc_dai_prepare() on SLIMBUS_6_RX
+[   29.198845] qcom-q6afe aprsvc:service:4:4: cmd = 0x100e5 returned error = 0x9
+[   29.198872] qcom-q6afe aprsvc:service:4:4: DSP returned error[9]
+[   29.198883] qcom-q6afe aprsvc:service:4:4: AFE enable for port 0x400c failed -22
+[   29.198889] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: fail to start AFE port e
+[   29.198894] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: ASoC error (-22): at snd_soc_dai_prepare() on SLIMBUS_6_RX
+[   29.199578] qcom-q6afe aprsvc:service:4:4: cmd = 0x100e5 returned error = 0x9
+[   29.199620] qcom-q6afe aprsvc:service:4:4: DSP returned error[9]
+[   29.199635] qcom-q6afe aprsvc:service:4:4: AFE enable for port 0x400c failed -22
+[   29.199641] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: fail to start AFE port e
+[   29.199646] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: ASoC error (-22): at snd_soc_dai_prepare() on SLIMBUS_6_RX
+[   29.200504] qcom-q6afe aprsvc:service:4:4: cmd = 0x100e5 returned error = 0x9
+[   29.200538] qcom-q6afe aprsvc:service:4:4: DSP returned error[9]
+[   29.200549] qcom-q6afe aprsvc:service:4:4: AFE enable for port 0x400c failed -22
+[   29.200554] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: fail to start AFE port e
+[   29.200559] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: ASoC error (-22): at snd_soc_dai_prepare() on SLIMBUS_6_RX
+[   29.201311] qcom-q6afe aprsvc:service:4:4: cmd = 0x100e5 returned error = 0x9
+[   29.201335] qcom-q6afe aprsvc:service:4:4: DSP returned error[9]
+[   29.201349] qcom-q6afe aprsvc:service:4:4: AFE enable for port 0x400c failed -22
+[   29.201354] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: fail to start AFE port e
+[   29.201359] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: ASoC error (-22): at snd_soc_dai_prepare() on SLIMBUS_6_RX
+[   29.202105] qcom-q6afe aprsvc:service:4:4: cmd = 0x100e5 returned error = 0x9
+[   29.202150] qcom-q6afe aprsvc:service:4:4: DSP returned error[9]
+[   29.202162] qcom-q6afe aprsvc:service:4:4: AFE enable for port 0x400c failed -22
+[   29.202168] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: fail to start AFE port e
+[   29.202172] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: ASoC error (-22): at snd_soc_dai_prepare() on SLIMBUS_6_RX
+[   29.203732] qcom-q6afe aprsvc:service:4:4: cmd = 0x100e5 returned error = 0x9
+[   29.203812] qcom-q6afe aprsvc:service:4:4: DSP returned error[9]
+[   29.203881] qcom-q6afe aprsvc:service:4:4: AFE enable for port 0x400c failed -22
+[   29.203897] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: fail to start AFE port e
+[   29.203902] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: ASoC error (-22): at snd_soc_dai_prepare() on SLIMBUS_6_RX
+[   29.205040] qcom-q6afe aprsvc:service:4:4: cmd = 0x100e5 returned error = 0x9
+[   29.205075] qcom-q6afe aprsvc:service:4:4: DSP returned error[9]
+[   29.205088] qcom-q6afe aprsvc:service:4:4: AFE enable for port 0x400c failed -22
+[   29.205093] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: fail to start AFE port e
+[   29.205098] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: ASoC error (-22): at snd_soc_dai_prepare() on SLIMBUS_6_RX
+[   29.206005] qcom-q6afe aprsvc:service:4:4: cmd = 0x100e5 returned error = 0x9
+[   29.206038] qcom-q6afe aprsvc:service:4:4: DSP returned error[9]
+[   29.206050] qcom-q6afe aprsvc:service:4:4: AFE enable for port 0x400c failed -22
+[   29.206056] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: fail to start AFE port e
+[   29.206061] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: ASoC error (-22): at snd_soc_dai_prepare() on SLIMBUS_6_RX
+[   29.206952] qcom-q6afe aprsvc:service:4:4: cmd = 0x100e5 returned error = 0x9
+[   29.206970] qcom-q6afe aprsvc:service:4:4: DSP returned error[9]
+[   29.206977] qcom-q6afe aprsvc:service:4:4: AFE enable for port 0x400c failed -22
+[   29.206983] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: fail to start AFE port e
+[   29.206987] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: ASoC error (-22): at snd_soc_dai_prepare() on SLIMBUS_6_RX
+[   29.207866] qcom-q6afe aprsvc:service:4:4: cmd = 0x100e5 returned error = 0x9
+[   29.207916] qcom-q6afe aprsvc:service:4:4: DSP returned error[9]
+[   29.207931] qcom-q6afe aprsvc:service:4:4: AFE enable for port 0x400c failed -22
+[   29.207936] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: fail to start AFE port e
+[   29.207941] q6afe-dai 17300000.remoteproc:glink-edge:apr:service@4:dais: ASoC error (-22): at snd_soc_dai_prepare() on SLIMBUS_6_RX
+[   29.210135]  MultiMedia3: ASoC: no backend DAIs enabled for MultiMedia3, possibly missing ALSA mixer-based routing or UCM profile
+[   29.785687] wlan0: authenticate with xx:xx:xx:xx:xx:xx (local address=xx:xx:xx:xx:xx:xx)
+[   29.785723] wlan0: send auth to xx:xx:xx:xx:xx:xx (try 1/3)
+[   29.789940] wlan0: authenticated
+[   29.795651] wlan0: associate with xx:xx:xx:xx:xx:xx (try 1/3)
+[   29.798869] wlan0: RX AssocResp from xx:xx:xx:xx:xx:xx (capab=0x31 status=0 aid=8)
+[   29.867339] wlan0: associated
+[   31.615550] kauditd_printk_skb: 7 callbacks suppressed
+[   31.615563] audit: type=1131 audit(1789344015.051:107): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-rfkill comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   31.711596] qcom,slim-ngd-ctrl 171c0000.slim-ngd: QMI wait timeout
+[   31.961123] audit: type=1334 audit(1789344015.395:108): prog-id=45 op=LOAD
+[   31.961167] audit: type=1300 audit(1789344015.395:108): arch=c00000b7 syscall=280 success=yes exit=26 a0=5 a1=ffffca60bf80 a2=a8 a3=b6 items=0 ppid=1 pid=1091 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="NetworkManager" exe="/usr/bin/NetworkManager" key=(null)
+[   31.961187] audit: type=1327 audit(1789344015.395:108): proctitle=2F7573722F62696E2F4E6574776F726B4D616E61676572002D2D6E6F2D6461656D6F6E
+[   32.126398] audit: type=1334 audit(1789344015.563:109): prog-id=46 op=LOAD
+[   32.126433] audit: type=1300 audit(1789344015.563:109): arch=c00000b7 syscall=280 success=yes exit=26 a0=5 a1=ffffca60bf80 a2=a8 a3=b6 items=0 ppid=1 pid=1091 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="NetworkManager" exe="/usr/bin/NetworkManager" key=(null)
+[   32.126452] audit: type=1327 audit(1789344015.563:109): proctitle=2F7573722F62696E2F4E6574776F726B4D616E61676572002D2D6E6F2D6461656D6F6E
+[   32.151649] audit: type=1334 audit(1789344015.591:110): prog-id=45 op=UNLOAD
+[   36.297801] input: Essential PH-1 touchscreen as /devices/virtual/input/input3
+[   36.308632] qcom,fastrpc 5800000.remoteproc:glink-edge.fastrpcglink-apps-dsp.-1.-1: Error: dsp information is incorrect err: -1
+[   36.483546] qcom,fastrpc 5800000.remoteproc:glink-edge.fastrpcglink-apps-dsp.-1.-1: Error: dsp information is incorrect err: -1
+[   36.485434] qcom,fastrpc 5800000.remoteproc:glink-edge.fastrpcglink-apps-dsp.-1.-1: Error: dsp information is incorrect err: -1
+[   37.256090] audit: type=1334 audit(1793318012.023:111): prog-id=47 op=LOAD
+[   37.286165] audit: type=1130 audit(1793318012.051:112): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=raid-check comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   37.286187] audit: type=1131 audit(1793318012.051:113): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=raid-check comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   37.557693] audit: type=1130 audit(1793318012.323:114): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=unbound-anchor comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   37.557715] audit: type=1131 audit(1793318012.323:115): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=unbound-anchor comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   37.975243] audit: type=1130 audit(1793318012.739:116): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=logrotate comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   37.975269] audit: type=1131 audit(1793318012.739:117): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=logrotate comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   38.003791] audit: type=1334 audit(1793318012.771:118): prog-id=47 op=UNLOAD
+[   42.240921] audit: type=1131 audit(1793318017.008:119): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=NetworkManager-dispatcher comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   58.114102] audit: type=1131 audit(1793318032.880:120): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-hostnamed comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   58.174760] audit: type=1334 audit(1793318032.944:121): prog-id=36 op=UNLOAD
+[   58.673964] audit: type=1131 audit(1793318033.440:122): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-localed comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   58.722705] audit: type=1334 audit(1793318033.492:123): prog-id=41 op=UNLOAD
+[   58.722727] audit: type=1334 audit(1793318033.492:124): prog-id=40 op=UNLOAD
+[   58.722734] audit: type=1334 audit(1793318033.492:125): prog-id=39 op=UNLOAD
+[   59.011617] audit: type=1131 audit(1793318033.780:126): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=malcontent-timerd comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   59.098696] audit: type=1334 audit(1793318033.868:127): prog-id=44 op=UNLOAD
+[   59.098716] audit: type=1334 audit(1793318033.868:128): prog-id=43 op=UNLOAD
+[   59.098723] audit: type=1334 audit(1793318033.868:129): prog-id=42 op=UNLOAD
+[   66.942317] audit: type=1130 audit(1793318041.708:130): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=fstrim comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   66.942339] audit: type=1131 audit(1793318041.708:131): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=fstrim comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  316.383339] EXT4-fs (sda16): error count since last fsck: 140
+[  316.383373] EXT4-fs (sda16): initial error at time 1791469130: ext4_mark_recovery_complete:6397
+[  316.383401] EXT4-fs (sda16): last error at time 1791806280: ext4_mark_recovery_complete:6397
+[  425.745516] xhci-hcd xhci-hcd.2.auto: remove, state 4
+[  425.745539] usb usb2: USB disconnect, device number 1
+[  425.746739] xhci-hcd xhci-hcd.2.auto: USB bus 2 deregistered
+[  425.746755] xhci-hcd xhci-hcd.2.auto: remove, state 1
+[  425.746765] usb usb1: USB disconnect, device number 1
+[  425.746773] usb 1-1: USB disconnect, device number 2
+[  425.748374] xhci-hcd xhci-hcd.2.auto: USB bus 1 deregistered
+[  440.209222] xhci-hcd xhci-hcd.2.auto: xHCI Host Controller
+[  440.209248] xhci-hcd xhci-hcd.2.auto: new USB bus registered, assigned bus number 1
+[  440.209389] xhci-hcd xhci-hcd.2.auto: hcc params 0x0230fe65 hci version 0x110 quirks 0x0000808002000010
+[  440.209416] xhci-hcd xhci-hcd.2.auto: irq 123, io mem 0x0a800000
+[  440.209498] xhci-hcd xhci-hcd.2.auto: xHCI Host Controller
+[  440.209505] xhci-hcd xhci-hcd.2.auto: new USB bus registered, assigned bus number 2
+[  440.209512] xhci-hcd xhci-hcd.2.auto: Host supports USB 3.0 SuperSpeed
+[  440.211347] hub 1-0:1.0: USB hub found
+[  440.211376] hub 1-0:1.0: 1 port detected
+[  440.211723] usb usb2: We don't know the algorithms for LPM for this host, disabling LPM.
+[  440.212362] hub 2-0:1.0: USB hub found
+[  440.212379] hub 2-0:1.0: 1 port detected
+[  441.324831] usb 1-1: new low-speed USB device number 2 using xhci-hcd
+[  441.463974] usb 1-1: No LPM exit latency info found, disabling LPM.
+[  652.583301] audit: type=2407 audit(1793318627.357:132): pid=2936 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-server cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=2937 suid=74 rport=50946 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[  652.583327] audit: type=2407 audit(1793318627.357:133): pid=2936 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-client cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=2937 suid=74 rport=50946 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[  654.885226] audit: type=2404 audit(1793318629.657:134): pid=2936 uid=0 auid=4294967295 ses=4294967295 msg='op=destroy kind=session fp=? direction=both spid=2937 suid=74 rport=50946 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[  654.887155] audit: type=1109 audit(1793318629.661:135): pid=2936 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:bad_ident grantors=? acct="?" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=failed'
+[  654.890816] audit: type=1112 audit(1793318629.665:136): pid=2936 uid=0 auid=4294967295 ses=4294967295 msg='op=login acct="(unknown)" exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=ssh res=failed'
+[  836.914733] audit: type=2407 audit(1793318811.676:137): pid=3048 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-server cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=3049 suid=74 rport=35852 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[  836.914758] audit: type=2407 audit(1793318811.676:138): pid=3048 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-client cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=3049 suid=74 rport=35852 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[  837.023842] audit: type=1100 audit(1793318811.788:139): pid=3048 uid=0 auid=4294967295 ses=4294967295 msg='op=pubkey_auth grantors=auth-key acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[  837.023894] audit: type=2404 audit(1793318811.788:140): pid=3048 uid=0 auid=4294967295 ses=4294967295 msg='op=negotiate kind=auth-key fp=SHA256:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:b7:a4 exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[  837.034486] audit: type=1101 audit(1793318811.796:141): pid=3048 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[  837.034704] audit: type=2404 audit(1793318811.796:142): pid=3048 uid=0 auid=4294967295 ses=4294967295 msg='op=destroy kind=session fp=? direction=both spid=3049 suid=74 rport=35852 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[  837.039276] audit: type=1103 audit(1793318811.800:143): pid=3048 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_env,pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[  837.039625] audit: type=1006 audit(1793318811.804:144): pid=3048 uid=0 old-auid=4294967295 auid=0 tty=(none) old-ses=4294967295 ses=3 res=1
+[  837.039645] audit: type=1300 audit(1793318811.804:144): arch=c00000b7 syscall=64 success=yes exit=1 a0=6 a1=fffff35db0a0 a2=1 a3=0 items=0 ppid=1123 pid=3048 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=3 comm="sshd-session" exe="/usr/libexec/openssh/sshd-session" key=(null)
+[  837.039660] audit: type=1327 audit(1793318811.804:144): proctitle=737368642D73657373696F6E3A20726F6F74205B707269765D
+[  849.646074] kauditd_printk_skb: 99 callbacks suppressed
+[  849.646082] audit: type=1131 audit(1793318824.408:190): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=user@0 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  849.716886] audit: type=1131 audit(1793318824.480:191): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=user-runtime-dir@0 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  856.470895] audit: type=2407 audit(1793318831.232:192): pid=3115 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-server cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=3116 suid=74 rport=54860 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[  856.470920] audit: type=2407 audit(1793318831.232:193): pid=3115 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-client cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=3116 suid=74 rport=54860 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[  856.566653] audit: type=1100 audit(1793318831.328:194): pid=3115 uid=0 auid=4294967295 ses=4294967295 msg='op=pubkey_auth grantors=auth-key acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[  856.566682] audit: type=2404 audit(1793318831.328:195): pid=3115 uid=0 auid=4294967295 ses=4294967295 msg='op=negotiate kind=auth-key fp=SHA256:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:b7:a4 exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[  856.575237] audit: type=1101 audit(1793318831.336:196): pid=3115 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[  856.575922] audit: type=2404 audit(1793318831.340:197): pid=3115 uid=0 auid=4294967295 ses=4294967295 msg='op=destroy kind=session fp=? direction=both spid=3116 suid=74 rport=54860 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[  856.580948] audit: type=1103 audit(1793318831.344:198): pid=3115 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_env,pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[  856.581296] audit: type=1006 audit(1793318831.344:199): pid=3115 uid=0 old-auid=4294967295 auid=0 tty=(none) old-ses=4294967295 ses=5 res=1
+[  856.581314] audit: type=1300 audit(1793318831.344:199): arch=c00000b7 syscall=64 success=yes exit=1 a0=6 a1=ffffcf629440 a2=1 a3=0 items=0 ppid=1123 pid=3115 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=5 comm="sshd-session" exe="/usr/libexec/openssh/sshd-session" key=(null)
+[  856.581326] audit: type=1327 audit(1793318831.344:199): proctitle=737368642D73657373696F6E3A20726F6F74205B707269765D
+[  869.631256] kauditd_printk_skb: 99 callbacks suppressed
+[  869.631265] audit: type=1131 audit(1793318844.392:245): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=user@0 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  869.707245] audit: type=1131 audit(1793318844.468:246): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=user-runtime-dir@0 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  897.742781] audit: type=2407 audit(1793318872.504:247): pid=3296 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-server cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=3297 suid=74 rport=43860 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[  897.743171] audit: type=2407 audit(1793318872.504:248): pid=3296 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-client cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=3297 suid=74 rport=43860 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[  897.849015] audit: type=1100 audit(1793318872.612:249): pid=3296 uid=0 auid=4294967295 ses=4294967295 msg='op=pubkey_auth grantors=auth-key acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[  897.849086] audit: type=2404 audit(1793318872.612:250): pid=3296 uid=0 auid=4294967295 ses=4294967295 msg='op=negotiate kind=auth-key fp=SHA256:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:b7:a4 exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[  897.858481] audit: type=1101 audit(1793318872.620:251): pid=3296 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[  897.858654] audit: type=2404 audit(1793318872.620:252): pid=3296 uid=0 auid=4294967295 ses=4294967295 msg='op=destroy kind=session fp=? direction=both spid=3297 suid=74 rport=43860 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[  897.862917] audit: type=1103 audit(1793318872.624:253): pid=3296 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_env,pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[  897.863116] audit: type=1006 audit(1793318872.624:254): pid=3296 uid=0 old-auid=4294967295 auid=0 tty=(none) old-ses=4294967295 ses=7 res=1
+[  897.863135] audit: type=1300 audit(1793318872.624:254): arch=c00000b7 syscall=64 success=yes exit=1 a0=6 a1=ffffed7ed610 a2=1 a3=0 items=0 ppid=1123 pid=3296 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=7 comm="sshd-session" exe="/usr/libexec/openssh/sshd-session" key=(null)
+[  897.863149] audit: type=1327 audit(1793318872.624:254): proctitle=737368642D73657373696F6E3A20726F6F74205B707269765D

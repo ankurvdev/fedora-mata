@@ -1,0 +1,119 @@
+#!/bin/busybox sh
+/bin/busybox --install -s /bin
+mount -t proc proc /proc; mount -t sysfs sys /sys; mount -t devtmpfs dev /dev
+mkdir -p /dev/pts && mount -t devpts devpts /dev/pts
+
+exec 2>/dev/kmsg
+set -x
+mount -t configfs none /sys/kernel/config
+echo "initramfs: setting up USB gadget" > /dev/kmsg
+G=/sys/kernel/config/usb_gadget/g1
+mkdir -p $G/strings/0x409 $G/configs/c.1 $G/functions/acm.usb0
+echo 0x1d6b > $G/idVendor; echo 0x0104 > $G/idProduct
+echo "Essential" > $G/strings/0x409/manufacturer
+echo "PH-1 mainline" > $G/strings/0x409/product
+echo "mata0001" > $G/strings/0x409/serialnumber
+ln -s $G/functions/acm.usb0 $G/configs/c.1/
+
+mkdir -p $G/functions/ncm.usb0
+echo "02:00:00:4d:41:01" > $G/functions/ncm.usb0/host_addr
+echo "02:00:00:4d:41:02" > $G/functions/ncm.usb0/dev_addr
+ln -s $G/functions/ncm.usb0 $G/configs/c.1/
+
+sleep 2; ls /sys/class/udc > $G/UDC
+echo "initramfs: UDC=$(cat $G/UDC)" > /dev/kmsg
+
+sleep 1
+ip addr add 172.16.42.1/24 dev usb0
+ip link set usb0 up
+echo "initramfs: usb0 up at 172.16.42.1" > /dev/kmsg
+/usr/sbin/dropbear -R -E -p 22
+echo "initramfs: dropbear started" > /dev/kmsg
+
+hostname mata
+
+# UFS: keep the UFS device (well-known LUN 49488) out of runtime suspend. Its
+# runtime resume after an idle gap failed under write load (BKOPS status query
+# error, then the host reset failed): I/O errors and a read-only root. With
+# runtime PM off for this LUN, 3 x 1.5 GB write/verify rounds pass.
+for i in 1 2 3 4 5; do
+  W=$(ls -d /sys/bus/scsi/devices/*:49488 2>/dev/null | head -1)
+  [ -n "$W" ] && break
+  sleep 1
+done
+if [ -n "$W" ]; then
+  echo on > $W/power/control
+  echo "initramfs: UFS device WLUN runtime PM $(cat $W/power/control)" > /dev/kmsg
+fi
+
+# partition symlinks (normally created by udev, which we don't run)
+mkdir -p /dev/disk/by-partlabel
+for d in /sys/class/block/sd*[0-9]; do
+  n=$(grep PARTNAME $d/uevent | cut -d= -f2)
+  [ -n "$n" ] && ln -sf /dev/$(basename $d) /dev/disk/by-partlabel/$n
+done
+# Rescue mode: Volume Up held during boot keeps the phone here with only the USB gadget,
+# dropbear (SSH 172.16.42.1) and the serial shell: no OS, no modem. For repairing
+# userdata or writing boot_a without fastboot. Wait up to 3 s for the gpio-keys device.
+for i in $(seq 1 15); do
+  grep -qx "Volume keys" /sys/class/input/event*/device/name 2>/dev/null && break
+  sleep 0.2
+done
+if keyheld 115; then
+  echo "initramfs: Volume Up held: RESCUE MODE (ssh root@172.16.42.1)" > /dev/kmsg
+  printf '\n\n  RESCUE MODE\n  ssh root@172.16.42.1\n\n' > /dev/tty0
+  while true; do setsid sh -c 'exec sh -i </dev/ttyGS0 >/dev/ttyGS0 2>&1'; sleep 1; done
+fi
+# Boot the OS on another partition if the kernel cmdline asks for it (mata.root=system_a,
+# set by MATA_ROOT in build.sh). The USB gadget configured above survives switch_root.
+# Anything missing or failing falls through to the initramfs-only setup below.
+root=$(sed -n 's/.*mata\.root=\([^ ]*\).*/\1/p' /proc/cmdline)
+if [ -n "$root" ] && [ -e /dev/disk/by-partlabel/$root ]; then
+  mkdir -p /sysroot
+  if mount -t ext4 /dev/disk/by-partlabel/$root /sysroot && [ -x /sysroot/usr/lib/systemd/systemd ]; then
+    echo "initramfs: switching to $root" > /dev/kmsg
+    killall dropbear 2>/dev/null
+    mount --move /dev /sysroot/dev
+    mount --move /proc /sysroot/proc
+    mount --move /sys /sysroot/sys
+    exec switch_root /sysroot /usr/lib/systemd/systemd
+  fi
+  umount /sysroot 2>/dev/null
+  echo "initramfs: $root is not bootable, staying in the initramfs" > /dev/kmsg
+fi
+# modem firmware, read-only, linked where the kernel and tqftpserv look
+mkdir -p /mnt/modem
+mount -o ro /dev/disk/by-partlabel/modem_a /mnt/modem
+for f in /mnt/modem/image/*; do ln -sf $f /lib/firmware/; done
+# GPU firmware (Adreno 540) from vendor, read-only; setro + noload so ext4 never writes
+mkdir -p /mnt/vendor
+blockdev --setro /dev/disk/by-partlabel/vendor_a
+mount -t ext4 -o ro,noload /dev/disk/by-partlabel/vendor_a /mnt/vendor
+for f in a530_pm4.fw a530_pfp.fw a540_gpmu.fw2; do ln -sf /mnt/vendor/firmware/$f /lib/firmware/; done
+pd-mapper &
+# Modem/Wi-Fi: diag-router must serve the modem's DIAG (over QRTR) before it boots,
+# or its DOG_HB watchdog kills it ~25 s in. rmtfs -s starts the modem once EFS is
+# served; -r keeps the EFS partitions read-only.
+tqftpserv &
+diag-router > /tmp/diag-router.log 2>&1 &
+rmtfs -r -P -s &
+# Wi-Fi: once ath10k creates wlan0, set the factory MAC from persist (read-only) and,
+# if /etc/wpa_supplicant.conf exists (gitignored), connect and run DHCP.
+(
+  for i in $(seq 1 120); do [ -e /sys/class/net/wlan0 ] && break; sleep 1; done
+  mkdir -p /mnt/persist
+  blockdev --setro /dev/disk/by-partlabel/persist
+  mount -t ext4 -o ro,noload /dev/disk/by-partlabel/persist /mnt/persist
+  mac=$(sed -n 's/^Intf0MacAddress=\(..\)\(..\)\(..\)\(..\)\(..\)\(..\)\r*$/\1:\2:\3:\4:\5:\6/p' /mnt/persist/wlan_mac.bin)
+  [ -n "$mac" ] && ip link set wlan0 address "$mac"
+  if [ -r /etc/wpa_supplicant.conf ]; then
+    ip link set wlan0 up
+    wpa_supplicant -B -D nl80211 -i wlan0 -c /etc/wpa_supplicant.conf
+    udhcpc -i wlan0 -b -S
+  fi
+) &
+for r in /sys/class/remoteproc/remoteproc*; do
+  echo "initramfs: $(basename $r) $(cat $r/name) $(cat $r/state)" > /dev/kmsg
+done
+
+while true; do setsid sh -c 'exec sh -i </dev/ttyGS0 >/dev/ttyGS0 2>&1'; sleep 1; done

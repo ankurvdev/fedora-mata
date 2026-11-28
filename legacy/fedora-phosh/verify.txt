@@ -1,0 +1,92 @@
+# Fedora 44 aarch64 rootfs for the Essential PH-1 (2026-10-03T22:44Z)
+packages: 492
+rootfs installed size: 1222 MiB (1229252606 bytes apparent)
+image: 4294967296 bytes (4294967296 allowed)
+sparse image: 1208809796 bytes
+
+## default target: graphical.target
+## enabled system units
+UNIT FILE                          STATE   PRESET
+authselect-apply-changes.service   enabled enabled
+chronyd.service                    enabled enabled
+dbus-broker.service                enabled enabled
+diag-router.service                enabled enabled
+fips-crypto-policy-overlay.service enabled enabled
+getty@.service                     enabled enabled
+mata-firmware.service              enabled enabled
+NetworkManager-dispatcher.service  enabled enabled
+NetworkManager-wait-online.service enabled enabled
+NetworkManager.service             enabled enabled
+pd-mapper.service                  enabled enabled
+phosh.service                      enabled enabled
+rmtfs.service                      enabled enabled
+rpmdb-rebuild.service              enabled enabled
+sshd.service                       enabled enabled
+systemd-boot-clear-sysfail.service enabled enabled
+systemd-confext.service            enabled enabled
+systemd-homed-activate.service     enabled enabled
+systemd-homed.service              enabled enabled
+systemd-network-generator.service  enabled enabled
+systemd-oomd.service               enabled enabled
+systemd-pstore.service             enabled enabled
+systemd-sysext.service             enabled enabled
+systemd-tpm2-clear.service         enabled enabled
+tqftpserv.service                  enabled enabled
+upower.service                     enabled enabled
+dbus.socket                        enabled enabled
+systemd-journald-audit.socket      enabled enabled
+systemd-oomd.socket                enabled enabled
+systemd-userdbd.socket             enabled enabled
+reboot.target                      enabled enabled
+remote-cryptsetup.target           enabled enabled
+remote-fs.target                   enabled enabled
+remote-veritysetup.target          enabled enabled
+dnf-makecache.timer                enabled enabled
+fstrim.timer                       enabled enabled
+
+36 unit files listed.
+## masked
+rmtfs-dir.service         masked disabled
+systemd-firstboot.service masked disabled
+## enabled user units (global)
+dbus-broker.service            enabled enabled
+systemd-tmpfiles-setup.service enabled enabled
+dbus.socket                    enabled enabled
+systemd-tmpfiles-clean.timer   enabled enabled
+
+## e2fsck -fn
+e2fsck 1.47.3 (8-Jul-2025)
+Pass 1: Checking inodes, blocks, and sizes
+Pass 2: Checking directory structure
+Pass 3: Checking directory connectivity
+Pass 4: Checking reference counts
+Pass 5: Checking group summary information
+fedora-mata: 21528/262144 files (0.2% non-contiguous), 330313/1048576 blocks
+
+## /usr/local/bin/diag-router -h (exits 1 after printing usage)
+User space application for diag interface
+
+usage: diag [-hsu]
+
+options:
+   -h   show this usage
+   -s   <socket address[:port]>
+   -u   <uart device name[@baudrate]>
+exit status 1
+## ldd diag-router pd-mapper
+/usr/local/bin/diag-router:
+	linux-vdso.so.1 (0x00007f68e41af000)
+	libudev.so.1 => /lib64/libudev.so.1 (0x00007f68e28c0000)
+	libqrtr.so.1 => /lib64/libqrtr.so.1 (0x00007f68e2890000)
+	libc.so.6 => /lib64/libc.so.6 (0x00007f68e26c0000)
+	libgcc_s.so.1 => /lib64/libgcc_s.so.1 (0x00007f68e2680000)
+	/lib/ld-linux-aarch64.so.1 (0x00007f68e3130000)
+/usr/local/bin/pd-mapper:
+	linux-vdso.so.1 (0x00007f95c4dcc000)
+	libqrtr.so.1 => /lib64/libqrtr.so.1 (0x00007f95c4d90000)
+	liblzma.so.5 => /lib64/liblzma.so.5 (0x00007f95c3560000)
+	libc.so.6 => /lib64/libc.so.6 (0x00007f95c3390000)
+	/lib/ld-linux-aarch64.so.1 (0x00007f95c3db0000)
+## tool sources
+diag 23c12c167e93215853af4e59c021551767f6fec8 Replace scatter-gather with direct copy for NHDLC framing
+pd-mapper 5ecd2fe926aca7abfe40724177f63b942cff3947 Merge pull request #17 from lumag/fix-sysfs-path

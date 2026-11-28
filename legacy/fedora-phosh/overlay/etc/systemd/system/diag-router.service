@@ -1,0 +1,17 @@
+# Essential PH-1: AP-side DIAG router. The modem firmware needs a DIAG peer
+# (over QRTR) or its DOG_HB watchdog kills it ~25 s after boot, so this must be
+# running before rmtfs starts the modem. Built from linux-msm/diag
+# (/usr/local/bin/diag-router, not packaged by Fedora).
+[Unit]
+Description=Qualcomm DIAG router (modem DIAG over QRTR)
+Wants=mata-firmware.service
+After=mata-firmware.service
+Before=rmtfs.service
+
+[Service]
+ExecStart=/usr/local/bin/diag-router
+Restart=always
+RestartSec=1
+
+[Install]
+WantedBy=multi-user.target

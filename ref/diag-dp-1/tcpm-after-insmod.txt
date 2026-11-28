@@ -1,0 +1,18 @@
+[   88.874194] AMS DFP_TO_UFP_ENTER_MODE start
+[   88.874202] PD TX, header: 0x1eaf
+[   88.875738] PD TX complete, status: 0
+[   88.878428] PD RX, header: 0x138f [1]
+[   88.878455] Rx VDM cmd 0xff01a144 type 1 cmd 4 len 1
+[   88.878468] AMS DFP_TO_UFP_ENTER_MODE finished
+[   88.878811] AMS STRUCTURED_VDMS start
+[   88.878815] PD TX, header: 0x20af
+[   88.880418] PD TX complete, status: 0
+[   88.883127] PD RX, header: 0x258f [1]
+[   88.883146] Rx VDM cmd 0xff01a150 type 1 cmd 16 len 2
+[   88.883150] AMS STRUCTURED_VDMS finished
+[   88.883280] AMS STRUCTURED_VDMS start
+[   88.883281] PD TX, header: 0x22af
+[   88.884937] PD TX complete, status: 0
+[   88.887259] PD RX, header: 0x178f [1]
+[   88.887265] Rx VDM cmd 0xff01a151 type 1 cmd 17 len 1
+[   88.887267] AMS STRUCTURED_VDMS finished

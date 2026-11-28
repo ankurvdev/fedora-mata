@@ -1,0 +1,268 @@
+[    7.766409] load-step:0x0 load-char:0x0 compl:0x0 op-pdp:0x0 max-pdp:0xf
+[    7.766483] Unable to find pd-revision property or incorrect array size
+[    7.773392] Setting usb_comm capable false
+[    7.773480] Setting voltage/current limit 0 mV 0 mA
+[    7.773619] polarity 0
+[    7.774039] Requesting mux state 0, usb-role 0, orientation 0
+[    7.774773] state change INVALID_STATE -> SRC_UNATTACHED [rev1 NONE_AMS]
+[    7.774918] CC1: 0 -> 0, CC2: 0 -> 5 [state SRC_UNATTACHED, polarity 0, connected]
+[    7.774945] state change SRC_UNATTACHED -> PORT_RESET [rev1 NONE_AMS]
+[    7.774961] 800f000.spmi:pmic@2:typec@1300: registered
+[    7.775015] Setting usb_comm capable false
+[    7.775115] Setting voltage/current limit 0 mV 0 mA
+[    7.775178] polarity 0
+[    7.775192] Requesting mux state 0, usb-role 0, orientation 0
+[    7.775342] cc:=0
+[    7.775407] pending state change PORT_RESET -> PORT_RESET_WAIT_OFF @ 100 ms [rev1 NONE_AMS]
+[    7.776809] VBUS on
+[    7.791355] VBUS off
+[    7.791377] VBUS VSAFE0V
+[    7.796141] CC1: 0 -> 0, CC2: 5 -> 0 [state PORT_RESET, polarity 0, disconnected]
+[    7.875910] state change PORT_RESET -> PORT_RESET_WAIT_OFF [delayed 100 ms]
+[    7.875948] state change PORT_RESET_WAIT_OFF -> SRC_UNATTACHED [rev1 NONE_AMS]
+[    7.875973] Start toggling
+[    7.900175] CC1: 0 -> 0, CC2: 0 -> 0 [state TOGGLING, polarity 0, disconnected]
+[    7.912001] VBUS off
+[    7.912024] VBUS VSAFE0V
+[    7.912050] CC1: 0 -> 0, CC2: 0 -> 0 [state TOGGLING, polarity 0, disconnected]
+[    8.287427] VBUS off
+[    8.287450] VBUS VSAFE0V
+[    8.287487] CC1: 0 -> 1, CC2: 0 -> 2 [state TOGGLING, polarity 0, connected]
+[    8.287514] state change TOGGLING -> SRC_ATTACH_WAIT [rev1 NONE_AMS]
+[    8.287615] pending state change SRC_ATTACH_WAIT -> SRC_ATTACHED @ 200 ms [rev1 NONE_AMS]
+[    8.487706] state change SRC_ATTACH_WAIT -> SRC_ATTACHED [delayed 200 ms]
+[    8.487728] polarity 1
+[    8.487729] vconn:=1
+[    8.487842] vbus:=1 charge=0
+[    8.738124] Requesting mux state 1, usb-role 1, orientation 2
+[    8.738276] pending state change SRC_ATTACHED -> SRC_UNATTACHED @ 480 ms [rev1 NONE_AMS]
+[    8.738287] VBUS on
+[    8.738288] state change SRC_ATTACHED -> SRC_STARTUP [rev1 NONE_AMS]
+[    8.738300] CC1: 1 -> 0, CC2: 2 -> 0 [state SRC_STARTUP, polarity 1, disconnected]
+[    8.738302] state change SRC_STARTUP -> SNK_UNATTACHED [rev1 NONE_AMS]
+[    8.738400] Start toggling
+[    8.738437] VBUS off
+[    8.738439] VBUS VSAFE0V
+[    8.753375] VBUS on
+[    8.760000] CC1: 0 -> 0, CC2: 0 -> 3 [state TOGGLING, polarity 0, connected]
+[    8.760021] state change TOGGLING -> SNK_ATTACH_WAIT [rev1 NONE_AMS]
+[    8.760033] pending state change SNK_ATTACH_WAIT -> SNK_DEBOUNCED @ 200 ms [rev1 NONE_AMS]
+[    8.960086] state change SNK_ATTACH_WAIT -> SNK_DEBOUNCED [delayed 200 ms]
+[    8.960104] state change SNK_DEBOUNCED -> SNK_ATTACHED [rev1 NONE_AMS]
+[    8.960114] polarity 1
+[    8.960121] Requesting mux state 1, usb-role 2, orientation 2
+[    8.960265] state change SNK_ATTACHED -> SNK_STARTUP [rev1 NONE_AMS]
+[    8.960275] state change SNK_STARTUP -> SNK_DISCOVERY [rev3 NONE_AMS]
+[    8.960283] Setting voltage/current limit 5000 mV 0 mA
+[    8.960296] vbus=0 charge:=1
+[    8.960304] state change SNK_DISCOVERY -> SNK_WAIT_CAPABILITIES [rev3 NONE_AMS]
+[    8.960324] pending state change SNK_WAIT_CAPABILITIES -> HARD_RESET_SEND @ 310 ms [rev3 NONE_AMS]
+[    9.041726] PD RX, header: 0x51a1 [1]
+[    9.041731]  PDO 0: type 0, 5000 mV, 3000 mA [RUDE]
+[    9.041734]  PDO 1: type 0, 9000 mV, 3000 mA []
+[    9.041736]  PDO 2: type 0, 12000 mV, 3000 mA []
+[    9.041737]  PDO 3: type 0, 15000 mV, 3000 mA []
+[    9.041754]  PDO 4: type 0, 20000 mV, 3250 mA []
+[    9.041910] state change SNK_WAIT_CAPABILITIES -> SNK_NEGOTIATE_CAPABILITIES [rev3 POWER_NEGOTIATION]
+[    9.041917] Setting usb_comm capable true
+[    9.041967] cc=0 cc1=0 cc2=3 vbus=0 vconn=sink polarity=1
+[    9.041969] Requesting PDO 0: 5000 mV, 3000 mA
+[    9.041972] PD TX, header: 0x1082
+[    9.043512] PD TX complete, status: 0
+[    9.043662] pending state change SNK_NEGOTIATE_CAPABILITIES -> HARD_RESET_SEND @ 60 ms [rev3 POWER_NEGOTIATION]
+[    9.046077] PD RX, header: 0x3a3 [1]
+[    9.046079] state change SNK_NEGOTIATE_CAPABILITIES -> SNK_TRANSITION_SINK [rev3 POWER_NEGOTIATION]
+[    9.076935] PD RX, header: 0x5a6 [1]
+[    9.076938] Setting voltage/current limit 5000 mV 3000 mA
+[    9.076944] state change SNK_TRANSITION_SINK -> SNK_READY [rev3 POWER_NEGOTIATION]
+[    9.076979] AMS POWER_NEGOTIATION finished
+[    9.076981] tcpm_vdm_discovery_work state [VDM_DISCOVERY_UNKNOWN]
+[    9.076984] AMS DISCOVER_IDENTITY start
+[    9.076986] Sink TX No Go
+[    9.094379] VBUS on
+[    9.094396] CC1: 0 -> 0, CC2: 3 -> 4 [state SNK_READY, polarity 1, connected]
+[    9.098898] PD RX, header: 0x7a9 [1]
+[    9.098901] state change SNK_READY -> DR_SWAP_ACCEPT [rev3 DATA_ROLE_SWAP]
+[    9.098903] PD TX, header: 0x283
+[    9.100364] PD TX complete, status: 0
+[    9.100547] state change DR_SWAP_ACCEPT -> DR_SWAP_CHANGE_DR [rev3 DATA_ROLE_SWAP]
+[    9.100560] Requesting mux state 1, usb-role 1, orientation 2
+[    9.100599] AMS DATA_ROLE_SWAP finished
+[    9.100600] state change DR_SWAP_CHANGE_DR -> SNK_READY [rev3 NONE_AMS]
+[    9.100603] tcpm_vdm_discovery_work state [VDM_DISCOVERY_UNKNOWN]
+[    9.100604] AMS DISCOVER_IDENTITY start
+[    9.100605] Sink TX No Go
+[    9.119530] VBUS on
+[    9.119554] CC1: 0 -> 0, CC2: 4 -> 5 [state SNK_READY, polarity 1, connected]
+[    9.200625] tcpm_vdm_discovery_work state [VDM_DISCOVERY_UNKNOWN]
+[    9.200639] AMS DISCOVER_IDENTITY start
+[    9.200642] PD TX, header: 0x14af
+[    9.202523] PD TX complete, status: 0
+[    9.205201] PD RX, header: 0x498f [1]
+[    9.205205] Rx VDM cmd 0xff00a041 type 1 cmd 1 len 4
+[    9.205207] AMS DISCOVER_IDENTITY finished
+[    9.205209] vdm discovery state changed: VDM_DISCOVERY_UNKNOWN -> VDM_DISCOVERY_PARTNER_IDENT
+[    9.205236] Identity: 17ef:a31e.0000
+[    9.205239] AMS DISCOVER_SVIDS start
+[    9.205241] PD TX, header: 0x16af
+[    9.207235] PD TX complete, status: 0
+[    9.210016] PD RX, header: 0x3b8f [1]
+[    9.210023] Rx VDM cmd 0xff00a042 type 1 cmd 2 len 3
+[    9.210026] AMS DISCOVER_SVIDS finished
+[    9.210027] SVID 1: 0x8087
+[    9.210028] SVID 2: 0xff01
+[    9.210029] SVID 3: 0x17ef
+[    9.210030] vdm discovery state changed: VDM_DISCOVERY_PARTNER_IDENT -> VDM_DISCOVERY_PARTNER_SVIDS
+[    9.210033] AMS DISCOVER_MODES start
+[    9.210035] PD TX, header: 0x18af
+[    9.211663] PD TX complete, status: 0
+[    9.214440] PD RX, header: 0x2d8f [1]
+[    9.214441] Rx VDM cmd 0x8087a043 type 1 cmd 3 len 2
+[    9.214448] AMS DISCOVER_MODES finished
+[    9.214449]  Alternate mode 0: SVID 0x8087, VDO 1: 0x00000001
+[    9.214451] vdm discovery state changed: VDM_DISCOVERY_PARTNER_SVIDS -> VDM_DISCOVERY_PARTNER_MODES
+[    9.214454] AMS DISCOVER_MODES start
+[    9.214455] PD TX, header: 0x1aaf
+[    9.216178] PD TX complete, status: 0
+[    9.220414] PD RX, header: 0x2f8f [1]
+[    9.220415] Rx VDM cmd 0xff01a043 type 1 cmd 3 len 2
+[    9.220417] AMS DISCOVER_MODES finished
+[    9.220418]  Alternate mode 1: SVID 0xff01, VDO 1: 0x000c0046
+[    9.220420] AMS DISCOVER_MODES start
+[    9.220421] PD TX, header: 0x1caf
+[    9.222153] PD TX complete, status: 0
+[    9.225231] PD RX, header: 0x218f [1]
+[    9.225233] Rx VDM cmd 0x17efa043 type 1 cmd 3 len 2
+[    9.225235] AMS DISCOVER_MODES finished
+[    9.225236]  Alternate mode 2: SVID 0x17ef, VDO 1: 0x00000001
+[    9.225340] vdm discovery state changed: VDM_DISCOVERY_PARTNER_MODES -> VDM_DISCOVERY_COMPLETE
+[  425.744177] VBUS off
+[  425.744182] state change SNK_READY -> SNK_UNATTACHED [rev3 NONE_AMS]
+[  425.744184] VBUS VSAFE0V
+[  425.744194] CC1: 0 -> 0, CC2: 5 -> 0 [state SNK_UNATTACHED, polarity 1, disconnected]
+[  425.744199] vdm discovery state changed: VDM_DISCOVERY_COMPLETE -> VDM_DISCOVERY_UNKNOWN
+[  425.744986] Start toggling
+[  425.762249] VBUS off
+[  425.762253] VBUS VSAFE0V
+[  425.768910] CC1: 0 -> 0, CC2: 0 -> 0 [state TOGGLING, polarity 0, disconnected]
+[  439.646273] VBUS off
+[  439.646276] VBUS VSAFE0V
+[  439.646286] CC1: 0 -> 0, CC2: 0 -> 0 [state TOGGLING, polarity 0, disconnected]
+[  439.753497] VBUS off
+[  439.753499] VBUS VSAFE0V
+[  439.753508] CC1: 0 -> 0, CC2: 0 -> 0 [state TOGGLING, polarity 0, disconnected]
+[  439.754272] VBUS on
+[  439.754290] CC1: 0 -> 0, CC2: 0 -> 3 [state TOGGLING, polarity 0, connected]
+[  439.754292] state change TOGGLING -> SNK_ATTACH_WAIT [rev3 NONE_AMS]
+[  439.754295] pending state change SNK_ATTACH_WAIT -> SNK_DEBOUNCED @ 200 ms [rev3 NONE_AMS]
+[  439.894232] VBUS on
+[  439.894252] CC1: 0 -> 0, CC2: 3 -> 3 [state SNK_ATTACH_WAIT, polarity 0, connected]
+[  439.954559] state change SNK_ATTACH_WAIT -> SNK_DEBOUNCED [delayed 200 ms]
+[  439.954563] state change SNK_DEBOUNCED -> SNK_ATTACHED [rev3 NONE_AMS]
+[  439.954565] polarity 1
+[  439.954567] Requesting mux state 1, usb-role 2, orientation 2
+[  439.954659] state change SNK_ATTACHED -> SNK_STARTUP [rev3 NONE_AMS]
+[  439.954669] state change SNK_STARTUP -> SNK_DISCOVERY [rev3 NONE_AMS]
+[  439.954671] Setting voltage/current limit 5000 mV 0 mA
+[  439.954674] vbus=0 charge:=1
+[  439.954676] state change SNK_DISCOVERY -> SNK_WAIT_CAPABILITIES [rev3 NONE_AMS]
+[  439.954688] pending state change SNK_WAIT_CAPABILITIES -> HARD_RESET_SEND @ 310 ms [rev3 NONE_AMS]
+[  440.046376] PD RX, header: 0x11a1 [1]
+[  440.046381]  PDO 0: type 0, 5000 mV, 3000 mA [RUDE]
+[  440.046581] state change SNK_WAIT_CAPABILITIES -> SNK_NEGOTIATE_CAPABILITIES [rev3 POWER_NEGOTIATION]
+[  440.046586] Setting usb_comm capable true
+[  440.046607] cc=0 cc1=0 cc2=3 vbus=0 vconn=sink polarity=1
+[  440.046609] Requesting PDO 0: 5000 mV, 3000 mA
+[  440.046611] PD TX, header: 0x1082
+[  440.047997] PD TX complete, status: 0
+[  440.048026] pending state change SNK_NEGOTIATE_CAPABILITIES -> HARD_RESET_SEND @ 60 ms [rev3 POWER_NEGOTIATION]
+[  440.050354] PD RX, header: 0x3a3 [1]
+[  440.050362] state change SNK_NEGOTIATE_CAPABILITIES -> SNK_TRANSITION_SINK [rev3 POWER_NEGOTIATION]
+[  440.081985] PD RX, header: 0x5a6 [1]
+[  440.082000] Setting voltage/current limit 5000 mV 3000 mA
+[  440.082058] state change SNK_TRANSITION_SINK -> SNK_READY [rev3 POWER_NEGOTIATION]
+[  440.082359] AMS POWER_NEGOTIATION finished
+[  440.082366] tcpm_vdm_discovery_work state [VDM_DISCOVERY_UNKNOWN]
+[  440.082369] AMS DISCOVER_IDENTITY start
+[  440.082371] Sink TX No Go
+[  440.098989] VBUS on
+[  440.099021] CC1: 0 -> 0, CC2: 3 -> 4 [state SNK_READY, polarity 1, connected]
+[  440.103803] PD RX, header: 0x7a9 [1]
+[  440.103811] state change SNK_READY -> DR_SWAP_ACCEPT [rev3 DATA_ROLE_SWAP]
+[  440.103815] PD TX, header: 0x283
+[  440.105102] PD TX complete, status: 0
+[  440.105292] state change DR_SWAP_ACCEPT -> DR_SWAP_CHANGE_DR [rev3 DATA_ROLE_SWAP]
+[  440.105295] Requesting mux state 1, usb-role 1, orientation 2
+[  440.105809] AMS DATA_ROLE_SWAP finished
+[  440.105811] state change DR_SWAP_CHANGE_DR -> SNK_READY [rev3 NONE_AMS]
+[  440.105821] tcpm_vdm_discovery_work state [VDM_DISCOVERY_UNKNOWN]
+[  440.105825] AMS DISCOVER_IDENTITY start
+[  440.105826] Sink TX No Go
+[  440.123906] VBUS on
+[  440.123968] CC1: 0 -> 0, CC2: 4 -> 5 [state SNK_READY, polarity 1, connected]
+[  440.205845] tcpm_vdm_discovery_work state [VDM_DISCOVERY_UNKNOWN]
+[  440.205859] AMS DISCOVER_IDENTITY start
+[  440.205863] PD TX, header: 0x14af
+[  440.207496] PD TX complete, status: 0
+[  440.210251] PD RX, header: 0x498f [1]
+[  440.210267] Rx VDM cmd 0xff00a041 type 1 cmd 1 len 4
+[  440.210289] AMS DISCOVER_IDENTITY finished
+[  440.210290] vdm discovery state changed: VDM_DISCOVERY_UNKNOWN -> VDM_DISCOVERY_PARTNER_IDENT
+[  440.210457] Identity: 17ef:a31e.0000
+[  440.210462] AMS DISCOVER_SVIDS start
+[  440.210465] PD TX, header: 0x16af
+[  440.211844] PD TX complete, status: 0
+[  440.214596] PD RX, header: 0x3b8f [1]
+[  440.214600] Rx VDM cmd 0xff00a042 type 1 cmd 2 len 3
+[  440.214606] AMS DISCOVER_SVIDS finished
+[  440.214608] SVID 1: 0x8087
+[  440.214609] SVID 2: 0xff01
+[  440.214609] SVID 3: 0x17ef
+[  440.214611] vdm discovery state changed: VDM_DISCOVERY_PARTNER_IDENT -> VDM_DISCOVERY_PARTNER_SVIDS
+[  440.214614] AMS DISCOVER_MODES start
+[  440.214640] PD TX, header: 0x18af
+[  440.216102] PD TX complete, status: 0
+[  440.218725] PD RX, header: 0x2d8f [1]
+[  440.218732] Rx VDM cmd 0x8087a043 type 1 cmd 3 len 2
+[  440.218744] AMS DISCOVER_MODES finished
+[  440.218746]  Alternate mode 0: SVID 0x8087, VDO 1: 0x00000001
+[  440.218748] vdm discovery state changed: VDM_DISCOVERY_PARTNER_SVIDS -> VDM_DISCOVERY_PARTNER_MODES
+[  440.218753] AMS DISCOVER_MODES start
+[  440.218755] PD TX, header: 0x1aaf
+[  440.220186] PD TX complete, status: 0
+[  440.222694] PD RX, header: 0x2f8f [1]
+[  440.222706] Rx VDM cmd 0xff01a043 type 1 cmd 3 len 2
+[  440.222718] AMS DISCOVER_MODES finished
+[  440.222720]  Alternate mode 1: SVID 0xff01, VDO 1: 0x000c0046
+[  440.222738] AMS DISCOVER_MODES start
+[  440.222740] PD TX, header: 0x1caf
+[  440.224161] PD TX complete, status: 0
+[  440.226776] PD RX, header: 0x218f [1]
+[  440.226785] Rx VDM cmd 0x17efa043 type 1 cmd 3 len 2
+[  440.226791] AMS DISCOVER_MODES finished
+[  440.226793]  Alternate mode 2: SVID 0x17ef, VDO 1: 0x00000001
+[  440.227471] vdm discovery state changed: VDM_DISCOVERY_PARTNER_MODES -> VDM_DISCOVERY_COMPLETE
+[  442.116897] VBUS on
+[  442.116922] CC1: 0 -> 0, CC2: 5 -> 4 [state SNK_READY, polarity 1, connected]
+[  442.121522] PD RX, header: 0x5381 [1]
+[  442.121539]  PDO 0: type 0, 5000 mV, 3000 mA [RUDE]
+[  442.121541]  PDO 1: type 0, 9000 mV, 3000 mA []
+[  442.121543]  PDO 2: type 0, 12000 mV, 3000 mA []
+[  442.121544]  PDO 3: type 0, 15000 mV, 3000 mA []
+[  442.121545]  PDO 4: type 0, 20000 mV, 3250 mA []
+[  442.121793] state change SNK_READY -> SNK_NEGOTIATE_CAPABILITIES [rev3 POWER_NEGOTIATION]
+[  442.121816] Setting usb_comm capable true
+[  442.121845] cc=0 cc1=0 cc2=4 vbus=0 vconn=sink polarity=1
+[  442.121847] Requesting PDO 0: 5000 mV, 3000 mA
+[  442.121849] PD TX, header: 0x1ea2
+[  442.123451] PD TX complete, status: 0
+[  442.123604] pending state change SNK_NEGOTIATE_CAPABILITIES -> HARD_RESET_SEND @ 60 ms [rev3 POWER_NEGOTIATION]
+[  442.125816] PD RX, header: 0x583 [1]
+[  442.125831] state change SNK_NEGOTIATE_CAPABILITIES -> SNK_TRANSITION_SINK [rev3 POWER_NEGOTIATION]
+[  442.157015] PD RX, header: 0x786 [1]
+[  442.157019] Setting voltage/current limit 5000 mV 3000 mA
+[  442.157024] state change SNK_TRANSITION_SINK -> SNK_READY [rev3 POWER_NEGOTIATION]
+[  442.157029] AMS POWER_NEGOTIATION finished
+[  442.157030] tcpm_vdm_discovery_work state [VDM_DISCOVERY_COMPLETE]
+[  442.175208] VBUS on
+[  442.175238] CC1: 0 -> 0, CC2: 4 -> 5 [state SNK_READY, polarity 1, connected]

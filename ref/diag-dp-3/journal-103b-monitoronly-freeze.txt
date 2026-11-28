@@ -1,0 +1,597 @@
+[ 1025.059298] mata sshd-session[14329]: Received disconnect from 192.168.99.219 port 40510:11: disconnected by user
+[ 1025.060465] mata sshd-session[14329]: Disconnected from user root 192.168.99.219 port 40510
+[ 1025.067145] mata sshd-session[14325]: pam_unix(sshd:session): session closed for user root
+[ 1025.081821] mata systemd[1]: session-143.scope: Deactivated successfully.
+[ 1025.089847] mata systemd-logind[765]: Session 143 logged out. Waiting for processes to exit.
+[ 1025.091259] mata systemd-logind[765]: Removed session 143.
+[ 1033.552052] mata kernel: usb 1-1: USB disconnect, device number 2
+[ 1033.553438] mata kernel: usb 1-1.4: USB disconnect, device number 3
+[ 1033.554338] mata kernel: usb 1-1.4.2: USB disconnect, device number 4
+[ 1033.555248] mata kernel: usb 1-1.4.2.1: USB disconnect, device number 6
+[ 1033.663092] mata kernel: xhci-hcd xhci-hcd.2.auto: remove, state 4
+[ 1033.663585] mata kernel: usb usb2: USB disconnect, device number 1
+[ 1033.663768] mata kernel: xhci-hcd xhci-hcd.2.auto: USB bus 2 deregistered
+[ 1033.664084] mata kernel: xhci-hcd xhci-hcd.2.auto: remove, state 1
+[ 1033.664362] mata kernel: usb usb1: USB disconnect, device number 1
+[ 1033.808163] mata kernel: usb 1-1.4.2.3: USB disconnect, device number 8
+[ 1033.840041] mata kernel: usb 1-1.4.2.5: USB disconnect, device number 9
+[ 1033.904297] mata kernel: usb 1-1.4.5: USB disconnect, device number 5
+[ 1033.936080] mata kernel: usb 1-1.4.6: USB disconnect, device number 7
+[ 1034.036037] mata kernel: xhci-hcd xhci-hcd.2.auto: USB bus 1 deregistered
+[ 1035.447220] mata sshd-session[14476]: Accepted publickey for root from 192.168.99.219 port 60168 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1035.483440] mata systemd-logind[765]: New session '144' of user 'root' with class 'user' and type 'tty'.
+[ 1035.521426] mata systemd[1]: Started session-144.scope - Session 144 of User root.
+[ 1035.526280] mata sshd-session[14476]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1035.755064] mata kernel: xhci-hcd xhci-hcd.2.auto: xHCI Host Controller
+[ 1035.756229] mata kernel: xhci-hcd xhci-hcd.2.auto: new USB bus registered, assigned bus number 1
+[ 1035.757334] mata kernel: xhci-hcd xhci-hcd.2.auto: hcc params 0x0230fe65 hci version 0x110 quirks 0x0000808002000010
+[ 1035.759229] mata kernel: xhci-hcd xhci-hcd.2.auto: irq 123, io mem 0x0a800000
+[ 1035.758199] mata sshd-session[14488]: Received disconnect from 192.168.99.219 port 60168:11: disconnected by user
+[ 1035.762654] mata kernel: xhci-hcd xhci-hcd.2.auto: xHCI Host Controller
+[ 1035.759167] mata sshd-session[14488]: Disconnected from user root 192.168.99.219 port 60168
+[ 1035.763720] mata kernel: xhci-hcd xhci-hcd.2.auto: new USB bus registered, assigned bus number 2
+[ 1035.764929] mata kernel: xhci-hcd xhci-hcd.2.auto: Host supports USB 3.0 SuperSpeed
+[ 1035.763770] mata sshd-session[14476]: pam_unix(sshd:session): session closed for user root
+[ 1035.766423] mata kernel: hub 1-0:1.0: USB hub found
+[ 1035.767732] mata kernel: hub 1-0:1.0: 1 port detected
+[ 1035.768739] mata kernel: usb usb2: We don't know the algorithms for LPM for this host, disabling LPM.
+[ 1035.769818] mata kernel: hub 2-0:1.0: USB hub found
+[ 1035.771200] mata kernel: hub 2-0:1.0: 1 port detected
+[ 1035.775418] mata systemd[1]: session-144.scope: Deactivated successfully.
+[ 1035.779413] mata systemd-logind[765]: Session 144 logged out. Waiting for processes to exit.
+[ 1035.781781] mata systemd-logind[765]: Removed session 144.
+[ 1035.840117] mata kernel: typec_displayport port0-partner.2: DEBUG: status 0x0000001a conf 0x00000000
+[ 1035.841823] mata kernel: typec_displayport port0-partner.2: DEBUG: configure 0x00000406
+[ 1036.024363] mata kernel: typec_displayport port0-partner.2: DEBUG: status 0x0000009a conf 0x00000406
+[ 1036.914839] mata gnome-shell[1254]: Cursor update failed: drmModeAtomicCommit: No XENIX semaphores available
+[ 1036.916993] mata kernel: [drm:_dpu_rm_check_lm_and_get_connected_blks] [dpu error]LM_2, invalid DSPP_-1
+[ 1036.917117] mata kernel: [drm:_dpu_rm_check_lm_and_get_connected_blks] [dpu error]LM_5, invalid DSPP_-1
+[ 1036.917209] mata kernel: [drm:_dpu_rm_check_lm_and_get_connected_blks] [dpu error]LM_2, invalid DSPP_-1
+[ 1036.917274] mata kernel: [drm:_dpu_rm_check_lm_and_get_connected_blks] [dpu error]LM_5, invalid DSPP_-1
+[ 1036.917332] mata kernel: [drm:_dpu_rm_make_reservation] [dpu error]unable to find appropriate mixers
+[ 1036.917402] mata kernel: [drm:dpu_rm_reserve] [dpu error]failed to reserve hw resources: -119
+[ 1036.928055] mata kernel: usb 1-1: new high-speed USB device number 2 using xhci-hcd
+[ 1037.100085] mata kernel: hub 1-1:1.0: USB hub found
+[ 1037.101553] mata kernel: hub 1-1:1.0: 6 ports detected
+[ 1037.716082] mata kernel: usb 1-1.4: new high-speed USB device number 3 using xhci-hcd
+[ 1037.868053] mata kernel: hub 1-1.4:1.0: USB hub found
+[ 1037.872078] mata kernel: hub 1-1.4:1.0: 6 ports detected
+[ 1038.268178] mata kernel: usb 1-1.4.2: new high-speed USB device number 4 using xhci-hcd
+[ 1038.448201] mata kernel: hub 1-1.4.2:1.0: USB hub found
+[ 1038.449390] mata kernel: hub 1-1.4.2:1.0: 5 ports detected
+[ 1038.612513] mata kernel: usb 1-1.4.5: new full-speed USB device number 5 using xhci-hcd
+[ 1038.724235] mata kernel: usb 1-1.4.5: not running at top speed; connect to a high speed hub
+[ 1038.768186] mata kernel: hid-generic 0003:03F0:06B6.0019: device has no listeners, quitting
+[ 1038.864494] mata kernel: usb 1-1.4.2.1: new low-speed USB device number 6 using xhci-hcd
+[ 1039.056320] mata kernel: input: LiteOn Lenovo Traditional USB Keyboard as /devices/platform/soc@0/a8f8800.usb/a800000.usb/xhci-hcd.2.auto/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.1/1-1.4.2.1:1.0/0003:17EF:6099.001A/input/input21
+[ 1039.076318] mata kernel: usb 1-1.4.6: new high-speed USB device number 7 using xhci-hcd
+[ 1039.136483] mata kernel: hid-generic 0003:17EF:6099.001A: input: USB HID v1.11 Keyboard [LiteOn Lenovo Traditional USB Keyboard] on usb-xhci-hcd.2.auto-1.4.2.1/input0
+[ 1039.140117] mata kernel: input: LiteOn Lenovo Traditional USB Keyboard System Control as /devices/platform/soc@0/a8f8800.usb/a800000.usb/xhci-hcd.2.auto/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.1/1-1.4.2.1:1.1/0003:17EF:6099.001B/input/input22
+[ 1039.196271] mata kernel: input: LiteOn Lenovo Traditional USB Keyboard Consumer Control as /devices/platform/soc@0/a8f8800.usb/a800000.usb/xhci-hcd.2.auto/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.1/1-1.4.2.1:1.1/0003:17EF:6099.001B/input/input23
+[ 1039.196446] mata kernel: hid-generic 0003:17EF:6099.001B: input: USB HID v1.11 Device [LiteOn Lenovo Traditional USB Keyboard] on usb-xhci-hcd.2.auto-1.4.2.1/input1
+[ 1039.280115] mata kernel: hid-generic 0003:05E3:0155.001C: device has no listeners, quitting
+[ 1039.320123] mata kernel: usb 1-1.4.2.3: new low-speed USB device number 8 using xhci-hcd
+[ 1039.330557] mata systemd-logind[765]: Watching system buttons on /dev/input/event3 (LiteOn Lenovo Traditional USB Keyboard)
+[ 1039.338474] mata systemd-logind[765]: Watching system buttons on /dev/input/event4 (LiteOn Lenovo Traditional USB Keyboard System Control)
+[ 1039.504299] mata kernel: input: PixA琀 USB Optical Mouse as /devices/platform/soc@0/a8f8800.usb/a800000.usb/xhci-hcd.2.auto/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.3/1-1.4.2.3:1.0/0003:093A:2510.001D/input/input24
+[ 1039.504732] mata kernel: hid-generic 0003:093A:2510.001D: input: USB HID v1.11 Mouse [PixA琀 USB Optical Mouse] on usb-xhci-hcd.2.auto-1.4.2.3/input0
+[ 1039.536101] mata kernel: usb 1-1.4.1: new high-speed USB device number 9 using xhci-hcd
+[ 1039.764274] mata kernel: usb 1-1.4.2.5: new high-speed USB device number 10 using xhci-hcd
+[ 1039.980757] mata kernel: hid-generic 0003:05E3:0155.001E: device has no listeners, quitting
+[ 1041.360089] mata kernel: usb 1-1.4.2.4: new high-speed USB device number 11 using xhci-hcd
+[ 1041.644182] mata kernel: r8152-cfgselector 1-1.4.2.4: reset high-speed USB device number 11 using xhci-hcd
+[ 1041.808051] mata kernel: r8152 1-1.4.2.4:1.0 (unnamed net_device) (uninitialized): Invalid ether addr xx:xx:xx:xx:xx:xx
+[ 1041.809198] mata kernel: r8152 1-1.4.2.4:1.0 (unnamed net_device) (uninitialized): Random ether addr xx:xx:xx:xx:xx:xx
+[ 1041.812061] mata kernel: r8152 1-1.4.2.4:1.0: Direct firmware load for rtl_nic/rtl8153c-1.fw failed with error -2
+[ 1041.812953] mata kernel: r8152 1-1.4.2.4:1.0: unable to load firmware patch rtl_nic/rtl8153c-1.fw (-2)
+[ 1041.849112] mata NetworkManager[1099]: <info>  [1793334906.6042] manager: (eth0): new Ethernet device (/org/freedesktop/NetworkManager/Devices/7)
+[ 1041.919197] mata NetworkManager[1099]: <info>  [1793334906.6744] device (eth0): interface index 4 renamed iface from 'eth0' to 'enu1u4u2u4'
+[ 1041.920103] mata kernel: r8152 1-1.4.2.4:1.0 enu1u4u2u4: renamed from eth0
+[ 1041.939624] mata NetworkManager[1099]: <info>  [1793334906.6947] device (enu1u4u2u4): state change: unmanaged -> unavailable (reason 'managed', managed-type: 'external')
+[ 1041.960820] mata NetworkManager[1099]: <info>  [1793334906.7160] settings: (enu1u4u2u4): created default wired connection 'Wired connection 1'
+[ 1041.962461] mata ModemManager[811]: <wrn> [plugin-manager] task 4: port context already scheduled
+[ 1045.948278] mata ModemManager[811]: <msg> [base-manager] couldn't check support for device '/sys/devices/platform/soc@0/a8f8800.usb/a800000.usb/xhci-hcd.2.auto/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.4': not supported by any plugin
+[ 1046.122604] mata sshd-session[14618]: Accepted publickey for root from 192.168.99.219 port 55870 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1046.151856] mata systemd-logind[765]: New session '145' of user 'root' with class 'user' and type 'tty'.
+[ 1046.185526] mata systemd[1]: Started session-145.scope - Session 145 of User root.
+[ 1046.190308] mata sshd-session[14618]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1046.459579] mata sshd-session[14621]: Received disconnect from 192.168.99.219 port 55870:11: disconnected by user
+[ 1046.460109] mata sshd-session[14621]: Disconnected from user root 192.168.99.219 port 55870
+[ 1046.466048] mata sshd-session[14618]: pam_unix(sshd:session): session closed for user root
+[ 1046.476974] mata systemd[1]: session-145.scope: Deactivated successfully.
+[ 1046.481851] mata systemd-logind[765]: Session 145 logged out. Waiting for processes to exit.
+[ 1046.485526] mata systemd-logind[765]: Removed session 145.
+[ 1048.308916] mata systemd[1165]: Started app-gnome-gnome\x2ddisplay\x2dpanel-14674.scope - Application launched by gnome-shell.
+[ 1049.281396] mata gnome-control-center[14674]: The resource style-dark.css is deprecated and shouldn't be used anymore. Use style.css with media queries instead.
+[ 1049.281754] mata gnome-control-center[14674]: The resource style-hc.css is deprecated and shouldn't be used anymore. Use style.css with media queries instead.
+[ 1056.845705] mata sshd-session[14785]: Accepted publickey for root from 192.168.99.219 port 35030 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1056.875148] mata systemd-logind[765]: New session '146' of user 'root' with class 'user' and type 'tty'.
+[ 1056.901329] mata systemd[1]: Started session-146.scope - Session 146 of User root.
+[ 1056.906539] mata sshd-session[14785]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1057.134858] mata sshd-session[14789]: Received disconnect from 192.168.99.219 port 35030:11: disconnected by user
+[ 1057.135655] mata sshd-session[14789]: Disconnected from user root 192.168.99.219 port 35030
+[ 1057.142470] mata sshd-session[14785]: pam_unix(sshd:session): session closed for user root
+[ 1057.156526] mata systemd[1]: session-146.scope: Deactivated successfully.
+[ 1057.165265] mata systemd-logind[765]: Session 146 logged out. Waiting for processes to exit.
+[ 1057.168150] mata systemd-logind[765]: Removed session 146.
+[ 1058.851773] mata gnome-shell[1254]: meta_monitor_manager_get_logical_monitor_from_number: assertion '(unsigned int) number < g_list_length (manager->logical_monitors)' failed
+[ 1058.851802] mata gnome-shell[1254]: meta_workspace_get_work_area_for_monitor: assertion 'logical_monitor != NULL' failed
+[ 1058.851818] mata gnome-shell[1254]: meta_monitor_manager_get_logical_monitor_from_number: assertion '(unsigned int) number < g_list_length (manager->logical_monitors)' failed
+[ 1058.851834] mata gnome-shell[1254]: meta_workspace_get_work_area_for_monitor: assertion 'logical_monitor != NULL' failed
+[ 1058.940257] mata xdg-desktop-portal-gnome[1949]: Monitor 'Built-in display' has no configuration which is-current!
+[ 1059.056131] mata kernel: [drm:_dpu_rm_check_lm_and_get_connected_blks] [dpu error]LM_2, invalid DSPP_-1
+[ 1059.056477] mata kernel: [drm:_dpu_rm_check_lm_and_get_connected_blks] [dpu error]LM_5, invalid DSPP_-1
+[ 1067.365911] mata sshd-session[15040]: Accepted publickey for root from 192.168.99.219 port 58228 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1067.396815] mata systemd-logind[765]: New session '147' of user 'root' with class 'user' and type 'tty'.
+[ 1067.425770] mata systemd[1]: Started session-147.scope - Session 147 of User root.
+[ 1067.430108] mata sshd-session[15040]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1067.678901] mata sshd-session[15045]: Received disconnect from 192.168.99.219 port 58228:11: disconnected by user
+[ 1067.679911] mata sshd-session[15045]: Disconnected from user root 192.168.99.219 port 58228
+[ 1067.685068] mata sshd-session[15040]: pam_unix(sshd:session): session closed for user root
+[ 1067.693185] mata systemd[1]: session-147.scope: Deactivated successfully.
+[ 1067.697205] mata systemd-logind[765]: Session 147 logged out. Waiting for processes to exit.
+[ 1067.698894] mata systemd-logind[765]: Removed session 147.
+[ 1074.028233] mata sshd-session[15134]: Accepted publickey for root from 192.168.99.219 port 55468 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1074.061434] mata systemd-logind[765]: New session '148' of user 'root' with class 'user' and type 'tty'.
+[ 1074.089090] mata systemd[1]: Started session-148.scope - Session 148 of User root.
+[ 1074.093002] mata sshd-session[15134]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1074.338487] mata sshd-session[15137]: Received disconnect from 192.168.99.219 port 55468:11: disconnected by user
+[ 1074.339620] mata sshd-session[15137]: Disconnected from user root 192.168.99.219 port 55468
+[ 1074.344889] mata sshd-session[15134]: pam_unix(sshd:session): session closed for user root
+[ 1074.359572] mata systemd[1]: session-148.scope: Deactivated successfully.
+[ 1074.366434] mata systemd-logind[765]: Session 148 logged out. Waiting for processes to exit.
+[ 1074.367881] mata systemd-logind[765]: Removed session 148.
+[ 1077.912715] mata sshd-session[15212]: Accepted publickey for root from 192.168.99.219 port 55484 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1077.949585] mata systemd-logind[765]: New session '149' of user 'root' with class 'user' and type 'tty'.
+[ 1077.968911] mata systemd[1]: Started session-149.scope - Session 149 of User root.
+[ 1077.972992] mata sshd-session[15212]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1078.178081] mata sshd-session[15215]: Received disconnect from 192.168.99.219 port 55484:11: disconnected by user
+[ 1078.179295] mata sshd-session[15215]: Disconnected from user root 192.168.99.219 port 55484
+[ 1078.185149] mata sshd-session[15212]: pam_unix(sshd:session): session closed for user root
+[ 1078.195876] mata systemd[1]: session-149.scope: Deactivated successfully.
+[ 1078.199177] mata systemd-logind[765]: Session 149 logged out. Waiting for processes to exit.
+[ 1078.203914] mata systemd-logind[765]: Removed session 149.
+[ 1079.070724] mata gnome-shell[1254]: Can't update stage views actor unnamed [ClutterActor] is on because it needs an allocation.
+[ 1079.071135] mata gnome-shell[1254]: Can't update stage views actor unnamed [ClutterActor] is on because it needs an allocation.
+[ 1079.071410] mata gnome-shell[1254]: Can't update stage views actor unnamed [ClutterActor] is on because it needs an allocation.
+[ 1079.071605] mata gnome-shell[1254]: Can't update stage views actor unnamed [ClutterActor] is on because it needs an allocation.
+[ 1079.240448] mata kernel: [drm:_dpu_rm_dsc_alloc_fixed] [dpu error]DSC allocation failed num_dsc=0 required=2
+[ 1079.240581] mata kernel: [drm:dpu_rm_reserve] [dpu error]failed to reserve hw resources: -119
+[ 1079.262425] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: No XENIX semaphores available
+[ 1079.262747] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: No XENIX semaphores available
+[ 1079.262914] mata gnome-shell[1254]: Failed to post KMS update: drmModeAtomicCommit: No XENIX semaphores available
+[ 1079.291666] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1079.308261] mata kernel: adreno_fault_handler: 56 callbacks suppressed
+[ 1079.308778] mata kernel: *** gpu fault: iova=0000000005f9f700 flags=0 (0,0,0,0)
+[ 1079.308859] mata kernel: *** gpu fault: iova=00000000060bac40 flags=0 (0,0,0,0)
+[ 1079.308925] mata kernel: *** gpu fault: iova=0000000005fa6b80 flags=0 (0,0,0,0)
+[ 1079.308979] mata kernel: *** gpu fault: iova=0000000005ff3980 flags=0 (0,0,0,0)
+[ 1079.309035] mata kernel: *** gpu fault: iova=000000000605ca40 flags=0 (0,0,0,0)
+[ 1079.309105] mata kernel: *** gpu fault: iova=00000000060dfe80 flags=0 (0,0,0,0)
+[ 1079.309165] mata kernel: a5xx_cp_err_irq: 3925 callbacks suppressed
+[ 1079.309225] mata kernel: msm_dpu c901000.display-controller: CP | opcode error | possible opcode=0x00000000
+[ 1079.312157] mata kernel: msm_dpu c901000.display-controller: [drm:a5xx_irq] *ERROR* gpu fault ring 0 fence 6e9e status 800001C1 rb 0258/0258 ib1 0000000008995000/0e79 ib2 000000000EA6D000/0000
+[ 1079.344329] mata kernel: msm_dpu c901000.display-controller: [drm:recover_worker] *ERROR* 05040001: hangcheck recover!
+[ 1079.345424] mata kernel: msm_dpu c901000.display-controller: [drm:recover_worker] *ERROR* 05040001: offending task: gnome-shell (/usr/bin/gnome-shell --mode=user)
+[ 1079.360354] mata kernel: revision: 540 (05040001)
+[ 1079.360660] mata kernel: rb 0: fence:    28317/28319
+[ 1079.360740] mata kernel: rptr:     600
+[ 1079.360798] mata kernel: rb wptr:  600
+[ 1079.360894] mata kernel: CP_SCRATCH_REG0: 0
+[ 1079.360981] mata kernel: CP_SCRATCH_REG1: 0
+[ 1079.361048] mata kernel: CP_SCRATCH_REG2: 28316
+[ 1079.361101] mata kernel: CP_SCRATCH_REG3: 0
+[ 1079.361160] mata kernel: CP_SCRATCH_REG4: 0
+[ 1079.361215] mata kernel: CP_SCRATCH_REG5: 0
+[ 1079.361300] mata kernel: CP_SCRATCH_REG6: 0
+[ 1079.361373] mata kernel: CP_SCRATCH_REG7: 0
+[ 1079.375605] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1079.425801] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1079.482765] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1083.964341] mata kernel: arm_smmu_context_fault: 320457 callbacks suppressed
+[ 1088.366352] mata sshd-session[15333]: Accepted publickey for root from 192.168.99.219 port 43198 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1088.398254] mata systemd-logind[765]: New session '150' of user 'root' with class 'user' and type 'tty'.
+[ 1088.425164] mata systemd[1]: Started session-150.scope - Session 150 of User root.
+[ 1088.429167] mata sshd-session[15333]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1088.681005] mata sshd-session[15345]: Received disconnect from 192.168.99.219 port 43198:11: disconnected by user
+[ 1088.682100] mata sshd-session[15345]: Disconnected from user root 192.168.99.219 port 43198
+[ 1088.686744] mata sshd-session[15333]: pam_unix(sshd:session): session closed for user root
+[ 1088.695298] mata systemd[1]: session-150.scope: Deactivated successfully.
+[ 1088.702211] mata systemd-logind[765]: Session 150 logged out. Waiting for processes to exit.
+[ 1088.704906] mata systemd-logind[765]: Removed session 150.
+[ 1088.968144] mata kernel: arm_smmu_context_fault: 314888 callbacks suppressed
+[ 1093.972283] mata kernel: arm_smmu_context_fault: 314204 callbacks suppressed
+[ 1095.034768] mata sshd-session[15435]: Accepted publickey for root from 192.168.99.219 port 49254 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1095.058271] mata systemd-logind[765]: New session '151' of user 'root' with class 'user' and type 'tty'.
+[ 1095.093153] mata systemd[1]: Started session-151.scope - Session 151 of User root.
+[ 1095.096934] mata sshd-session[15435]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1095.327574] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1095.398811] mata sshd-session[15438]: Received disconnect from 192.168.99.219 port 49254:11: disconnected by user
+[ 1095.399924] mata sshd-session[15438]: Disconnected from user root 192.168.99.219 port 49254
+[ 1095.405594] mata sshd-session[15435]: pam_unix(sshd:session): session closed for user root
+[ 1095.414484] mata systemd[1]: session-151.scope: Deactivated successfully.
+[ 1095.422797] mata systemd-logind[765]: Session 151 logged out. Waiting for processes to exit.
+[ 1095.425997] mata systemd-logind[765]: Removed session 151.
+[ 1098.899517] mata sshd-session[15499]: Accepted publickey for root from 192.168.99.219 port 49270 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1098.931701] mata systemd-logind[765]: New session '152' of user 'root' with class 'user' and type 'tty'.
+[ 1098.957523] mata systemd[1]: Started session-152.scope - Session 152 of User root.
+[ 1098.960607] mata sshd-session[15499]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1098.976838] mata kernel: arm_smmu_context_fault: 320253 callbacks suppressed
+[ 1099.208172] mata sshd-session[15502]: Received disconnect from 192.168.99.219 port 49270:11: disconnected by user
+[ 1099.210099] mata sshd-session[15502]: Disconnected from user root 192.168.99.219 port 49270
+[ 1099.215901] mata sshd-session[15499]: pam_unix(sshd:session): session closed for user root
+[ 1099.233040] mata systemd[1]: session-152.scope: Deactivated successfully.
+[ 1099.241376] mata systemd-logind[765]: Session 152 logged out. Waiting for processes to exit.
+[ 1099.242951] mata systemd-logind[765]: Removed session 152.
+[ 1103.980285] mata kernel: arm_smmu_context_fault: 322273 callbacks suppressed
+[ 1108.984276] mata kernel: arm_smmu_context_fault: 325087 callbacks suppressed
+[ 1109.467557] mata sshd-session[15628]: Accepted publickey for root from 192.168.99.219 port 39758 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1109.503311] mata systemd-logind[765]: New session '153' of user 'root' with class 'user' and type 'tty'.
+[ 1109.529663] mata systemd[1]: Started session-153.scope - Session 153 of User root.
+[ 1109.534195] mata sshd-session[15628]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1109.774168] mata sshd-session[15631]: Received disconnect from 192.168.99.219 port 39758:11: disconnected by user
+[ 1109.776900] mata sshd-session[15631]: Disconnected from user root 192.168.99.219 port 39758
+[ 1109.783365] mata sshd-session[15628]: pam_unix(sshd:session): session closed for user root
+[ 1109.797024] mata systemd[1]: session-153.scope: Deactivated successfully.
+[ 1109.810107] mata systemd-logind[765]: Session 153 logged out. Waiting for processes to exit.
+[ 1109.812370] mata systemd-logind[765]: Removed session 153.
+[ 1113.988284] mata kernel: arm_smmu_context_fault: 320103 callbacks suppressed
+[ 1118.992275] mata kernel: arm_smmu_context_fault: 320399 callbacks suppressed
+[ 1119.997656] mata sshd-session[15756]: Accepted publickey for root from 192.168.99.219 port 52216 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1120.026047] mata systemd-logind[765]: New session '154' of user 'root' with class 'user' and type 'tty'.
+[ 1120.053332] mata systemd[1]: Started session-154.scope - Session 154 of User root.
+[ 1120.055992] mata sshd-session[15756]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1120.309218] mata sshd-session[15759]: Received disconnect from 192.168.99.219 port 52216:11: disconnected by user
+[ 1120.310818] mata sshd-session[15759]: Disconnected from user root 192.168.99.219 port 52216
+[ 1120.317032] mata sshd-session[15756]: pam_unix(sshd:session): session closed for user root
+[ 1120.326391] mata systemd[1]: session-154.scope: Deactivated successfully.
+[ 1120.332818] mata systemd-logind[765]: Session 154 logged out. Waiting for processes to exit.
+[ 1120.335558] mata systemd-logind[765]: Removed session 154.
+[ 1123.996290] mata kernel: arm_smmu_context_fault: 324251 callbacks suppressed
+[ 1129.000285] mata kernel: arm_smmu_context_fault: 319622 callbacks suppressed
+[ 1130.686548] mata sshd-session[15884]: Accepted publickey for root from 192.168.99.219 port 42736 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1130.713805] mata systemd-logind[765]: New session '155' of user 'root' with class 'user' and type 'tty'.
+[ 1130.733551] mata systemd[1]: Started session-155.scope - Session 155 of User root.
+[ 1130.735425] mata sshd-session[15884]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1130.991811] mata sshd-session[15887]: Received disconnect from 192.168.99.219 port 42736:11: disconnected by user
+[ 1130.993100] mata sshd-session[15887]: Disconnected from user root 192.168.99.219 port 42736
+[ 1130.999893] mata sshd-session[15884]: pam_unix(sshd:session): session closed for user root
+[ 1131.010271] mata systemd[1]: session-155.scope: Deactivated successfully.
+[ 1131.017607] mata systemd-logind[765]: Session 155 logged out. Waiting for processes to exit.
+[ 1131.021346] mata systemd-logind[765]: Removed session 155.
+[ 1134.004198] mata kernel: arm_smmu_context_fault: 321060 callbacks suppressed
+[ 1137.734029] mata sshd-session[15977]: Accepted publickey for root from 192.168.99.219 port 42740 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1137.763795] mata systemd-logind[765]: New session '156' of user 'root' with class 'user' and type 'tty'.
+[ 1137.785409] mata systemd[1]: Started session-156.scope - Session 156 of User root.
+[ 1137.810602] mata sshd-session[15977]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1138.028022] mata sshd-session[15989]: Received disconnect from 192.168.99.219 port 42740:11: disconnected by user
+[ 1138.029215] mata sshd-session[15989]: Disconnected from user root 192.168.99.219 port 42740
+[ 1138.036645] mata sshd-session[15977]: pam_unix(sshd:session): session closed for user root
+[ 1138.054008] mata systemd[1]: session-156.scope: Deactivated successfully.
+[ 1138.055720] mata systemd-logind[765]: Session 156 logged out. Waiting for processes to exit.
+[ 1138.058255] mata systemd-logind[765]: Removed session 156.
+[ 1139.008314] mata kernel: arm_smmu_context_fault: 321141 callbacks suppressed
+[ 1143.284194] mata sshd-session[16069]: Accepted publickey for root from 192.168.99.219 port 56684 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1143.331052] mata systemd-logind[765]: New session '157' of user 'root' with class 'user' and type 'tty'.
+[ 1143.365192] mata systemd[1]: Started session-157.scope - Session 157 of User root.
+[ 1143.368322] mata sshd-session[16069]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1143.599151] mata sshd-session[16072]: Received disconnect from 192.168.99.219 port 56684:11: disconnected by user
+[ 1143.600124] mata sshd-session[16072]: Disconnected from user root 192.168.99.219 port 56684
+[ 1143.605850] mata sshd-session[16069]: pam_unix(sshd:session): session closed for user root
+[ 1143.615108] mata systemd[1]: session-157.scope: Deactivated successfully.
+[ 1143.622617] mata systemd-logind[765]: Session 157 logged out. Waiting for processes to exit.
+[ 1143.623938] mata systemd-logind[765]: Removed session 157.
+[ 1144.012244] mata kernel: arm_smmu_context_fault: 318084 callbacks suppressed
+[ 1146.856032] mata sshd-session[16134]: Accepted publickey for root from 192.168.99.219 port 56700 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1146.899521] mata systemd-logind[765]: New session '158' of user 'root' with class 'user' and type 'tty'.
+[ 1146.929327] mata systemd[1]: Started session-158.scope - Session 158 of User root.
+[ 1146.931435] mata sshd-session[16134]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1147.151079] mata sshd-session[16137]: Received disconnect from 192.168.99.219 port 56700:11: disconnected by user
+[ 1147.152660] mata sshd-session[16137]: Disconnected from user root 192.168.99.219 port 56700
+[ 1147.160393] mata sshd-session[16134]: pam_unix(sshd:session): session closed for user root
+[ 1147.174713] mata systemd[1]: session-158.scope: Deactivated successfully.
+[ 1147.185113] mata systemd-logind[765]: Session 158 logged out. Waiting for processes to exit.
+[ 1147.187773] mata systemd-logind[765]: Removed session 158.
+[ 1149.016054] mata kernel: arm_smmu_context_fault: 322900 callbacks suppressed
+[ 1153.787773] mata sshd-session[16226]: Accepted publickey for root from 192.168.99.219 port 48840 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1153.824993] mata systemd-logind[765]: New session '159' of user 'root' with class 'user' and type 'tty'.
+[ 1153.842004] mata systemd[1]: Started session-159.scope - Session 159 of User root.
+[ 1153.848601] mata sshd-session[16226]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1154.021520] mata kernel: arm_smmu_context_fault: 328795 callbacks suppressed
+[ 1154.097948] mata sshd-session[16238]: Received disconnect from 192.168.99.219 port 48840:11: disconnected by user
+[ 1154.098778] mata sshd-session[16238]: Disconnected from user root 192.168.99.219 port 48840
+[ 1154.102223] mata sshd-session[16226]: pam_unix(sshd:session): session closed for user root
+[ 1154.114460] mata systemd[1]: session-159.scope: Deactivated successfully.
+[ 1154.126208] mata systemd-logind[765]: Session 159 logged out. Waiting for processes to exit.
+[ 1154.129411] mata systemd-logind[765]: Removed session 159.
+[ 1155.250757] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1159.024278] mata kernel: arm_smmu_context_fault: 315713 callbacks suppressed
+[ 1164.028279] mata kernel: arm_smmu_context_fault: 322680 callbacks suppressed
+[ 1164.481805] mata sshd-session[16354]: Accepted publickey for root from 192.168.99.219 port 54244 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1164.506428] mata systemd-logind[765]: New session '160' of user 'root' with class 'user' and type 'tty'.
+[ 1164.529541] mata systemd[1]: Started session-160.scope - Session 160 of User root.
+[ 1164.531754] mata sshd-session[16354]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1164.709030] mata sshd-session[16366]: Received disconnect from 192.168.99.219 port 54244:11: disconnected by user
+[ 1164.709660] mata sshd-session[16366]: Disconnected from user root 192.168.99.219 port 54244
+[ 1164.713680] mata sshd-session[16354]: pam_unix(sshd:session): session closed for user root
+[ 1164.719162] mata systemd[1]: session-160.scope: Deactivated successfully.
+[ 1164.724671] mata systemd-logind[765]: Session 160 logged out. Waiting for processes to exit.
+[ 1164.726337] mata systemd-logind[765]: Removed session 160.
+[ 1169.032284] mata kernel: arm_smmu_context_fault: 300145 callbacks suppressed
+[ 1174.036283] mata kernel: arm_smmu_context_fault: 319069 callbacks suppressed
+[ 1175.014628] mata sshd-session[16482]: Accepted publickey for root from 192.168.99.219 port 50154 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1175.047327] mata systemd-logind[765]: New session '161' of user 'root' with class 'user' and type 'tty'.
+[ 1175.069991] mata systemd[1]: Started session-161.scope - Session 161 of User root.
+[ 1175.073493] mata sshd-session[16482]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1175.297641] mata sshd-session[16485]: Received disconnect from 192.168.99.219 port 50154:11: disconnected by user
+[ 1175.298950] mata sshd-session[16485]: Disconnected from user root 192.168.99.219 port 50154
+[ 1175.303414] mata sshd-session[16482]: pam_unix(sshd:session): session closed for user root
+[ 1175.315736] mata systemd[1]: session-161.scope: Deactivated successfully.
+[ 1175.328856] mata systemd-logind[765]: Session 161 logged out. Waiting for processes to exit.
+[ 1175.331016] mata systemd-logind[765]: Removed session 161.
+[ 1179.040288] mata kernel: arm_smmu_context_fault: 318800 callbacks suppressed
+[ 1184.044287] mata kernel: arm_smmu_context_fault: 315323 callbacks suppressed
+[ 1185.540724] mata sshd-session[16610]: Accepted publickey for root from 192.168.99.219 port 41860 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1185.582740] mata systemd-logind[765]: New session '162' of user 'root' with class 'user' and type 'tty'.
+[ 1185.601209] mata systemd[1]: Started session-162.scope - Session 162 of User root.
+[ 1185.606065] mata sshd-session[16610]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1185.850170] mata sshd-session[16613]: Received disconnect from 192.168.99.219 port 41860:11: disconnected by user
+[ 1185.851046] mata sshd-session[16613]: Disconnected from user root 192.168.99.219 port 41860
+[ 1185.858735] mata sshd-session[16610]: pam_unix(sshd:session): session closed for user root
+[ 1185.872283] mata systemd[1]: session-162.scope: Deactivated successfully.
+[ 1185.880162] mata systemd-logind[765]: Session 162 logged out. Waiting for processes to exit.
+[ 1185.885034] mata systemd-logind[765]: Removed session 162.
+[ 1189.048162] mata kernel: arm_smmu_context_fault: 314525 callbacks suppressed
+[ 1189.568158] mata kernel: usb 1-1: USB disconnect, device number 2
+[ 1189.570569] mata kernel: usb 1-1.4: USB disconnect, device number 3
+[ 1189.571579] mata kernel: usb 1-1.4.1: USB disconnect, device number 9
+[ 1189.596068] mata kernel: usb 1-1.4.2: USB disconnect, device number 4
+[ 1189.604494] mata kernel: usb 1-1.4.2.1: USB disconnect, device number 6
+[ 1189.780200] mata kernel: xhci-hcd xhci-hcd.2.auto: remove, state 4
+[ 1189.781847] mata kernel: usb usb2: USB disconnect, device number 1
+[ 1189.783431] mata kernel: xhci-hcd xhci-hcd.2.auto: USB bus 2 deregistered
+[ 1189.782517] mata gnome-shell[1254]: Cursor update failed: drmModeAtomicCommit: Invalid argument
+[ 1189.786525] mata kernel: xhci-hcd xhci-hcd.2.auto: remove, state 1
+[ 1189.786877] mata kernel: usb usb1: USB disconnect, device number 1
+[ 1189.918037] mata kernel: [drm:_dpu_rm_dsc_alloc_fixed] [dpu error]DSC allocation failed num_dsc=0 required=2
+[ 1189.918247] mata kernel: [drm:dpu_rm_reserve] [dpu error]failed to reserve hw resources: -119
+[ 1189.930419] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: No XENIX semaphores available
+[ 1189.948839] mata gnome-shell[1254]: Direct scanout page flip failed: drmModeAtomicCommit: No XENIX semaphores available
+[ 1189.949020] mata gnome-shell[1254]: Failed to post KMS update: drmModeAtomicCommit: No XENIX semaphores available
+[ 1190.000196] mata kernel: usb 1-1.4.2.3: USB disconnect, device number 8
+[ 1190.052741] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.096048] mata kernel: r8152-cfgselector 1-1.4.2.4: USB disconnect, device number 11
+[ 1190.096789] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.104049] mata kernel: r8152 1-1.4.2.4:1.0 enu1u4u2u4: Stop submitting intr, status -108
+[ 1190.111472] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.126602] mata NetworkManager[1099]: <info>  [1793335054.8818] device (enu1u4u2u4): state change: unavailable -> unmanaged (reason 'unmanaged-link-not-init', managed-type: 'removed')
+[ 1190.134847] mata ModemManager[811]: <msg> [base-manager] port enu1u4u2u4 released by device '/sys/devices/platform/soc@0/a8f8800.usb/a800000.usb/xhci-hcd.2.auto/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.4'
+[ 1190.139486] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.164413] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.173029] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.190913] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.201421] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.218081] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.228119] mata kernel: usb 1-1.4.2.5: USB disconnect, device number 10
+[ 1190.235249] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.251605] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.267972] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.285319] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.301690] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.318405] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.320477] mata kernel: usb 1-1.4.5: USB disconnect, device number 5
+[ 1190.334955] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.351278] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.352111] mata kernel: usb 1-1.4.6: USB disconnect, device number 7
+[ 1190.367870] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.383864] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.401224] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.418200] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.434372] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.451855] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.469124] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.484916] mata kernel: xhci-hcd xhci-hcd.2.auto: USB bus 1 deregistered
+[ 1190.485144] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.501439] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.518015] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.534848] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.551567] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.567789] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.584734] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.602420] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.618217] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.634778] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.651009] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.667933] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.684985] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.701681] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.718708] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.736262] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.751864] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.767979] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.785807] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.801508] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.817764] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.836728] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.851640] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.876421] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.898229] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.931323] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1190.983856] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1191.743554] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1191.766706] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.132522] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.148885] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.157997] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.174662] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.191104] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.207683] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.224246] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.241415] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.257889] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.274173] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.291222] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.307697] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.324841] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.341465] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.358355] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.374407] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.391119] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.407869] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.424231] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.441501] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.457860] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.474639] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.491376] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.507761] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.525244] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.542827] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.558043] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.574905] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.591333] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.607848] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.624724] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.641269] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.658125] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.675047] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.691050] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.707875] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.724095] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.741350] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.757736] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.774541] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.791044] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.807597] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.824777] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.844868] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.857991] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.874286] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.897977] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1192.964588] mata gnome-shell[1254]: meta_monitor_manager_get_logical_monitor_from_number: assertion '(unsigned int) number < g_list_length (manager->logical_monitors)' failed
+[ 1192.964650] mata gnome-shell[1254]: meta_workspace_get_work_area_for_monitor: assertion 'logical_monitor != NULL' failed
+[ 1192.964668] mata gnome-shell[1254]: meta_monitor_manager_get_logical_monitor_from_number: assertion '(unsigned int) number < g_list_length (manager->logical_monitors)' failed
+[ 1192.964684] mata gnome-shell[1254]: meta_workspace_get_work_area_for_monitor: assertion 'logical_monitor != NULL' failed
+[ 1193.018176] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1193.124336] mata kernel: [drm:_dpu_rm_dsc_alloc_fixed] [dpu error]DSC allocation failed num_dsc=0 required=2
+[ 1193.124784] mata kernel: [drm:dpu_rm_reserve] [dpu error]failed to reserve hw resources: -119
+[ 1193.143784] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: No XENIX semaphores available
+[ 1193.143994] mata gnome-shell[1254]: Failed to post KMS update: drmModeAtomicCommit: No XENIX semaphores available
+[ 1193.171647] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1193.223465] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1193.359883] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1194.052171] mata kernel: arm_smmu_context_fault: 308125 callbacks suppressed
+[ 1196.085636] mata sshd-session[16774]: Accepted publickey for root from 192.168.99.219 port 57706 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1196.114211] mata systemd-logind[765]: New session '163' of user 'root' with class 'user' and type 'tty'.
+[ 1196.145347] mata systemd[1]: Started session-163.scope - Session 163 of User root.
+[ 1196.149034] mata sshd-session[16774]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1196.385836] mata sshd-session[16777]: Received disconnect from 192.168.99.219 port 57706:11: disconnected by user
+[ 1196.386871] mata sshd-session[16777]: Disconnected from user root 192.168.99.219 port 57706
+[ 1196.391927] mata sshd-session[16774]: pam_unix(sshd:session): session closed for user root
+[ 1196.404001] mata systemd[1]: session-163.scope: Deactivated successfully.
+[ 1196.410678] mata systemd-logind[765]: Session 163 logged out. Waiting for processes to exit.
+[ 1196.417883] mata systemd-logind[765]: Removed session 163.
+[ 1199.056280] mata kernel: arm_smmu_context_fault: 310517 callbacks suppressed
+[ 1204.060545] mata kernel: arm_smmu_context_fault: 309517 callbacks suppressed
+[ 1204.992051] mata kernel: xhci-hcd xhci-hcd.2.auto: xHCI Host Controller
+[ 1204.992844] mata kernel: xhci-hcd xhci-hcd.2.auto: new USB bus registered, assigned bus number 1
+[ 1204.994104] mata kernel: xhci-hcd xhci-hcd.2.auto: hcc params 0x0230fe65 hci version 0x110 quirks 0x0000808002000010
+[ 1204.994830] mata kernel: xhci-hcd xhci-hcd.2.auto: irq 123, io mem 0x0a800000
+[ 1204.995432] mata kernel: xhci-hcd xhci-hcd.2.auto: xHCI Host Controller
+[ 1204.996032] mata kernel: xhci-hcd xhci-hcd.2.auto: new USB bus registered, assigned bus number 2
+[ 1204.996723] mata kernel: xhci-hcd xhci-hcd.2.auto: Host supports USB 3.0 SuperSpeed
+[ 1204.997456] mata kernel: hub 1-0:1.0: USB hub found
+[ 1204.998466] mata kernel: hub 1-0:1.0: 1 port detected
+[ 1204.999101] mata kernel: usb usb2: We don't know the algorithms for LPM for this host, disabling LPM.
+[ 1204.999828] mata kernel: hub 2-0:1.0: USB hub found
+[ 1205.000715] mata kernel: hub 2-0:1.0: 1 port detected
+[ 1205.048036] mata kernel: typec_displayport port0-partner.2: DEBUG: status 0x0000001a conf 0x00000000
+[ 1205.049553] mata kernel: typec_displayport port0-partner.2: DEBUG: configure 0x00000406
+[ 1205.244554] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1205.996277] mata kernel: usb 1-1: new high-speed USB device number 2 using xhci-hcd
+[ 1206.176297] mata kernel: hub 1-1:1.0: USB hub found
+[ 1206.176907] mata kernel: hub 1-1:1.0: 6 ports detected
+[ 1206.771963] mata sshd-session[16911]: Accepted publickey for root from 192.168.99.219 port 41602 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1206.803050] mata systemd-logind[765]: New session '164' of user 'root' with class 'user' and type 'tty'.
+[ 1206.820030] mata kernel: usb 1-1.4: new high-speed USB device number 3 using xhci-hcd
+[ 1206.829647] mata systemd[1]: Started session-164.scope - Session 164 of User root.
+[ 1206.832572] mata sshd-session[16911]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1206.976442] mata kernel: hub 1-1.4:1.0: USB hub found
+[ 1206.978762] mata kernel: hub 1-1.4:1.0: 6 ports detected
+[ 1207.117804] mata sshd-session[16914]: Received disconnect from 192.168.99.219 port 41602:11: disconnected by user
+[ 1207.118379] mata sshd-session[16914]: Disconnected from user root 192.168.99.219 port 41602
+[ 1207.120813] mata sshd-session[16911]: pam_unix(sshd:session): session closed for user root
+[ 1207.131853] mata systemd[1]: session-164.scope: Deactivated successfully.
+[ 1207.134222] mata systemd-logind[765]: Session 164 logged out. Waiting for processes to exit.
+[ 1207.135998] mata systemd-logind[765]: Removed session 164.
+[ 1207.368292] mata kernel: usb 1-1.4.2: new high-speed USB device number 4 using xhci-hcd
+[ 1207.552765] mata kernel: hub 1-1.4.2:1.0: USB hub found
+[ 1207.554773] mata kernel: hub 1-1.4.2:1.0: 5 ports detected
+[ 1207.716282] mata kernel: usb 1-1.4.5: new full-speed USB device number 5 using xhci-hcd
+[ 1207.828486] mata kernel: usb 1-1.4.5: not running at top speed; connect to a high speed hub
+[ 1207.872045] mata kernel: hid-generic 0003:03F0:06B6.001F: device has no listeners, quitting
+[ 1207.968715] mata kernel: usb 1-1.4.2.1: new low-speed USB device number 6 using xhci-hcd
+[ 1208.168359] mata kernel: input: LiteOn Lenovo Traditional USB Keyboard as /devices/platform/soc@0/a8f8800.usb/a800000.usb/xhci-hcd.2.auto/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.1/1-1.4.2.1:1.0/0003:17EF:6099.0020/input/input25
+[ 1208.180416] mata kernel: usb 1-1.4.6: new high-speed USB device number 7 using xhci-hcd
+[ 1208.260564] mata kernel: hid-generic 0003:17EF:6099.0020: input: USB HID v1.11 Keyboard [LiteOn Lenovo Traditional USB Keyboard] on usb-xhci-hcd.2.auto-1.4.2.1/input0
+[ 1208.264119] mata kernel: input: LiteOn Lenovo Traditional USB Keyboard System Control as /devices/platform/soc@0/a8f8800.usb/a800000.usb/xhci-hcd.2.auto/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.1/1-1.4.2.1:1.1/0003:17EF:6099.0021/input/input26
+[ 1208.320049] mata kernel: input: LiteOn Lenovo Traditional USB Keyboard Consumer Control as /devices/platform/soc@0/a8f8800.usb/a800000.usb/xhci-hcd.2.auto/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.1/1-1.4.2.1:1.1/0003:17EF:6099.0021/input/input27
+[ 1208.320135] mata kernel: hid-generic 0003:17EF:6099.0021: input: USB HID v1.11 Device [LiteOn Lenovo Traditional USB Keyboard] on usb-xhci-hcd.2.auto-1.4.2.1/input1
+[ 1208.384087] mata kernel: hid-generic 0003:05E3:0155.0022: device has no listeners, quitting
+[ 1208.448179] mata kernel: usb 1-1.4.2.3: new low-speed USB device number 8 using xhci-hcd
+[ 1208.487694] mata systemd-logind[765]: Watching system buttons on /dev/input/event4 (LiteOn Lenovo Traditional USB Keyboard System Control)
+[ 1208.489412] mata systemd-logind[765]: Watching system buttons on /dev/input/event3 (LiteOn Lenovo Traditional USB Keyboard)
+[ 1208.612065] mata kernel: input: PixA琀 USB Optical Mouse as /devices/platform/soc@0/a8f8800.usb/a800000.usb/xhci-hcd.2.auto/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.3/1-1.4.2.3:1.0/0003:093A:2510.0023/input/input28
+[ 1208.612216] mata kernel: hid-generic 0003:093A:2510.0023: input: USB HID v1.11 Mouse [PixA琀 USB Optical Mouse] on usb-xhci-hcd.2.auto-1.4.2.3/input0
+[ 1208.712214] mata kernel: usb 1-1.4.2.5: new high-speed USB device number 9 using xhci-hcd
+[ 1208.896662] mata kernel: hid-generic 0003:05E3:0155.0024: device has no listeners, quitting
+[ 1209.064273] mata kernel: arm_smmu_context_fault: 310063 callbacks suppressed
+[ 1214.068446] mata kernel: arm_smmu_context_fault: 321929 callbacks suppressed
+[ 1215.268450] mata gnome-shell[1254]: Page flip failed: drmModeAtomicCommit: Invalid argument
+[ 1215.566611] mata sshd-session[17032]: Accepted publickey for root from 192.168.99.219 port 37776 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1215.613722] mata systemd-logind[765]: New session '165' of user 'root' with class 'user' and type 'tty'.
+[ 1215.645353] mata systemd[1]: Started session-165.scope - Session 165 of User root.
+[ 1215.648500] mata sshd-session[17032]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1217.519915] mata sshd-session[17074]: Accepted publickey for root from 192.168.99.219 port 37786 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1217.562383] mata systemd-logind[765]: New session '166' of user 'root' with class 'user' and type 'tty'.
+[ 1217.597019] mata systemd[1]: Started session-166.scope - Session 166 of User root.
+[ 1217.600513] mata sshd-session[17074]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1217.850641] mata sshd-session[17086]: Received disconnect from 192.168.99.219 port 37786:11: disconnected by user
+[ 1217.851119] mata sshd-session[17086]: Disconnected from user root 192.168.99.219 port 37786
+[ 1217.855623] mata sshd-session[17074]: pam_unix(sshd:session): session closed for user root
+[ 1217.871494] mata systemd[1]: session-166.scope: Deactivated successfully.
+[ 1217.878952] mata systemd-logind[765]: Session 166 logged out. Waiting for processes to exit.
+[ 1217.881495] mata systemd-logind[765]: Removed session 166.
+[ 1219.072415] mata kernel: arm_smmu_context_fault: 316231 callbacks suppressed
+[ 1220.105451] mata sshd-session[17035]: Received disconnect from 192.168.99.219 port 37776:11: disconnected by user
+[ 1220.106498] mata sshd-session[17035]: Disconnected from user root 192.168.99.219 port 37776
+[ 1220.114122] mata sshd-session[17032]: pam_unix(sshd:session): session closed for user root
+[ 1220.125128] mata systemd[1]: session-165.scope: Deactivated successfully.
+[ 1220.130820] mata systemd-logind[765]: Session 165 logged out. Waiting for processes to exit.
+[ 1220.132385] mata systemd-logind[765]: Removed session 165.
+[ 1224.076271] mata kernel: arm_smmu_context_fault: 319865 callbacks suppressed
+[ 1226.200282] mata kernel: usb 1-1.6: new high-speed USB device number 10 using xhci-hcd
+[ 1228.162109] mata sshd-session[17212]: Accepted publickey for root from 192.168.99.219 port 58526 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1228.198719] mata systemd-logind[765]: New session '167' of user 'root' with class 'user' and type 'tty'.
+[ 1228.233943] mata systemd[1]: Started session-167.scope - Session 167 of User root.
+[ 1228.240417] mata sshd-session[17212]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1228.483941] mata sshd-session[17215]: Received disconnect from 192.168.99.219 port 58526:11: disconnected by user
+[ 1228.484922] mata sshd-session[17215]: Disconnected from user root 192.168.99.219 port 58526
+[ 1228.488656] mata sshd-session[17212]: pam_unix(sshd:session): session closed for user root
+[ 1228.499045] mata systemd[1]: session-167.scope: Deactivated successfully.
+[ 1228.508780] mata systemd-logind[765]: Session 167 logged out. Waiting for processes to exit.
+[ 1228.511919] mata systemd-logind[765]: Removed session 167.
+[ 1229.080261] mata kernel: arm_smmu_context_fault: 317143 callbacks suppressed
+[ 1231.321165] mata sshd-session[17277]: Accepted publickey for root from 192.168.99.219 port 51564 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1231.357833] mata systemd-logind[765]: New session '168' of user 'root' with class 'user' and type 'tty'.
+[ 1231.385643] mata systemd[1]: Started session-168.scope - Session 168 of User root.
+[ 1231.391109] mata sshd-session[17277]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+[ 1231.621788] mata sshd-session[17280]: Received disconnect from 192.168.99.219 port 51564:11: disconnected by user
+[ 1231.622732] mata sshd-session[17280]: Disconnected from user root 192.168.99.219 port 51564
+[ 1231.628043] mata sshd-session[17277]: pam_unix(sshd:session): session closed for user root
+[ 1231.637948] mata systemd[1]: session-168.scope: Deactivated successfully.
+[ 1231.644292] mata systemd-logind[765]: Session 168 logged out. Waiting for processes to exit.
+[ 1231.647221] mata systemd-logind[765]: Removed session 168.
+[ 1231.807762] mata sshd-session[17307]: Accepted publickey for root from 192.168.99.219 port 51568 ssh2: ED25519 SHA256:j/qVBNCsTX+3TJZoYpN4u5rtlZyEkZyAzGrioZkTt6Q
+[ 1231.850457] mata systemd-logind[765]: New session '169' of user 'root' with class 'user' and type 'tty'.
+[ 1231.885499] mata systemd[1]: Started session-169.scope - Session 169 of User root.
+[ 1231.888654] mata sshd-session[17307]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)

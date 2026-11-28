@@ -1,0 +1,15 @@
+#!/bin/sh
+# mata-gps-unlock: the modem's GPS engine comes up locked ("all": no sessions) and the
+# unlock cannot persist because rmtfs serves the modem storage read-only. Wait for the
+# modem's location service (QRTR service 16 on node 0), then unlock the engine so
+# ModemManager (and geoclue through it) can run GPS sessions.
+i=0
+while [ $i -lt 180 ]; do
+	if qrtr-lookup 2>/dev/null | awk '$1==16 && $4==0 {f=1} END {exit !f}'; then
+		exec qmicli -d qrtr://0 --loc-set-engine-lock=none
+	fi
+	sleep 1
+	i=$((i + 1))
+done
+echo "mata-gps-unlock: modem location service not up after 180 s" >&2
+exit 1

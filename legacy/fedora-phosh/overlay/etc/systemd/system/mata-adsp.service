@@ -1,0 +1,22 @@
+# Essential PH-1: start the ADSP (audio DSP, remoteproc "adsp") at boot.
+# Nothing else starts it (rmtfs only starts the modem). Its firmware
+# (adsp.mdt/.bNN, modem partition) is reached through the firmware path set by
+# mata-firmware.service, and pd-mapper must already serve adspua.jsn: the APR
+# audio services and the SLIMbus controller wait for the "avs/audio" service
+# of the ADSP's audio protection domain. Once the ADSP runs, the kernel
+# enumerates the WCD9335 on SLIMbus and registers the sound card
+# (Essential-PH-1); PipeWire picks it up by hotplug.
+# No ExecStop on purpose: the ADSP stays up until the reboot.
+[Unit]
+Description=Start the ADSP (audio DSP) remoteproc
+Requires=mata-firmware.service
+Wants=pd-mapper.service
+After=mata-firmware.service pd-mapper.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/sbin/mata-remoteproc start adsp 30
+
+[Install]
+WantedBy=multi-user.target

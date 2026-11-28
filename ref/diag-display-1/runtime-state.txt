@@ -1,0 +1,352 @@
+### clk_summary (display related)
+ gcc_mss_q6_bimc_axi_clk             1       1        0        0           0          0     50000      Y   deviceless                      no_connection_id         
+ gcc_mss_mnoc_bimc_axi_clk           0       0        0        0           0          0     50000      N   4080000.remoteproc              mnoc_axi                 
+ gcc_mss_snoc_axi_clk                0       0        0        0           0          0     50000      N   4080000.remoteproc              snoc_axi                 
+ gcc_pcie_0_slv_axi_clk              0       0        0        0           0          0     50000      N   deviceless                      no_connection_id         
+ gcc_pcie_0_mstr_axi_clk             0       0        0        0           0          0     50000      N   deviceless                      no_connection_id         
+ gcc_mmss_sys_noc_axi_clk            0       0        0        0           0          0     50000      Y   deviceless                      no_connection_id         
+ gcc_bimc_mss_q6_axi_clk             0       0        0        0           0          0     50000      N   4080000.remoteproc              bus                      
+ gcc_bimc_hmss_axi_clk               0       0        0        0           0          0     50000      N   deviceless                      no_connection_id         
+       dsi0vco_clk                   1       1        0        1306872656  0          0     50000      Y         deviceless                      no_connection_id         
+          dsi0_pll_out_div_clk       1       1        0        326718164   0          0     50000      Y            deviceless                      no_connection_id         
+             dsi0_pll_post_out_div_clk 0       0        0        81679541    0          0     50000      Y               deviceless                      no_connection_id         
+             dsi0_pll_bit_clk        2       2        0        326718164   0          0     50000      Y               deviceless                      no_connection_id         
+                dsi0_pll_by_2_bit_clk 1       1        0        163359082   0          0     50000      Y                  deviceless                      no_connection_id         
+                   dsi0_pclk_mux     1       1        0        163359082   0          0     50000      Y                     deviceless                      no_connection_id         
+                      dsi0_phy_pll_out_dsiclk 1       1        0        163359082   0          0     50000      Y                        deviceless                      no_connection_id         
+                         pclk0_clk_src 1       1        0        108906054   0          0     50000      Y                           deviceless                      no_connection_id         
+                            mdss_pclk0_clk 1       1        0        108906054   0          0     50000      Y                              c994000.dsi                     pixel                    
+                dsi0_phy_pll_out_byteclk 1       1        0        40839770    0          0     50000      Y                  deviceless                      no_connection_id         
+                   byte0_clk_src     2       2        0        40839770    0          0     50000      Y                     deviceless                      no_connection_id         
+                      mdss_byte0_intf_clk 1       1        0        40839770    0          0     50000      Y                        c994000.dsi                     byte_intf                
+                      mdss_byte0_clk 1       1        0        40839770    0          0     50000      Y                        c994000.dsi                     byte                     
+                                                                                                                                c994000.dsi                     byte                     
+          mdss_rot_clk               0       0        0        19200000    0          0     50000      N            deviceless                      no_connection_id         
+       pclk1_clk_src                 0       0        0        19200000    0          0     50000      N         deviceless                      no_connection_id         
+          mdss_pclk1_clk             0       0        0        19200000    0          0     50000      N            deviceless                      no_connection_id         
+       vsync_clk_src                 1       1        0        19200000    0          0     50000      Y         deviceless                      no_connection_id         
+          mdss_vsync_clk             1       1        0        19200000    0          0     50000      Y            display-controller@c901000      no_connection_id         
+          mdss_hdmi_clk              0       0        0        19200000    0          0     50000      N            deviceless                      no_connection_id         
+       extpclk_clk_src               0       0        0        19200000    0          0     50000      N         deviceless                      no_connection_id         
+          mdss_extpclk_clk           0       0        0        19200000    0          0     50000      N            deviceless                      no_connection_id         
+          mdss_esc1_clk              0       0        0        19200000    0          0     50000      N            deviceless                      no_connection_id         
+       esc0_clk_src                  1       1        0        19200000    0          0     50000      Y         deviceless                      no_connection_id         
+          mdss_esc0_clk              2       2        0        19200000    0          0     50000      Y            c994000.dsi                     core                     
+                                                                                                                    c994000.dsi                     core                     
+          mdss_dp_pixel_clk          0       0        0        19200000    0          0     50000      N            deviceless                      no_connection_id         
+          mdss_dp_link_intf_clk      0       0        0        19200000    0          0     50000      N            deviceless                      no_connection_id         
+          mdss_dp_link_clk           0       0        0        19200000    0          0     50000      N            deviceless                      no_connection_id         
+          mdss_dp_crypto_clk         0       0        0        19200000    0          0     50000      N            deviceless                      no_connection_id         
+          mdss_dp_aux_clk            0       0        0        19200000    0          0     50000      N            deviceless                      no_connection_id         
+       byte1_clk_src                 0       0        0        19200000    0          0     50000      N         deviceless                      no_connection_id         
+          mdss_byte1_intf_clk        0       0        0        19200000    0          0     50000      N            deviceless                      no_connection_id         
+          mdss_byte1_clk             0       0        0        19200000    0          0     50000      N            deviceless                      no_connection_id         
+       mmpll10                       0       0        0        576000000   0          0     50000      N         deviceless                      no_connection_id         
+          mmpll10_out_even           0       0        0        576000000   0          0     50000      Y            deviceless                      no_connection_id         
+       mmpll7                        0       0        0        960000000   0          0     50000      N         deviceless                      no_connection_id         
+          mmpll7_out_even            0       0        0        960000000   0          0     50000      Y            deviceless                      no_connection_id         
+       mmpll6                        0       0        0        888000000   0          0     50000      N         deviceless                      no_connection_id         
+          mmpll6_out_even            0       0        0        888000000   0          0     50000      Y            deviceless                      no_connection_id         
+       mmpll5                        1       1        0        825000000   0          0     50000      Y         deviceless                      no_connection_id         
+          mmpll5_out_even            1       1        0        825000000   0          0     50000      Y            deviceless                      no_connection_id         
+             mdp_clk_src             1       1        0        412500000   0          0     50000      Y               deviceless                      no_connection_id         
+                mdss_mdp_lut_clk     0       0        0        412500000   0          0     50000      N                  deviceless                      no_connection_id         
+                mdss_mdp_clk         2       2        0        412500000   0          0     50000      Y                  display-controller@c901000      no_connection_id         
+       mmpll4                        0       0        0        768000000   0          0     50000      N         deviceless                      no_connection_id         
+          mmpll4_out_even            0       0        0        768000000   0          0     50000      Y            deviceless                      no_connection_id         
+       mmpll3                        0       0        0        1065999902  0          0     50000      N         deviceless                      no_connection_id         
+          mmpll3_out_even            0       0        0        1065999902  0          0     50000      Y            deviceless                      no_connection_id         
+       mmpll1                        1       1        0        811999804   0          0     50000      Y         deviceless                      no_connection_id         
+          mmpll1_out_even            1       1        0        811999804   0          0     50000      Y            deviceless                      no_connection_id         
+             axi_clk_src             2       2        0        405999902   0          0     50000      Y               deviceless                      no_connection_id         
+                bimc_smmu_axi_clk    1       1        0        405999902   0          0     50000      Y                  iommu@cd00000                   no_connection_id         
+                camss_cpp_axi_clk    0       0        0        405999902   0          0     50000      N                  deviceless                      no_connection_id         
+                camss_vfe_vbif_axi_clk 0       0        0        405999902   0          0     50000      N                  deviceless                      no_connection_id         
+                camss_jpeg_axi_clk   0       0        0        405999902   0          0     50000      N                  deviceless                      no_connection_id         
+                mdss_axi_clk         3       3        0        405999902   0          0     50000      Y                  c994000.dsi                     bus                      
+                video_axi_clk        0       0        0        405999902   0          0     50000      N                  deviceless                      no_connection_id         
+       mmpll0                        0       0        0        807999902   0          0     50000      N         deviceless                      no_connection_id         
+          mmpll0_out_even            0       0        0        807999902   0          0     50000      Y            deviceless                      no_connection_id         
+                   bimc_smmu_ahb_clk 1       1        0        40000000    0          0     50000      Y                     iommu@cd00000                   no_connection_id         
+                   mnoc_ahb_clk      2       2        0        40000000    0          0     50000      Y                     display-controller@c901000      no_connection_id         
+                   mdss_hdmi_dp_ahb_clk 0       0        0        40000000    0          0     50000      N                     deviceless                      no_connection_id         
+                   mdss_ahb_clk      4       4        0        40000000    0          0     50000      Y                     c994000.dsi                     iface                    
+                                                                                                                             c994000.dsi                     iface                    
+                maxi_clk_src         0       0        0        200000000   0          0     50000      Y                  deviceless                      no_connection_id         
+                   vmem_maxi_clk     0       0        0        200000000   0          0     50000      Y                     deviceless                      no_connection_id         
+                   mnoc_maxi_clk     0       0        0        200000000   0          0     50000      Y                     deviceless                      no_connection_id         
+                   video_maxi_clk    0       0        0        200000000   0          0     50000      N                     deviceless                      no_connection_id         
+                gcc_aggre1_usb3_axi_clk 1       1        0        120000000   0          0     50000      Y                  usb@a8f8800                     no_connection_id         
+                gcc_cfg_noc_usb3_axi_clk 1       1        0        120000000   0          0     50000      Y                  usb@a8f8800                     no_connection_id         
+             ufs_axi_clk_src         2       2        0        100000000   0          0     50000      Y               deviceless                      no_connection_id         
+                gcc_aggre1_ufs_axi_clk 2       2        0        100000000   0          0     50000      Y                  ufshc@1da4000                   no_connection_id         
+                gcc_ufs_axi_clk      2       2        0        100000000   0          0     50000      Y                  1da4000.ufshc                   no_connection_id         
+
+### regulator_summary
+ regulator                      use open bypass  opmode voltage current     min     max
+---------------------------------------------------------------------------------------
+ regulator-dummy                  1    4      0 unknown     0mV     0mA     0mV     0mV 
+    18800000.wifi-vdd-3.3-ch1     0                                 0mA     0mV     0mV
+    s2                            0    0      0    fast   752mV     0mA     0mV     0mV 
+    s3                            0    0      0  normal   600mV     0mA     0mV     0mV 
+    s4                            0    0      0    fast   752mV     0mA     0mV     0mV 
+ vph_pwr                          7    6      0 unknown     0mV     0mA     0mV     0mV 
+    s3                            2    4      0 unknown  1352mV     0mA  1352mV  1352mV 
+       l2                         2    3      0 unknown  1200mV     0mA  1200mV  1200mV 
+          c994000.dsi-vdda        1                                62mA     0mV     0mV
+          1da7000.phy-vdda-pll    0                                14mA*    0mV     0mV
+          c010000.phy-vdda-pll    1                                14mA     0mV     0mV
+       l8                         0    0      0 unknown  1200mV     0mA  1200mV  1200mV 
+       l17                        0    1      0 unknown  1304mV     0mA  1304mV  1304mV 
+          18800000.wifi-vdd-1.3-rfa   0                                 0mA     0mV     0mV
+       l26                        1    2      0 unknown  1200mV     0mA  1200mV  1200mV 
+          1da4000.ufshc-vccq      1                                 1mA     0mV     0mV
+          1da4000.ufshc-vdd-hba   0                                 0mA     0mV     0mV
+    bob                           1   13      0 unknown  3312mV     0mA  3312mV  3600mV 
+       l9                         0    0      0 unknown  1808mV     0mA  1808mV  2960mV 
+       l10                        0    0      0 unknown  1808mV     0mA  1808mV  2960mV 
+       l13                        0    0      0 unknown  1808mV     0mA  1808mV  2960mV 
+       l16                        0    0      0 unknown  2704mV     0mA  2704mV  2704mV 
+       l18                        0    0      0 unknown  2704mV     0mA  2704mV  2704mV 
+       l19                        0    0      0 unknown  3008mV     0mA  3008mV  3008mV 
+       l20                        0    1      0 unknown  2960mV     0mA  2960mV  2960mV 
+          1da4000.ufshc-vcc       0                                 0mA     0mV     0mV
+       l21                        0    0      0 unknown  2960mV     0mA  2960mV  2960mV 
+       l22                        0    0      0 unknown  2864mV     0mA  2864mV  2864mV 
+       l23                        0    0      0 unknown  3312mV     0mA  3312mV  3312mV 
+       l24                        1    1      0 unknown  3088mV     0mA  3088mV  3088mV 
+          c012000.phy-vdda-phy-dpdm   1                                 0mA     0mV     0mV
+       l25                        0    1      0 unknown  3104mV     0mA  3104mV  3312mV 
+          18800000.wifi-vdd-3.3-ch0   0                                 0mA     0mV     0mV
+       l28                        0    0      0 unknown  3008mV     0mA  3008mV  3008mV 
+    s4                            1    3      0 unknown  1800mV     0mA  1800mV  1800mV 
+       1da4000.ufshc-vccq2        1                                 1mA     0mV     0mV
+       lvs1                       0    0      0 unknown  1800mV     0mA  1800mV  1800mV 
+       lvs2                       0    1      0 unknown  1800mV     0mA  1800mV  1800mV 
+          5800000.remoteproc-px   0                                 0mA     0mV     0mV
+    s5                            2    5      0 unknown  1904mV     0mA  1904mV  2040mV 
+       l6                         0    0      0 unknown  1808mV     0mA  1808mV  1808mV 
+       l7                         0    1      0 unknown  1800mV     0mA  1800mV  1800mV 
+          18800000.wifi-vdd-1.8-xo   0                                 0mA     0mV     0mV
+       l12                        1    1      0 unknown  1800mV     0mA  1800mV  1800mV 
+          c012000.phy-vdda-pll    1                                 0mA     0mV     0mV
+       l14                        1    1      0 unknown  1880mV     0mA  1880mV  1880mV 
+          c994000.dsi.0-vddio     1                                 0mA     0mV     0mV
+       l15                        0    0      0 unknown  1800mV     0mA  1800mV  1800mV 
+    s7                            1    4      0 unknown   900mV     0mA   900mV  1028mV 
+       l1                         4    5      0 unknown   880mV     0mA   880mV   880mV 
+          c994000.dsi-vdd         1                               367mA     0mV     0mV
+          c994400.phy-vdds        1                                36mA     0mV     0mV
+          c012000.phy-vdd         1                                 0mA     0mV     0mV
+          1da7000.phy-vdda-phy    0                                51mA*    0mV     0mV
+          c010000.phy-vdda-phy    1                                68mA     0mV     0mV
+       l3                         0    0      0 unknown  1000mV     0mA  1000mV  1000mV 
+       l5                         0    1      0 unknown   800mV     0mA   800mV   800mV 
+          18800000.wifi-vdd-0.8-cx-mx   0                                 0mA     0mV     0mV
+       l11                        0    0      0 unknown  1000mV     0mA  1000mV  1000mV 
+    s1                            1    0      0    fast   752mV     0mA   524mV  1100mV 
+ lab                              1    1      0 unknown  5500mV  1600mA  5500mV  5500mV 
+    c994000.dsi.0-avdd            1                                 0mA     0mV     0mV
+ ibb                              1    1      0 unknown  5500mV  1550mA  5500mV  5500mV 
+    c994000.dsi.0-avee            1                                 0mA     0mV     0mV
+
+### dri/1/state
+plane[37]: plane-0
+	crtc=crtc-0
+	fb=86
+		allocated by = [fbcon]
+		refcount=2
+		format=XR24 little-endian (0x34325258)
+		modifier=0x0
+		size=1440x2560
+		layers:
+			size[0]=1440x2560
+			pitch[0]=5760
+			offset[0]=0
+			obj[0]:
+				name=0
+				refcount=4
+				start=00100001
+				size=14745600
+				imported=no
+	crtc-pos=1440x2560+0+0
+	src-pos=1440.000000x2560.000000+0.000000+0.000000
+	rotation=1
+	normalized-zpos=0
+	color-encoding=ITU-R BT.601 YCbCr
+	color-range=YCbCr limited range
+	color_mgmt_changed=0
+	color-pipeline=0
+	stage=1
+	sspp[0]=sspp_8
+	multirect_mode[0]=none
+	multirect_index[0]=solo
+	src[0]=1440x2560+0+0
+	dst[0]=1440x2560+0+0
+plane[43]: plane-1
+	crtc=(null)
+	fb=0
+	crtc-pos=0x0+0+0
+	src-pos=0.000000x0.000000+0.000000+0.000000
+	rotation=1
+	normalized-zpos=0
+	color-encoding=ITU-R BT.601 YCbCr
+	color-range=YCbCr limited range
+	color_mgmt_changed=0
+	color-pipeline=0
+	stage=0
+plane[49]: plane-2
+	crtc=(null)
+	fb=0
+	crtc-pos=0x0+0+0
+	src-pos=0.000000x0.000000+0.000000+0.000000
+	rotation=1
+	normalized-zpos=0
+	color-encoding=ITU-R BT.601 YCbCr
+	color-range=YCbCr limited range
+	color_mgmt_changed=0
+	color-pipeline=0
+	stage=0
+plane[55]: plane-3
+	crtc=(null)
+	fb=0
+	crtc-pos=0x0+0+0
+	src-pos=0.000000x0.000000+0.000000+0.000000
+	rotation=1
+	normalized-zpos=0
+	color-encoding=ITU-R BT.601 YCbCr
+	color-range=YCbCr limited range
+	color_mgmt_changed=0
+	color-pipeline=0
+	stage=0
+plane[61]: plane-4
+	crtc=(null)
+	fb=0
+	crtc-pos=0x0+0+0
+	src-pos=0.000000x0.000000+0.000000+0.000000
+	rotation=1
+	normalized-zpos=0
+	color-encoding=ITU-R BT.601 YCbCr
+	color-range=YCbCr limited range
+	color_mgmt_changed=0
+	color-pipeline=0
+	stage=0
+plane[67]: plane-5
+	crtc=(null)
+	fb=0
+	crtc-pos=0x0+0+0
+	src-pos=0.000000x0.000000+0.000000+0.000000
+	rotation=1
+	normalized-zpos=0
+	color-encoding=ITU-R BT.601 YCbCr
+	color-range=YCbCr limited range
+	color_mgmt_changed=0
+	color-pipeline=0
+	stage=0
+plane[73]: plane-6
+	crtc=(null)
+	fb=0
+	crtc-pos=0x0+0+0
+	src-pos=0.000000x0.000000+0.000000+0.000000
+	rotation=1
+	normalized-zpos=0
+	color-encoding=ITU-R BT.601 YCbCr
+	color-range=YCbCr limited range
+	color_mgmt_changed=0
+	color-pipeline=0
+	stage=0
+plane[79]: plane-7
+	crtc=(null)
+	fb=0
+	crtc-pos=0x0+0+0
+	src-pos=0.000000x0.000000+0.000000+0.000000
+	rotation=1
+	normalized-zpos=0
+	color-encoding=ITU-R BT.601 YCbCr
+	color-range=YCbCr limited range
+	color_mgmt_changed=0
+	color-pipeline=0
+	stage=0
+crtc[85]: crtc-0
+	enable=1
+	active=1
+	self_refresh_active=0
+	planes_changed=1
+	mode_changed=0
+	active_changed=0
+	connectors_changed=0
+	color_mgmt_changed=0
+	plane_mask=1
+	connector_mask=1
+	encoder_mask=1
+	mode: "1440x2560": 60 274333 1440 1544 1556 1592 2560 2716 2717 2872 0x48 0x0
+	background_color=ffff000000000000
+	lm[0]=0
+	ctl[0]=1
+	lm[1]=1
+	ctl[1]=1
+connector[36]: DSI-1
+	crtc=crtc-0
+	self_refresh_aware=0
+	interlace_allowed=0
+	ycbcr_420_allowed=0
+	max_requested_bpc=0
+	colorspace=Default
+resource mapping:
+	pingpong=85 85 # # - - - - - - - - - 
+	mixer=85 85 # - - # - - 
+	ctl=# 85 # # # - - - 
+	dspp=# # - - - - - - 
+	dsc=85 85 - - - - - - 
+	cdm=# 
+	sspp=# # # # - - - - 85 # # # - - - - 
+	cwb=- - - - 
+
+### crtc-0/status
+crtc:85 width:1440 height:2560
+
+	mixer:0 ctl:1 width:720 height:2560
+	mixer:1 ctl:1 width:720 height:2560
+
+	plane:37 stage:1
+	fb:86 image format:XR24 wxh:1440x2560 cpp[0]:4 cpp[1]:0 cpp[2]:0 cpp[3]:0 
+	modifier:       0 
+	pitches[0]:    5760 pitches[1]:       0 pitches[2]:       0 pitches[3]:       0 
+	offsets[0]:       0 offsets[1]:       0 offsets[2]:       0 offsets[3]:       0 
+	src_x:   0 src_y:   0 src_w:94371840 src_h:167772160
+	dst x:   0 dst_y:   0 dst_w:1440 dst_h:2560
+	sspp[0]:sspp_8
+	multirect[0]: mode: 0 index: 0
+
+vblank fps:34 count:15946 total:461713ms total_framecount:3381
+
+### encoder-0/status
+intf:1  wb:-1  vsync:   22157     underrun:       0    frame_done_cnt:0mode: INTF_MODE_CMD
+
+### core_irq
+IRQ=[0, 8] count:3381 cb:dpu_encoder_phys_cmd_pp_tx_done_irq
+IRQ=[0, 12] count:22158 cb:dpu_encoder_phys_cmd_te_rd_ptr_irq
+IRQ=[0, 26] count:0 cb:dpu_encoder_phys_cmd_underrun_irq
+
+### /proc/interrupts (display/pmic)
+  35:          0          0          0          0          0          0          0          0  pmic_arb 64888905 Edge      lab-short-circuit
+  37:          0          0          0          0          0          0          0          0  pmic_arb 64766030 Edge      ibb-short-circuit
+  86:          0          0          0          0          0          0          0          0  pmic_arb 64503884 Edge      wled_short_irq
+  87:          1          0          0          0          0          0          0          0  pmic_arb 64495692 Edge      wled_ovp_irq
+ 111:      25539          0          0          0          0          0          0          0  msm_mdss    0 Edge      msm
+ 112:       3455          0          0          0          0          0          0          0  msm_mdss    4 Edge      dsi_isr
+
+### tlmm gpio10/94
+ gpio10  : in  low  func1 2mA no pull
+ gpio94  : out high func0 8mA no pull
+ gpio10: in   high normal  vin-0 pull-up 30uA                push-pull  no      atest-1 dtest-0
+ gpio10: in   low  normal  vin-0 pull-down 10uA              push-pull  low     atest-1 dtest-0
+pin 10 (GPIO_10): device c994000.dsi function mdp_vsync_a group gpio10
+pin 94 (GPIO_94): device c994000.dsi function gpio group gpio94
+
+### backlight
+brightness=4095
+actual_brightness=4095
+max_brightness=4095
+bl_power=0
+type=raw

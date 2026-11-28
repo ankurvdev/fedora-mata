@@ -1,0 +1,1131 @@
+[ 1083.956623] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04319000, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1083.956634] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1083.956645] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1083.956669] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0431f800, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1083.956679] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1083.956690] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1088.256128] kauditd_printk_skb: 36 callbacks suppressed
+[ 1088.256143] audit: type=2407 audit(1793334953.010:3674): pid=15333 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-server cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=15334 suid=74 rport=43198 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1088.256321] audit: type=2407 audit(1793334953.010:3675): pid=15333 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-client cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=15334 suid=74 rport=43198 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1088.349583] audit: type=1100 audit(1793334953.106:3676): pid=15333 uid=0 auid=4294967295 ses=4294967295 msg='op=pubkey_auth grantors=auth-key acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1088.349641] audit: type=2404 audit(1793334953.106:3677): pid=15333 uid=0 auid=4294967295 ses=4294967295 msg='op=negotiate kind=auth-key fp=SHA256:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:b7:a4 exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1088.362019] audit: type=1101 audit(1793334953.118:3678): pid=15333 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1088.363526] audit: type=2404 audit(1793334953.118:3679): pid=15333 uid=0 auid=4294967295 ses=4294967295 msg='op=destroy kind=session fp=? direction=both spid=15334 suid=74 rport=43198 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1088.371687] audit: type=1103 audit(1793334953.126:3680): pid=15333 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_env,pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1088.371957] audit: type=1006 audit(1793334953.126:3681): pid=15333 uid=0 old-auid=4294967295 auid=0 tty=(none) old-ses=4294967295 ses=150 res=1
+[ 1088.371984] audit: type=1300 audit(1793334953.126:3681): arch=c00000b7 syscall=64 success=yes exit=1 a0=6 a1=ffffd579e250 a2=1 a3=0 items=0 ppid=1126 pid=15333 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=150 comm="sshd-session" exe="/usr/libexec/openssh/sshd-session" key=(null)
+[ 1088.372000] audit: type=1327 audit(1793334953.126:3681): proctitle=737368642D73657373696F6E3A20726F6F74205B707269765D
+[ 1088.960169] arm_smmu_context_fault: 314888 callbacks suppressed
+[ 1088.960185] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042c2d00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1088.960213] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1088.960224] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1088.960255] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042cfd00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1088.960265] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1088.960276] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1088.960300] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042d6b00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1088.960311] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1088.960322] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1088.960349] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042dd200, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1088.960361] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1088.960372] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1088.960398] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042e4300, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1088.960409] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1088.960421] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1088.960448] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042eb100, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1088.960459] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1088.960470] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1088.960496] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042f1a00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1088.960506] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1088.960517] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1088.960543] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042f8400, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1088.960555] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1088.960565] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1088.960591] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042fed00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1088.960602] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1088.960614] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1088.960641] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04305f00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1088.960652] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1088.960663] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1093.964143] arm_smmu_context_fault: 314204 callbacks suppressed
+[ 1093.964161] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042aa200, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1093.964193] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1093.964205] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1093.964235] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042b7800, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1093.964247] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1093.964258] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1093.964285] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042bef00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1093.964296] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1093.964309] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1093.964336] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042c5f00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1093.964347] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1093.964358] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1093.964385] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042ccc00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1093.964397] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1093.964409] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1093.964436] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042d3d00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1093.964448] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1093.964460] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1093.964486] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042daf00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1093.964498] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1093.964510] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1093.964537] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042e1d00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1093.964548] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1093.964560] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1093.964588] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042e8e00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1093.964600] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1093.964612] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1093.964640] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042f0000, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1093.964653] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1093.964664] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1094.922477] kauditd_printk_skb: 13 callbacks suppressed
+[ 1094.922486] audit: type=2407 audit(1793334959.678:3695): pid=15435 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-server cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=15436 suid=74 rport=49254 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1094.922673] audit: type=2407 audit(1793334959.678:3696): pid=15435 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-client cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=15436 suid=74 rport=49254 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1095.021983] audit: type=1100 audit(1793334959.778:3697): pid=15435 uid=0 auid=4294967295 ses=4294967295 msg='op=pubkey_auth grantors=auth-key acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1095.022012] audit: type=2404 audit(1793334959.778:3698): pid=15435 uid=0 auid=4294967295 ses=4294967295 msg='op=negotiate kind=auth-key fp=SHA256:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:b7:a4 exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1095.030901] audit: type=1101 audit(1793334959.786:3699): pid=15435 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1095.031103] audit: type=2404 audit(1793334959.786:3700): pid=15435 uid=0 auid=4294967295 ses=4294967295 msg='op=destroy kind=session fp=? direction=both spid=15436 suid=74 rport=49254 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1095.035725] audit: type=1103 audit(1793334959.790:3701): pid=15435 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_env,pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1095.035792] audit: type=1006 audit(1793334959.790:3702): pid=15435 uid=0 old-auid=4294967295 auid=0 tty=(none) old-ses=4294967295 ses=151 res=1
+[ 1095.035815] audit: type=1300 audit(1793334959.790:3702): arch=c00000b7 syscall=64 success=yes exit=1 a0=6 a1=ffffee1c87d0 a2=1 a3=0 items=0 ppid=1126 pid=15435 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=151 comm="sshd-session" exe="/usr/libexec/openssh/sshd-session" key=(null)
+[ 1095.035829] audit: type=1327 audit(1793334959.790:3702): proctitle=737368642D73657373696F6E3A20726F6F74205B707269765D
+[ 1098.968135] arm_smmu_context_fault: 320253 callbacks suppressed
+[ 1098.968151] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04292000, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1098.968239] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1098.968251] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1098.968286] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042a8800, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1098.968297] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1098.968311] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1098.968356] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042b1400, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1098.968372] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1098.968383] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1098.968412] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042ba700, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1098.968445] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1098.968456] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1098.968538] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042c4a00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1098.968555] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1098.968567] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1098.968602] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042d4b00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1098.968612] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1098.968623] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1098.968648] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042db900, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1098.968662] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1098.968679] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1098.968713] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042e4300, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1098.968728] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1098.968739] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1098.968772] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042ece00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1098.968783] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1098.968794] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1098.968823] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042f3700, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1098.968834] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1098.968846] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1103.972102] arm_smmu_context_fault: 322273 callbacks suppressed
+[ 1103.972118] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04279400, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1103.972145] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1103.972156] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1103.972190] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04285600, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1103.972201] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1103.972211] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1103.972238] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0428d200, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1103.972249] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1103.972260] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1103.972286] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04293d00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1103.972297] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1103.972308] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1103.972334] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0429a600, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1103.972346] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1103.972357] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1103.972383] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042a1300, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1103.972394] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1103.972405] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1103.972431] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042a7c00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1103.972443] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1103.972454] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1103.972481] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042aec00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1103.972493] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1103.972504] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1103.972530] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042b5a00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1103.972542] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1103.972552] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1103.972579] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042bc500, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1103.972590] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1103.972601] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1108.976072] arm_smmu_context_fault: 325087 callbacks suppressed
+[ 1108.976089] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0425f600, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1108.976118] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1108.976130] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1108.976159] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0426c700, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1108.976169] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1108.976180] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1108.976207] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04273000, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1108.976218] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1108.976229] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1108.976256] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04279c00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1108.976267] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1108.976278] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1108.976304] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04280a00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1108.976314] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1108.976326] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1108.976353] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04287300, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1108.976363] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1108.976374] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1108.976400] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0428df00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1108.976411] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1108.976423] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1108.976449] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04294c00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1108.976460] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1108.976471] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1108.976498] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0429b600, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1108.976508] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1108.976519] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1108.976544] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x042a1e00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1108.976555] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1108.976565] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1109.356745] kauditd_printk_skb: 36 callbacks suppressed
+[ 1109.356764] audit: type=2407 audit(1793334974.110:3737): pid=15628 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-server cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=15629 suid=74 rport=39758 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1109.356833] audit: type=2407 audit(1793334974.114:3738): pid=15628 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-client cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=15629 suid=74 rport=39758 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1109.454936] audit: type=1100 audit(1793334974.210:3739): pid=15628 uid=0 auid=4294967295 ses=4294967295 msg='op=pubkey_auth grantors=auth-key acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1109.454968] audit: type=2404 audit(1793334974.210:3740): pid=15628 uid=0 auid=4294967295 ses=4294967295 msg='op=negotiate kind=auth-key fp=SHA256:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:b7:a4 exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1109.463376] audit: type=1101 audit(1793334974.218:3741): pid=15628 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1109.465183] audit: type=2404 audit(1793334974.222:3742): pid=15628 uid=0 auid=4294967295 ses=4294967295 msg='op=destroy kind=session fp=? direction=both spid=15629 suid=74 rport=39758 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1109.472231] audit: type=1103 audit(1793334974.230:3743): pid=15628 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_env,pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1109.472875] audit: type=1006 audit(1793334974.230:3744): pid=15628 uid=0 old-auid=4294967295 auid=0 tty=(none) old-ses=4294967295 ses=153 res=1
+[ 1109.472890] audit: type=1300 audit(1793334974.230:3744): arch=c00000b7 syscall=64 success=yes exit=1 a0=6 a1=ffffdadfd260 a2=1 a3=0 items=0 ppid=1126 pid=15628 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=153 comm="sshd-session" exe="/usr/libexec/openssh/sshd-session" key=(null)
+[ 1109.472905] audit: type=1327 audit(1793334974.230:3744): proctitle=737368642D73657373696F6E3A20726F6F74205B707269765D
+[ 1113.980059] arm_smmu_context_fault: 320103 callbacks suppressed
+[ 1113.980078] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04247e00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1113.980106] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1113.980117] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1113.980143] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04254a00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1113.980154] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1113.980165] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1113.980192] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0425b200, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1113.980203] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1113.980215] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1113.980240] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04262300, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1113.980252] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1113.980262] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1113.980288] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04268b00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1113.980299] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1113.980309] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1113.980335] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0426f400, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1113.980346] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1113.980357] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1113.980383] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04275e00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1113.980394] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1113.980405] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1113.980432] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0427c800, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1113.980443] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1113.980454] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1113.980480] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04283300, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1113.980491] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1113.980502] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1113.980528] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04289f00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1113.980539] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1113.980550] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1118.984033] arm_smmu_context_fault: 320399 callbacks suppressed
+[ 1118.984052] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0422ea00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1118.984079] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1118.984090] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1118.984117] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0423b800, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1118.984128] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1118.984138] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1118.984163] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04241c00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1118.984174] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1118.984185] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1118.984212] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04248700, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1118.984223] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1118.984234] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1118.984259] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0424f200, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1118.984270] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1118.984281] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1118.984308] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04255f00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1118.984319] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1118.984330] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1118.984356] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0425c800, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1118.984366] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1118.984377] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1118.984402] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04263100, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1118.984413] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1118.984424] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1118.984450] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04269a00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1118.984462] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1118.984472] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1118.984499] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04270400, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1118.984511] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1118.984521] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1119.893054] kauditd_printk_skb: 13 callbacks suppressed
+[ 1119.893066] audit: type=2407 audit(1793334984.650:3758): pid=15756 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-server cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=15757 suid=74 rport=52216 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1119.893150] audit: type=2407 audit(1793334984.650:3759): pid=15756 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-client cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=15757 suid=74 rport=52216 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1119.981438] audit: type=1100 audit(1793334984.738:3760): pid=15756 uid=0 auid=4294967295 ses=4294967295 msg='op=pubkey_auth grantors=auth-key acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1119.981467] audit: type=2404 audit(1793334984.738:3761): pid=15756 uid=0 auid=4294967295 ses=4294967295 msg='op=negotiate kind=auth-key fp=SHA256:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:b7:a4 exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1119.993623] audit: type=1101 audit(1793334984.750:3762): pid=15756 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1119.994056] audit: type=2404 audit(1793334984.750:3763): pid=15756 uid=0 auid=4294967295 ses=4294967295 msg='op=destroy kind=session fp=? direction=both spid=15757 suid=74 rport=52216 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1119.999952] audit: type=1103 audit(1793334984.754:3764): pid=15756 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_env,pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1120.000362] audit: type=1006 audit(1793334984.758:3765): pid=15756 uid=0 old-auid=4294967295 auid=0 tty=(none) old-ses=4294967295 ses=154 res=1
+[ 1120.000385] audit: type=1300 audit(1793334984.758:3765): arch=c00000b7 syscall=64 success=yes exit=1 a0=6 a1=ffffd7879600 a2=1 a3=0 items=0 ppid=1126 pid=15756 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=154 comm="sshd-session" exe="/usr/libexec/openssh/sshd-session" key=(null)
+[ 1120.000407] audit: type=1327 audit(1793334984.758:3765): proctitle=737368642D73657373696F6E3A20726F6F74205B707269765D
+[ 1123.988002] arm_smmu_context_fault: 324251 callbacks suppressed
+[ 1123.988021] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04214700, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1123.988052] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1123.988065] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1123.988094] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04222600, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1123.988106] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1123.988119] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1123.988147] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04229e00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1123.988160] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1123.988172] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1123.988202] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04231600, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1123.988214] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1123.988226] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1123.988254] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04238c00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1123.988266] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1123.988278] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1123.988306] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0423fe00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1123.988318] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1123.988330] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1123.988359] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04247000, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1123.988371] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1123.988384] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1123.988413] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0424e800, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1123.988425] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1123.988437] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1123.988466] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04256000, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1123.988478] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1123.988491] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1123.988520] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0425d800, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1123.988533] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1123.988544] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1128.991981] arm_smmu_context_fault: 319622 callbacks suppressed
+[ 1128.991997] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041fc200, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1128.992025] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1128.992036] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1128.992064] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04208b00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1128.992076] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1128.992088] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1128.992115] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0420fb00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1128.992126] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1128.992137] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1128.992163] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04216600, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1128.992175] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1128.992185] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1128.992212] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0421d200, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1128.992223] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1128.992234] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1128.992261] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04224000, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1128.992272] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1128.992283] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1128.992310] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0422ae00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1128.992321] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1128.992332] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1128.992358] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04231900, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1128.992368] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1128.992379] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1128.992406] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04238000, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1128.992417] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1128.992428] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1128.992454] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0423eb00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1128.992464] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1128.992475] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1130.562552] kauditd_printk_skb: 13 callbacks suppressed
+[ 1130.562560] audit: type=2407 audit(1793334995.318:3779): pid=15884 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-server cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=15885 suid=74 rport=42736 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1130.562796] audit: type=2407 audit(1793334995.318:3780): pid=15884 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-client cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=15885 suid=74 rport=42736 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1130.671200] audit: type=1100 audit(1793334995.426:3781): pid=15884 uid=0 auid=4294967295 ses=4294967295 msg='op=pubkey_auth grantors=auth-key acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1130.671227] audit: type=2404 audit(1793334995.426:3782): pid=15884 uid=0 auid=4294967295 ses=4294967295 msg='op=negotiate kind=auth-key fp=SHA256:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:b7:a4 exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1130.682371] audit: type=1101 audit(1793334995.438:3783): pid=15884 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1130.682697] audit: type=2404 audit(1793334995.438:3784): pid=15884 uid=0 auid=4294967295 ses=4294967295 msg='op=destroy kind=session fp=? direction=both spid=15885 suid=74 rport=42736 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1130.686943] audit: type=1103 audit(1793334995.442:3785): pid=15884 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_env,pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1130.687044] audit: type=1006 audit(1793334995.442:3786): pid=15884 uid=0 old-auid=4294967295 auid=0 tty=(none) old-ses=4294967295 ses=155 res=1
+[ 1130.687055] audit: type=1300 audit(1793334995.442:3786): arch=c00000b7 syscall=64 success=yes exit=1 a0=6 a1=ffffea6edd10 a2=1 a3=0 items=0 ppid=1126 pid=15884 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=155 comm="sshd-session" exe="/usr/libexec/openssh/sshd-session" key=(null)
+[ 1130.687065] audit: type=1327 audit(1793334995.442:3786): proctitle=737368642D73657373696F6E3A20726F6F74205B707269765D
+[ 1133.995956] arm_smmu_context_fault: 321060 callbacks suppressed
+[ 1133.995973] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041e3400, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1133.996001] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1133.996013] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1133.996041] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041efc00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1133.996051] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1133.996062] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1133.996087] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041f6500, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1133.996097] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1133.996107] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1133.996132] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041fc800, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1133.996143] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1133.996154] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1133.996179] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04203500, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1133.996190] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1133.996201] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1133.996226] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04209900, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1133.996238] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1133.996249] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1133.996275] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04210900, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1133.996287] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1133.996297] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1133.996321] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04216e00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1133.996331] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1133.996341] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1133.996367] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0421d000, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1133.996377] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1133.996387] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1133.996414] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04223600, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1133.996425] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1133.996436] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1137.615117] kauditd_printk_skb: 13 callbacks suppressed
+[ 1137.615143] audit: type=2407 audit(1793335002.370:3800): pid=15977 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-server cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=15978 suid=74 rport=42740 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1137.615585] audit: type=2407 audit(1793335002.370:3801): pid=15977 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-client cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=15978 suid=74 rport=42740 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1137.714508] audit: type=1100 audit(1793335002.470:3802): pid=15977 uid=0 auid=4294967295 ses=4294967295 msg='op=pubkey_auth grantors=auth-key acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1137.714545] audit: type=2404 audit(1793335002.470:3803): pid=15977 uid=0 auid=4294967295 ses=4294967295 msg='op=negotiate kind=auth-key fp=SHA256:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:b7:a4 exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1137.729569] audit: type=1101 audit(1793335002.486:3804): pid=15977 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1137.730707] audit: type=2404 audit(1793335002.486:3805): pid=15977 uid=0 auid=4294967295 ses=4294967295 msg='op=destroy kind=session fp=? direction=both spid=15978 suid=74 rport=42740 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1137.735311] audit: type=1103 audit(1793335002.490:3806): pid=15977 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_env,pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1137.736672] audit: type=1006 audit(1793335002.490:3807): pid=15977 uid=0 old-auid=4294967295 auid=0 tty=(none) old-ses=4294967295 ses=156 res=1
+[ 1137.736737] audit: type=1300 audit(1793335002.490:3807): arch=c00000b7 syscall=64 success=yes exit=1 a0=6 a1=ffffd0e18c80 a2=1 a3=0 items=0 ppid=1126 pid=15977 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=156 comm="sshd-session" exe="/usr/libexec/openssh/sshd-session" key=(null)
+[ 1137.736756] audit: type=1327 audit(1793335002.490:3807): proctitle=737368642D73657373696F6E3A20726F6F74205B707269765D
+[ 1138.999938] arm_smmu_context_fault: 321141 callbacks suppressed
+[ 1138.999957] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041cad00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1138.999986] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1138.999998] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1139.000029] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041d7e00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1139.000040] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1139.000051] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1139.000078] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041df100, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1139.000089] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1139.000100] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1139.000123] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041e5a00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1139.000134] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1139.000145] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1139.000171] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041ec000, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1139.000182] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1139.000193] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1139.000218] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041f2c00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1139.000229] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1139.000240] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1139.000267] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041f9600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1139.000278] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1139.000288] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1139.000313] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041ffe00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1139.000324] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1139.000334] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1139.000368] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04206a00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1139.000379] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1139.000390] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1139.000418] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0420eb00, fsynr=0x22, cbfrsynra=0x0, cb=0
+[ 1139.000429] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1139.000439] arm-smmu cd00000.iommu: FSYNR0 = 00000022 [S1CBNDX=0 PNU PLVL=2]
+[ 1143.159217] kauditd_printk_skb: 13 callbacks suppressed
+[ 1143.159236] audit: type=2407 audit(1793335007.914:3821): pid=16069 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-server cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=16070 suid=74 rport=56684 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1143.159270] audit: type=2407 audit(1793335007.914:3822): pid=16069 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-client cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=16070 suid=74 rport=56684 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1143.267563] audit: type=1100 audit(1793335008.022:3823): pid=16069 uid=0 auid=4294967295 ses=4294967295 msg='op=pubkey_auth grantors=auth-key acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1143.267599] audit: type=2404 audit(1793335008.022:3824): pid=16069 uid=0 auid=4294967295 ses=4294967295 msg='op=negotiate kind=auth-key fp=SHA256:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:b7:a4 exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1143.280008] audit: type=1101 audit(1793335008.034:3825): pid=16069 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1143.280517] audit: type=2404 audit(1793335008.038:3826): pid=16069 uid=0 auid=4294967295 ses=4294967295 msg='op=destroy kind=session fp=? direction=both spid=16070 suid=74 rport=56684 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1143.287261] audit: type=1103 audit(1793335008.042:3827): pid=16069 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_env,pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1143.287293] audit: type=1006 audit(1793335008.042:3828): pid=16069 uid=0 old-auid=4294967295 auid=0 tty=(none) old-ses=4294967295 ses=157 res=1
+[ 1143.287318] audit: type=1300 audit(1793335008.042:3828): arch=c00000b7 syscall=64 success=yes exit=1 a0=6 a1=ffffc85434c0 a2=1 a3=0 items=0 ppid=1126 pid=16069 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=157 comm="sshd-session" exe="/usr/libexec/openssh/sshd-session" key=(null)
+[ 1143.287338] audit: type=1327 audit(1793335008.042:3828): proctitle=737368642D73657373696F6E3A20726F6F74205B707269765D
+[ 1144.003913] arm_smmu_context_fault: 318084 callbacks suppressed
+[ 1144.003930] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041b1000, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1144.003967] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1144.003980] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1144.004004] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041bf800, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1144.004014] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1144.004025] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1144.004075] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041c5a00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1144.004085] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1144.004096] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1144.004120] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041cf800, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1144.004130] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1144.004140] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1144.004164] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041d5c00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1144.004174] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1144.004184] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1144.004223] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041ddf00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1144.004233] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1144.004243] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1144.004267] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041e4000, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1144.004277] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1144.004288] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1144.004317] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041ea600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1144.004327] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1144.004338] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1144.004362] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041f1200, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1144.004372] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1144.004383] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1144.004410] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041f7600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1144.004420] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1144.004430] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1149.007889] arm_smmu_context_fault: 322900 callbacks suppressed
+[ 1149.007904] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04198300, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1149.007932] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1149.007944] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1149.007969] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041a5000, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1149.007979] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1149.007990] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1149.008014] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041ab500, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1149.008024] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1149.008035] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1149.008079] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041b1700, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1149.008089] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1149.008099] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1149.008124] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041ba600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1149.008135] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1149.008145] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1149.008203] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041c0e00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1149.008214] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1149.008224] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1149.008249] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041cbc00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1149.008260] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1149.008270] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1149.008294] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041d2200, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1149.008304] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1149.008315] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1149.008340] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041d8600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1149.008350] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1149.008361] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1149.008386] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041dee00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1149.008397] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1149.008407] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1153.682830] kauditd_printk_skb: 36 callbacks suppressed
+[ 1153.682844] audit: type=2407 audit(1793335018.438:3863): pid=16226 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-server cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=16227 suid=74 rport=48840 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1153.682879] audit: type=2407 audit(1793335018.438:3864): pid=16226 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-client cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=16227 suid=74 rport=48840 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1153.771395] audit: type=1100 audit(1793335018.526:3865): pid=16226 uid=0 auid=4294967295 ses=4294967295 msg='op=pubkey_auth grantors=auth-key acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1153.771443] audit: type=2404 audit(1793335018.526:3866): pid=16226 uid=0 auid=4294967295 ses=4294967295 msg='op=negotiate kind=auth-key fp=SHA256:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:b7:a4 exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1153.783488] audit: type=1101 audit(1793335018.538:3867): pid=16226 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1153.783859] audit: type=2404 audit(1793335018.538:3868): pid=16226 uid=0 auid=4294967295 ses=4294967295 msg='op=destroy kind=session fp=? direction=both spid=16227 suid=74 rport=48840 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1153.788352] audit: type=1103 audit(1793335018.546:3869): pid=16226 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_env,pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1153.788510] audit: type=1006 audit(1793335018.546:3870): pid=16226 uid=0 old-auid=4294967295 auid=0 tty=(none) old-ses=4294967295 ses=159 res=1
+[ 1153.788522] audit: type=1300 audit(1793335018.546:3870): arch=c00000b7 syscall=64 success=yes exit=1 a0=6 a1=ffffcea55aa0 a2=1 a3=0 items=0 ppid=1126 pid=16226 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=159 comm="sshd-session" exe="/usr/libexec/openssh/sshd-session" key=(null)
+[ 1153.788533] audit: type=1327 audit(1793335018.546:3870): proctitle=737368642D73657373696F6E3A20726F6F74205B707269765D
+[ 1154.011875] arm_smmu_context_fault: 328795 callbacks suppressed
+[ 1154.011905] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04180400, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1154.011954] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1154.011968] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1154.011997] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04192f00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1154.012008] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1154.012018] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1154.012052] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04199a00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1154.012063] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1154.012073] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1154.012099] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041a1400, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1154.012109] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1154.012120] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1154.012145] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041a7a00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1154.012155] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1154.012166] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1154.012192] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041ae400, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1154.012202] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1154.012213] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1154.012237] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041b4b00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1154.012247] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1154.012258] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1154.012284] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041bae00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1154.012296] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1154.012306] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1154.012332] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041c1d00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1154.012343] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1154.012353] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1154.012377] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041c8000, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1154.012387] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1154.012397] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1159.015845] arm_smmu_context_fault: 315713 callbacks suppressed
+[ 1159.015861] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04167600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1159.015889] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1159.015900] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1159.015925] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04173a00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1159.015936] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1159.015947] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1159.015975] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0417a200, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1159.015986] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1159.015996] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1159.016022] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04181200, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1159.016033] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1159.016043] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1159.016069] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04187900, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1159.016080] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1159.016090] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1159.016116] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0418e300, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1159.016126] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1159.016137] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1159.016163] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04194900, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1159.016174] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1159.016184] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1159.016217] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0419b000, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1159.016228] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1159.016238] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1159.016270] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041a2800, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1159.016281] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1159.016291] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1159.016316] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x041a9e00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1159.016327] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1159.016337] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1164.019810] arm_smmu_context_fault: 322680 callbacks suppressed
+[ 1164.019826] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0414d000, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1164.019855] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1164.019867] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1164.019896] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04159c00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1164.019908] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1164.019919] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1164.019945] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04160c00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1164.019956] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1164.019968] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1164.019994] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04167800, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1164.020005] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1164.020016] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1164.020041] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0416e000, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1164.020052] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1164.020063] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1164.020088] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04174a00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1164.020098] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1164.020109] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1164.020136] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0417b000, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1164.020147] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1164.020157] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1164.020183] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04181c00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1164.020193] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1164.020204] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1164.020228] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04188000, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1164.020238] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1164.020249] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1164.020273] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0418e600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1164.020284] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1164.020294] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1164.357098] kauditd_printk_skb: 13 callbacks suppressed
+[ 1164.357107] audit: type=2407 audit(1793335029.114:3884): pid=16354 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-server cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=16355 suid=74 rport=54244 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1164.358602] audit: type=2407 audit(1793335029.114:3885): pid=16354 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-client cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=16355 suid=74 rport=54244 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1164.462643] audit: type=1100 audit(1793335029.218:3886): pid=16354 uid=0 auid=4294967295 ses=4294967295 msg='op=pubkey_auth grantors=auth-key acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1164.462669] audit: type=2404 audit(1793335029.218:3887): pid=16354 uid=0 auid=4294967295 ses=4294967295 msg='op=negotiate kind=auth-key fp=SHA256:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:b7:a4 exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1164.478094] audit: type=1101 audit(1793335029.234:3888): pid=16354 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1164.478132] audit: type=2404 audit(1793335029.234:3889): pid=16354 uid=0 auid=4294967295 ses=4294967295 msg='op=destroy kind=session fp=? direction=both spid=16355 suid=74 rport=54244 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1164.480588] audit: type=1103 audit(1793335029.238:3890): pid=16354 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_env,pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1164.480715] audit: type=1006 audit(1793335029.238:3891): pid=16354 uid=0 old-auid=4294967295 auid=0 tty=(none) old-ses=4294967295 ses=160 res=1
+[ 1164.480725] audit: type=1300 audit(1793335029.238:3891): arch=c00000b7 syscall=64 success=yes exit=1 a0=6 a1=ffffc889a9c0 a2=1 a3=0 items=0 ppid=1126 pid=16354 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=160 comm="sshd-session" exe="/usr/libexec/openssh/sshd-session" key=(null)
+[ 1164.480733] audit: type=1327 audit(1793335029.238:3891): proctitle=737368642D73657373696F6E3A20726F6F74205B707269765D
+[ 1169.023790] arm_smmu_context_fault: 300145 callbacks suppressed
+[ 1169.023808] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04134600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1169.023838] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1169.023849] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1169.023878] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04141600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1169.023889] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1169.023900] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1169.023925] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04148400, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1169.023936] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1169.023947] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1169.023972] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0414ef00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1169.023983] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1169.023994] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1169.024020] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04155600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1169.024030] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1169.024042] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1169.024067] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0415c200, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1169.024078] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1169.024089] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1169.024114] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04162600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1169.024125] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1169.024136] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1169.024160] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04169000, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1169.024171] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1169.024181] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1169.024207] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0416f600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1169.024218] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1169.024228] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1169.024254] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04175e00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1169.024265] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1169.024276] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1174.027771] arm_smmu_context_fault: 319069 callbacks suppressed
+[ 1174.027790] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0411c400, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1174.027820] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1174.027831] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1174.027859] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04129400, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1174.027871] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1174.027882] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1174.027909] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04130800, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1174.027920] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1174.027931] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1174.027957] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04137200, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1174.027968] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1174.027978] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1174.028004] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0413da00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1174.028015] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1174.028025] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1174.028051] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04144300, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1174.028061] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1174.028072] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1174.028098] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0414aa00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1174.028108] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1174.028118] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1174.028146] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04151500, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1174.028157] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1174.028168] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1174.028193] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04157e00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1174.028204] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1174.028215] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1174.028241] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0415e800, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1174.028252] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1174.028263] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1174.907474] kauditd_printk_skb: 13 callbacks suppressed
+[ 1174.907487] audit: type=2407 audit(1793335039.662:3905): pid=16482 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-server cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=16483 suid=74 rport=50154 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1174.907519] audit: type=2407 audit(1793335039.662:3906): pid=16482 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-client cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=16483 suid=74 rport=50154 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1174.999445] audit: type=1100 audit(1793335039.754:3907): pid=16482 uid=0 auid=4294967295 ses=4294967295 msg='op=pubkey_auth grantors=auth-key acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1174.999468] audit: type=2404 audit(1793335039.754:3908): pid=16482 uid=0 auid=4294967295 ses=4294967295 msg='op=negotiate kind=auth-key fp=SHA256:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:b7:a4 exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1175.010060] audit: type=1101 audit(1793335039.766:3909): pid=16482 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1175.010867] audit: type=2404 audit(1793335039.766:3910): pid=16482 uid=0 auid=4294967295 ses=4294967295 msg='op=destroy kind=session fp=? direction=both spid=16483 suid=74 rport=50154 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1175.014972] audit: type=1103 audit(1793335039.770:3911): pid=16482 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_env,pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1175.015521] audit: type=1006 audit(1793335039.770:3912): pid=16482 uid=0 old-auid=4294967295 auid=0 tty=(none) old-ses=4294967295 ses=161 res=1
+[ 1175.015541] audit: type=1300 audit(1793335039.770:3912): arch=c00000b7 syscall=64 success=yes exit=1 a0=6 a1=ffffceed3e00 a2=1 a3=0 items=0 ppid=1126 pid=16482 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=161 comm="sshd-session" exe="/usr/libexec/openssh/sshd-session" key=(null)
+[ 1175.015556] audit: type=1327 audit(1793335039.770:3912): proctitle=737368642D73657373696F6E3A20726F6F74205B707269765D
+[ 1179.031748] arm_smmu_context_fault: 318800 callbacks suppressed
+[ 1179.031767] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04103800, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1179.031796] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1179.031808] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1179.031834] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04110700, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1179.031844] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1179.031855] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1179.031885] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04117000, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1179.031896] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1179.031907] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1179.031935] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0411e400, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1179.031946] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1179.031958] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1179.031984] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04125400, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1179.031995] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1179.032005] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1179.032031] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0412bd00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1179.032041] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1179.032052] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1179.032081] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04132600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1179.032092] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1179.032102] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1179.032127] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04139000, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1179.032138] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1179.032148] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1179.032173] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0413f800, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1179.032184] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1179.032195] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1179.032221] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04146200, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1179.032231] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1179.032242] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1184.035722] arm_smmu_context_fault: 315323 callbacks suppressed
+[ 1184.035740] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040ea400, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1184.035768] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1184.035780] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1184.035806] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040f6e00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1184.035816] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1184.035826] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1184.035854] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040fd200, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1184.035865] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1184.035876] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1184.035900] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04104100, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1184.035910] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1184.035921] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1184.035946] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0410a400, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1184.035957] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1184.035967] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1184.035992] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04110c00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1184.036003] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1184.036014] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1184.036039] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04117400, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1184.036051] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1184.036062] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1184.036086] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0411de00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1184.036098] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1184.036109] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1184.036136] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04124a00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1184.036146] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1184.036157] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1184.036182] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0412b200, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1184.036193] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1184.036203] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1185.425907] kauditd_printk_skb: 13 callbacks suppressed
+[ 1185.425932] audit: type=2407 audit(1793335050.182:3926): pid=16610 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-server cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=16611 suid=74 rport=41860 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1185.426257] audit: type=2407 audit(1793335050.182:3927): pid=16610 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-client cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=16611 suid=74 rport=41860 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1185.528246] audit: type=1100 audit(1793335050.286:3928): pid=16610 uid=0 auid=4294967295 ses=4294967295 msg='op=pubkey_auth grantors=auth-key acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1185.528322] audit: type=2404 audit(1793335050.286:3929): pid=16610 uid=0 auid=4294967295 ses=4294967295 msg='op=negotiate kind=auth-key fp=SHA256:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:b7:a4 exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1185.536625] audit: type=1101 audit(1793335050.294:3930): pid=16610 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1185.537078] audit: type=2404 audit(1793335050.294:3931): pid=16610 uid=0 auid=4294967295 ses=4294967295 msg='op=destroy kind=session fp=? direction=both spid=16611 suid=74 rport=41860 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1185.540914] audit: type=1103 audit(1793335050.298:3932): pid=16610 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_env,pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1185.541486] audit: type=1006 audit(1793335050.298:3933): pid=16610 uid=0 old-auid=4294967295 auid=0 tty=(none) old-ses=4294967295 ses=162 res=1
+[ 1185.541507] audit: type=1300 audit(1793335050.298:3933): arch=c00000b7 syscall=64 success=yes exit=1 a0=6 a1=fffffdd88890 a2=1 a3=0 items=0 ppid=1126 pid=16610 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=162 comm="sshd-session" exe="/usr/libexec/openssh/sshd-session" key=(null)
+[ 1185.541541] audit: type=1327 audit(1793335050.298:3933): proctitle=737368642D73657373696F6E3A20726F6F74205B707269765D
+[ 1189.039722] arm_smmu_context_fault: 314525 callbacks suppressed
+[ 1189.039738] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040d4c00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1189.039767] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1189.039778] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1189.039804] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040e0e00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1189.039815] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1189.039825] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1189.039852] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040e7600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1189.039863] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1189.039873] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1189.039899] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040ee000, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1189.039909] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1189.039919] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1189.039944] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040f4800, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1189.039955] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1189.039965] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1189.039989] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040faf00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1189.040000] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1189.040010] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1189.040035] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04101000, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1189.040046] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1189.040056] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1189.040080] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04107600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1189.040091] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1189.040102] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1189.040128] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0410de00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1189.040139] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1189.040150] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1189.040176] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04114a00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1189.040188] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1189.040199] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1189.559574] usb 1-1: USB disconnect, device number 2
+[ 1189.560174] usb 1-1.4: USB disconnect, device number 3
+[ 1189.560444] usb 1-1.4.1: USB disconnect, device number 9
+[ 1189.588429] usb 1-1.4.2: USB disconnect, device number 4
+[ 1189.588461] usb 1-1.4.2.1: USB disconnect, device number 6
+[ 1189.774902] xhci-hcd xhci-hcd.2.auto: remove, state 4
+[ 1189.774972] usb usb2: USB disconnect, device number 1
+[ 1189.778717] xhci-hcd xhci-hcd.2.auto: USB bus 2 deregistered
+[ 1189.778760] xhci-hcd xhci-hcd.2.auto: remove, state 1
+[ 1189.778794] usb usb1: USB disconnect, device number 1
+[ 1189.911508] [drm:_dpu_rm_dsc_alloc_fixed] [dpu error]DSC allocation failed num_dsc=0 required=2
+[ 1189.911537] [drm:dpu_rm_reserve] [dpu error]failed to reserve hw resources: -119
+[ 1189.991562] usb 1-1.4.2.3: USB disconnect, device number 8
+[ 1190.088051] r8152-cfgselector 1-1.4.2.4: USB disconnect, device number 11
+[ 1190.098084] r8152 1-1.4.2.4:1.0 enu1u4u2u4: Stop submitting intr, status -108
+[ 1190.222319] usb 1-1.4.2.5: USB disconnect, device number 10
+[ 1190.311555] usb 1-1.4.5: USB disconnect, device number 5
+[ 1190.343551] usb 1-1.4.6: USB disconnect, device number 7
+[ 1190.475733] xhci-hcd xhci-hcd.2.auto: USB bus 1 deregistered
+[ 1193.117680] [drm:_dpu_rm_dsc_alloc_fixed] [dpu error]DSC allocation failed num_dsc=0 required=2
+[ 1193.117714] [drm:dpu_rm_reserve] [dpu error]failed to reserve hw resources: -119
+[ 1194.043741] arm_smmu_context_fault: 308125 callbacks suppressed
+[ 1194.043757] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040c0800, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1194.043787] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1194.043800] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1194.043828] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040ce600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1194.043839] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1194.043850] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1194.043881] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040d5200, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1194.043892] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1194.043902] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1194.043927] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040dc800, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1194.043938] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1194.043949] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1194.043994] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040e3a00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1194.044005] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1194.044015] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1194.044047] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040ec200, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1194.044057] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1194.044068] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1194.044093] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040f3900, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1194.044104] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1194.044114] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1194.044139] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040f9f00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1194.044149] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1194.044160] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1194.044186] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x001fb800, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1194.044196] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1194.044207] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1194.044233] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04106c00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1194.044243] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1194.044254] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1195.982843] kauditd_printk_skb: 13 callbacks suppressed
+[ 1195.982857] audit: type=2407 audit(1793335060.738:3947): pid=16774 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-server cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=16775 suid=74 rport=57706 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1195.982897] audit: type=2407 audit(1793335060.738:3948): pid=16774 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-client cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=16775 suid=74 rport=57706 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1196.069656] audit: type=1100 audit(1793335060.826:3949): pid=16774 uid=0 auid=4294967295 ses=4294967295 msg='op=pubkey_auth grantors=auth-key acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1196.069705] audit: type=2404 audit(1793335060.826:3950): pid=16774 uid=0 auid=4294967295 ses=4294967295 msg='op=negotiate kind=auth-key fp=SHA256:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:b7:a4 exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1196.081124] audit: type=1101 audit(1793335060.838:3951): pid=16774 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1196.081944] audit: type=2404 audit(1793335060.838:3952): pid=16774 uid=0 auid=4294967295 ses=4294967295 msg='op=destroy kind=session fp=? direction=both spid=16775 suid=74 rport=57706 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1196.085124] audit: type=1103 audit(1793335060.842:3953): pid=16774 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_env,pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1196.085160] audit: type=1006 audit(1793335060.842:3954): pid=16774 uid=0 old-auid=4294967295 auid=0 tty=(none) old-ses=4294967295 ses=163 res=1
+[ 1196.085174] audit: type=1300 audit(1793335060.842:3954): arch=c00000b7 syscall=64 success=yes exit=1 a0=6 a1=ffffc474fc30 a2=1 a3=0 items=0 ppid=1126 pid=16774 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=163 comm="sshd-session" exe="/usr/libexec/openssh/sshd-session" key=(null)
+[ 1196.085188] audit: type=1327 audit(1793335060.842:3954): proctitle=737368642D73657373696F6E3A20726F6F74205B707269765D
+[ 1199.047756] arm_smmu_context_fault: 310517 callbacks suppressed
+[ 1199.047775] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040ad800, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1199.047806] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1199.047819] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1199.047849] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040bb800, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1199.047861] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1199.047873] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1199.047901] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040c3000, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1199.047913] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1199.047925] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1199.047953] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040ca500, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1199.047964] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1199.047976] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1199.048003] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040d1500, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1199.048015] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1199.048027] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1199.048054] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040d8600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1199.048066] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1199.048078] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1199.048105] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040df600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1199.048117] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1199.048129] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1199.048156] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040e6800, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1199.048169] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1199.048180] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1199.048207] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040edd00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1199.048219] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1199.048230] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1199.048258] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040f4a00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1199.048270] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1199.048281] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1204.051790] arm_smmu_context_fault: 309517 callbacks suppressed
+[ 1204.051805] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0409c000, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1204.051835] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1204.051851] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1204.051877] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040aa200, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1204.051887] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1204.051897] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1204.051923] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040b0600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1204.051934] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1204.051944] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1204.052033] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040b7000, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1204.052044] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1204.052054] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1204.052084] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040c6700, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1204.052094] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1204.052105] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1204.052152] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040cd400, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1204.052162] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1204.052172] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1204.052202] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040d6a00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1204.052212] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1204.052223] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1204.052246] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040dd800, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1204.052257] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1204.052267] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1204.052296] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040e3c00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1204.052307] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1204.052317] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1204.052346] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040eac00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1204.052357] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1204.052367] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1204.984226] xhci-hcd xhci-hcd.2.auto: xHCI Host Controller
+[ 1204.984256] xhci-hcd xhci-hcd.2.auto: new USB bus registered, assigned bus number 1
+[ 1204.984408] xhci-hcd xhci-hcd.2.auto: hcc params 0x0230fe65 hci version 0x110 quirks 0x0000808002000010
+[ 1204.984437] xhci-hcd xhci-hcd.2.auto: irq 123, io mem 0x0a800000
+[ 1204.984532] xhci-hcd xhci-hcd.2.auto: xHCI Host Controller
+[ 1204.984542] xhci-hcd xhci-hcd.2.auto: new USB bus registered, assigned bus number 2
+[ 1204.984551] xhci-hcd xhci-hcd.2.auto: Host supports USB 3.0 SuperSpeed
+[ 1204.986122] hub 1-0:1.0: USB hub found
+[ 1204.986148] hub 1-0:1.0: 1 port detected
+[ 1204.986335] usb usb2: We don't know the algorithms for LPM for this host, disabling LPM.
+[ 1204.986682] hub 2-0:1.0: USB hub found
+[ 1204.986701] hub 2-0:1.0: 1 port detected
+[ 1205.041009] typec_displayport port0-partner.2: DEBUG: status 0x0000001a conf 0x00000000
+[ 1205.041070] typec_displayport port0-partner.2: DEBUG: configure 0x00000406
+[ 1205.988325] usb 1-1: new high-speed USB device number 2 using xhci-hcd
+[ 1206.168793] hub 1-1:1.0: USB hub found
+[ 1206.168920] hub 1-1:1.0: 6 ports detected
+[ 1206.646810] kauditd_printk_skb: 13 callbacks suppressed
+[ 1206.646824] audit: type=2407 audit(1793335071.402:3968): pid=16911 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-server cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=16912 suid=74 rport=41602 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1206.646920] audit: type=2407 audit(1793335071.402:3969): pid=16911 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-client cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=16912 suid=74 rport=41602 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1206.756538] audit: type=1100 audit(1793335071.514:3970): pid=16911 uid=0 auid=4294967295 ses=4294967295 msg='op=pubkey_auth grantors=auth-key acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1206.756575] audit: type=2404 audit(1793335071.514:3971): pid=16911 uid=0 auid=4294967295 ses=4294967295 msg='op=negotiate kind=auth-key fp=SHA256:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:b7:a4 exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1206.767708] audit: type=1101 audit(1793335071.522:3972): pid=16911 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1206.768072] audit: type=2404 audit(1793335071.526:3973): pid=16911 uid=0 auid=4294967295 ses=4294967295 msg='op=destroy kind=session fp=? direction=both spid=16912 suid=74 rport=41602 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1206.771618] audit: type=1103 audit(1793335071.526:3974): pid=16911 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_env,pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1206.771643] audit: type=1006 audit(1793335071.526:3975): pid=16911 uid=0 old-auid=4294967295 auid=0 tty=(none) old-ses=4294967295 ses=164 res=1
+[ 1206.771661] audit: type=1300 audit(1793335071.526:3975): arch=c00000b7 syscall=64 success=yes exit=1 a0=6 a1=ffffe62d9840 a2=1 a3=0 items=0 ppid=1126 pid=16911 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=164 comm="sshd-session" exe="/usr/libexec/openssh/sshd-session" key=(null)
+[ 1206.771681] audit: type=1327 audit(1793335071.526:3975): proctitle=737368642D73657373696F6E3A20726F6F74205B707269765D
+[ 1206.811808] usb 1-1.4: new high-speed USB device number 3 using xhci-hcd
+[ 1206.970220] hub 1-1.4:1.0: USB hub found
+[ 1206.970806] hub 1-1.4:1.0: 6 ports detected
+[ 1207.360066] usb 1-1.4.2: new high-speed USB device number 4 using xhci-hcd
+[ 1207.545523] hub 1-1.4.2:1.0: USB hub found
+[ 1207.546019] hub 1-1.4.2:1.0: 5 ports detected
+[ 1207.707821] usb 1-1.4.5: new full-speed USB device number 5 using xhci-hcd
+[ 1207.821882] usb 1-1.4.5: not running at top speed; connect to a high speed hub
+[ 1207.867154] hid-generic 0003:03F0:06B6.001F: device has no listeners, quitting
+[ 1207.960017] usb 1-1.4.2.1: new low-speed USB device number 6 using xhci-hcd
+[ 1208.159920] input: LiteOn Lenovo Traditional USB Keyboard as /devices/platform/soc@0/a8f8800.usb/a800000.usb/xhci-hcd.2.auto/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.1/1-1.4.2.1:1.0/0003:17EF:6099.0020/input/input25
+[ 1208.171829] usb 1-1.4.6: new high-speed USB device number 7 using xhci-hcd
+[ 1208.252452] hid-generic 0003:17EF:6099.0020: input: USB HID v1.11 Keyboard [LiteOn Lenovo Traditional USB Keyboard] on usb-xhci-hcd.2.auto-1.4.2.1/input0
+[ 1208.258598] input: LiteOn Lenovo Traditional USB Keyboard System Control as /devices/platform/soc@0/a8f8800.usb/a800000.usb/xhci-hcd.2.auto/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.1/1-1.4.2.1:1.1/0003:17EF:6099.0021/input/input26
+[ 1208.312751] input: LiteOn Lenovo Traditional USB Keyboard Consumer Control as /devices/platform/soc@0/a8f8800.usb/a800000.usb/xhci-hcd.2.auto/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.1/1-1.4.2.1:1.1/0003:17EF:6099.0021/input/input27
+[ 1208.313319] hid-generic 0003:17EF:6099.0021: input: USB HID v1.11 Device [LiteOn Lenovo Traditional USB Keyboard] on usb-xhci-hcd.2.auto-1.4.2.1/input1
+[ 1208.379643] hid-generic 0003:05E3:0155.0022: device has no listeners, quitting
+[ 1208.439897] usb 1-1.4.2.3: new low-speed USB device number 8 using xhci-hcd
+[ 1208.604938] input: PixA琀 USB Optical Mouse as /devices/platform/soc@0/a8f8800.usb/a800000.usb/xhci-hcd.2.auto/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.3/1-1.4.2.3:1.0/0003:093A:2510.0023/input/input28
+[ 1208.605319] hid-generic 0003:093A:2510.0023: input: USB HID v1.11 Mouse [PixA琀 USB Optical Mouse] on usb-xhci-hcd.2.auto-1.4.2.3/input0
+[ 1208.703882] usb 1-1.4.2.5: new high-speed USB device number 9 using xhci-hcd
+[ 1208.890615] hid-generic 0003:05E3:0155.0024: device has no listeners, quitting
+[ 1209.055798] arm_smmu_context_fault: 310063 callbacks suppressed
+[ 1209.055812] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04087c00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1209.055839] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1209.055850] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1209.055877] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04094200, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1209.055888] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1209.055898] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1209.055923] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0409b000, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1209.055933] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1209.055943] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1209.055968] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040a1200, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1209.055979] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1209.055990] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1209.056015] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040a7a00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1209.056026] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1209.056036] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1209.056061] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040ae300, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1209.056072] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1209.056082] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1209.056109] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040b4a00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1209.056120] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1209.056130] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1209.056156] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040bb500, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1209.056166] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1209.056176] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1209.056202] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040c1900, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1209.056213] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1209.056223] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1209.056248] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040c7f00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1209.056258] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1209.056268] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1214.059817] arm_smmu_context_fault: 321929 callbacks suppressed
+[ 1214.059834] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04075500, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1214.059863] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1214.059875] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1214.059902] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04082400, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1214.059913] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1214.059923] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1214.059949] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04088c00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1214.059959] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1214.059969] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1214.059995] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0408f400, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1214.060005] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1214.060015] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1214.060045] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04095d00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1214.060056] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1214.060066] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1214.060092] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0409cc00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1214.060102] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1214.060112] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1214.060138] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040a3000, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1214.060148] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1214.060159] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1214.060184] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040a9800, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1214.060194] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1214.060205] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1214.060230] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040b0100, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1214.060241] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1214.060251] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1214.060276] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040b6400, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1214.060287] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1214.060297] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1215.458099] kauditd_printk_skb: 13 callbacks suppressed
+[ 1215.458144] audit: type=2407 audit(1793335080.214:3989): pid=17032 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-server cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=17033 suid=74 rport=37776 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1215.458915] audit: type=2407 audit(1793335080.214:3990): pid=17032 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-client cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=17033 suid=74 rport=37776 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1215.553529] audit: type=1100 audit(1793335080.310:3991): pid=17032 uid=0 auid=4294967295 ses=4294967295 msg='op=pubkey_auth grantors=auth-key acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1215.553989] audit: type=2404 audit(1793335080.310:3992): pid=17032 uid=0 auid=4294967295 ses=4294967295 msg='op=negotiate kind=auth-key fp=SHA256:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:b7:a4 exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1215.562531] audit: type=1101 audit(1793335080.318:3993): pid=17032 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1215.563093] audit: type=2404 audit(1793335080.318:3994): pid=17032 uid=0 auid=4294967295 ses=4294967295 msg='op=destroy kind=session fp=? direction=both spid=17033 suid=74 rport=37776 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1215.566435] audit: type=1103 audit(1793335080.322:3995): pid=17032 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_env,pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1215.566838] audit: type=1006 audit(1793335080.322:3996): pid=17032 uid=0 old-auid=4294967295 auid=0 tty=(none) old-ses=4294967295 ses=165 res=1
+[ 1215.567097] audit: type=1300 audit(1793335080.322:3996): arch=c00000b7 syscall=64 success=yes exit=1 a0=6 a1=ffffd5ef5960 a2=1 a3=0 items=0 ppid=1126 pid=17032 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=165 comm="sshd-session" exe="/usr/libexec/openssh/sshd-session" key=(null)
+[ 1215.567462] audit: type=1327 audit(1793335080.322:3996): proctitle=737368642D73657373696F6E3A20726F6F74205B707269765D
+[ 1219.063843] arm_smmu_context_fault: 316231 callbacks suppressed
+[ 1219.063858] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04063b00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1219.063892] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1219.063903] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1219.063934] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04070800, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1219.063945] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1219.063956] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1219.064010] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04077d00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1219.064021] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1219.064032] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1219.064057] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04082200, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1219.064067] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1219.064077] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1219.064104] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04088b00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1219.064115] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1219.064125] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1219.064157] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0408f400, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1219.064167] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1219.064178] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1219.064207] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04096600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1219.064217] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1219.064227] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1219.064257] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0409d600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1219.064267] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1219.064277] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1219.064302] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040a4500, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1219.064312] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1219.064322] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1219.064352] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x040aa800, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1219.064362] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1219.064372] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1224.067855] arm_smmu_context_fault: 319865 callbacks suppressed
+[ 1224.067872] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0404fa00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1224.067902] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1224.067913] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1224.067940] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0405c600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1224.067950] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1224.067961] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1224.067985] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04062c00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1224.067996] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1224.068007] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1224.068032] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04069200, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1224.068042] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1224.068053] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1224.068080] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0406fa00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1224.068091] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1224.068102] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1224.068128] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04076800, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1224.068139] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1224.068150] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1224.068176] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x001d8800, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1224.068186] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1224.068196] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1224.068222] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04083600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1224.068232] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1224.068243] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1224.068269] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04089e00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1224.068279] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1224.068290] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1224.068316] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04090600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1224.068326] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1224.068337] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1226.192143] usb 1-1.6: new high-speed USB device number 10 using xhci-hcd
+[ 1228.048402] kauditd_printk_skb: 36 callbacks suppressed
+[ 1228.048421] audit: type=2407 audit(1793335092.806:4031): pid=17212 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-server cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=17213 suid=74 rport=58526 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1228.049209] audit: type=2407 audit(1793335092.806:4032): pid=17212 uid=0 auid=4294967295 ses=4294967295 msg='op=start direction=from-client cipher=aes256-gcm@openssh.com ksize=256 mac=<implicit> pfs=mlkem768x25519-sha256 spid=17213 suid=74 rport=58526 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1228.147705] audit: type=1100 audit(1793335092.902:4033): pid=17212 uid=0 auid=4294967295 ses=4294967295 msg='op=pubkey_auth grantors=auth-key acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1228.147728] audit: type=2404 audit(1793335092.902:4034): pid=17212 uid=0 auid=4294967295 ses=4294967295 msg='op=negotiate kind=auth-key fp=SHA256:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:b7:a4 exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1228.158203] audit: type=1101 audit(1793335092.914:4035): pid=17212 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1228.158243] audit: type=2404 audit(1793335092.914:4036): pid=17212 uid=0 auid=4294967295 ses=4294967295 msg='op=destroy kind=session fp=? direction=both spid=17213 suid=74 rport=58526 laddr=192.168.99.197 lport=22  exe="/usr/libexec/openssh/sshd-session" hostname=? addr=192.168.99.219 terminal=? res=success'
+[ 1228.161502] audit: type=1103 audit(1793335092.918:4037): pid=17212 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_env,pam_unix acct="root" exe="/usr/libexec/openssh/sshd-session" hostname=192.168.99.219 addr=192.168.99.219 terminal=ssh res=success'
+[ 1228.161706] audit: type=1006 audit(1793335092.918:4038): pid=17212 uid=0 old-auid=4294967295 auid=0 tty=(none) old-ses=4294967295 ses=167 res=1
+[ 1228.161722] audit: type=1300 audit(1793335092.918:4038): arch=c00000b7 syscall=64 success=yes exit=1 a0=6 a1=ffffd94cc930 a2=1 a3=0 items=0 ppid=1126 pid=17212 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=167 comm="sshd-session" exe="/usr/libexec/openssh/sshd-session" key=(null)
+[ 1228.161738] audit: type=1327 audit(1793335092.918:4038): proctitle=737368642D73657373696F6E3A20726F6F74205B707269765D
+[ 1229.071878] arm_smmu_context_fault: 317143 callbacks suppressed
+[ 1229.071894] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0403d000, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1229.071923] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1229.071935] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1229.071982] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04049e00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1229.071993] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1229.072005] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1229.072030] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04053400, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1229.072040] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1229.072050] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1229.072075] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04059b00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1229.072085] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1229.072095] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1229.072125] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0405fe00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1229.072136] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1229.072146] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1229.072176] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04066f00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1229.072186] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1229.072197] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1229.072226] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0406df00, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1229.072238] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1229.072249] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1229.072278] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04075200, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1229.072289] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1229.072299] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1229.072324] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x0407c000, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1229.072334] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1229.072344] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]
+[ 1229.072369] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x04082600, fsynr=0x23, cbfrsynra=0x0, cb=0
+[ 1229.072379] arm-smmu cd00000.iommu: FSR    = 00000402 [Format=2 TF], SID=0x0
+[ 1229.072389] arm-smmu cd00000.iommu: FSYNR0 = 00000023 [S1CBNDX=0 PNU PLVL=3]

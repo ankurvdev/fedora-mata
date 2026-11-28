@@ -1,0 +1,38 @@
+Assuming the session goes well (Wi-Fi fast, battery and audio working), here's what remains, roughly in order of how much it matters for daily use:
+
+Usability gaps
+
+Touchscreen (hard): the biggest gap, since without it the phone needs a keyboard and mouse. It's driven by Qualcomm's HBTP scheme, a proprietary Android daemon, so we'd need to reverse-engineer the protocol or find another route.
+
+Suspend and battery life (medium): untested so far. Without working sleep the phone drains quickly, and this matters as soon as it's used unplugged.
+
+CPU frequency scaling and thermals (unknown to medium): not yet verified that the CPUs scale and throttle properly.
+
+Bluetooth (easy): the WCN3990's Bluetooth half has a mainline driver. It needs a serial-port node and two firmware files. Probably the quickest win left.
+
+Vibration motor (medium): the PMI8998 haptics driver isn't in mainline.
+
+Phone features
+
+Mobile data, SMS, calls (medium to hard): the modem now runs. 
+Data needs IPA plus ModemManager. 
+Calls also need voice audio routing through the DSP, the hardest part.
+
+Sensors (medium to hard):
+Sensor: accelerometer (auto-rotate)
+Sensor: proximity and light sensor sit behind the SLPI sensor DSP and need extra userspace (hexagonrpcd and libssc).
+GPS (medium): runs through the modem.
+NFC (medium)
+cameras (very hard)
+fingerprint reader (very hard: proprietary TrustZone app, likely out of reach).
+
+Connectivity
+External display: finish the DisplayLink debugging, or the larger native DisplayPort project.
+USB-C: a proper Type-C/PD driver would bring automatic host/device switching, USB 3 speeds, charger negotiation, and DP alt mode.
+GPU above 342 MHz: needs voltage scaling for the graphics rail.
+Software and community
+
+Upstreaming: sign-offs, dt-bindings and the panel vendor prefix, then mailing-list review of about 25 patches (clocks, SMMU, DPU, charger, fuel gauge, audio, DTS).
+postmarketOS: merge the pmaports MR and write the wiki page.
+Fedora: fold tested features into the image recipe, and set up a kernel update path. Today updates mean a manual boot_a flash; a kernel RPM could fix that.
+My suggested order after the test session: Bluetooth (quick), then suspend and power, then touch, the one gap a pocket device can't do without, then mobile data. In parallel: upstreaming and the pmOS MR, since they make all of this useful to other PH-1 owners.

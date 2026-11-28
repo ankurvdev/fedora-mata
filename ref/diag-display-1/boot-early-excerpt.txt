@@ -1,0 +1,94 @@
+# Early-boot kernel messages from the first boot of kernel #16 (display stack built in),
+# captured over SSH at ~1 min uptime, before the 128 KiB log buffer wrapped.
+# Kernel command line line removed. Backtrace shown once (all four rcg WARNs had the same
+# call chain up to dsi_link_clk_set_rate_6g; the 3rd/4th came from dsi_link_clk_set_rate_6g+0x94).
+
+[    0.890951] platform c900000.display-subsystem: Adding to iommu group 2
+[    0.894262] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d400000, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    0.894473] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d4a6200, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    0.894645] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d4dc300, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    0.894809] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d512b00, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    0.894973] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d547000, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    0.895145] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d57a600, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    0.895308] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d5b0000, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    0.895471] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d5e3f00, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    0.895643] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d618300, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    0.895806] arm-smmu cd00000.iommu: Unhandled context fault: fsr=0x402, iova=0x9d64ee00, fsynr=0x21, cbfrsynra=0x0, cb=0
+[    1.454530] msm_dpu c901000.display-controller: bound c994000.dsi (ops dsi_ops)
+[    1.677369] [drm:dpu_kms_hw_init:1168] dpu hardware revision:0x30000000
+[    1.683160] [drm] Initialized msm 1.13.0 for c901000.display-controller on minor 1
+[    1.683256] msm_dpu c901000.display-controller: no GPU device was found
+[    1.701683] pclk0_clk_src: rcg didn't update its configuration.
+[    1.701722] WARNING: drivers/clk/qcom/clk-rcg2.c:136 at update_config+0xd4/0xe4, CPU#1: kworker/u34:2/72
+[    1.701770] Hardware name: Essential PH-1 (DT)
+[    1.702021]  dsi_link_clk_set_rate_6g+0x58/0x144
+[    1.702031]  msm_dsi_host_power_on+0xa8/0x968
+[    1.702041]  dsi_mgr_bridge_pre_enable+0x19c/0x3c0
+[    1.702049]  drm_atomic_bridge_chain_pre_enable+0x15c/0x1c0
+[    1.702059]  drm_atomic_helper_commit_encoder_bridge_pre_enable+0xb4/0xfc
+[    1.702067]  drm_atomic_helper_commit_modeset_enables+0x28/0x58
+[    1.702074]  msm_atomic_commit_tail+0x1b8/0xe00
+[    1.702091]  drm_atomic_helper_commit+0x178/0x1a0
+[    1.702099]  drm_atomic_commit+0x8c/0xd0
+[    1.702106]  drm_client_modeset_commit_atomic+0x214/0x280
+[    1.702115]  drm_client_modeset_commit_locked+0x60/0x178
+[    1.702121]  drm_client_modeset_commit+0x2c/0x60
+[    1.702128]  __drm_fb_helper_restore_fbdev_mode_unlocked.part.0+0x84/0x8c
+[    1.702135]  drm_fb_helper_set_par+0x58/0x74
+[    1.702142]  fbcon_init+0x4c0/0x4e4
+[    1.702176]  do_fbcon_takeover+0x78/0xf4
+[    1.702183]  fbcon_fb_registered+0x17c/0x1e8
+[    1.702209]  __drm_fb_helper_initial_config_and_unlock+0x324/0x5a0
+[    1.702216]  drm_fb_helper_initial_config+0x38/0x44
+[    1.702223]  drm_fbdev_client_hotplug+0x7c/0xd4
+[    1.702233]  drm_client_register+0x58/0x9c
+[    1.702243]  drm_fbdev_client_setup+0xa4/0x1c0
+[    1.702250]  drm_client_setup+0xac/0xe0
+[    1.702258]  msm_drm_kms_post_init+0x28/0x40
+[    1.702267]  msm_drm_init+0x15c/0x1d0
+[    1.702275]  msm_drm_bind+0x48/0x60
+[    1.702306]  dsi_dev_attach+0x20/0x38
+[    1.702314]  dsi_host_attach+0xec/0x178
+[    1.702321]  mipi_dsi_attach+0x2c/0x50
+[    1.702328]  essential_nt35597_probe+0x120/0x1fc
+[    1.702335]  mipi_dsi_drv_probe+0x1c/0x28
+[    1.702407]  mipi_dsi_device_register_full+0xd8/0x168
+[    1.702415]  mipi_dsi_host_register+0xb8/0x178
+[    1.702421]  msm_dsi_host_register+0x3c/0x58
+[    1.702430]  msm_dsi_manager_register+0x148/0x220
+[    1.702439]  dsi_dev_probe+0x18c/0x220
+[    1.702559] ---[ end trace 0000000000000000 ]---
+[    1.703359] byte0_clk_src: rcg didn't update its configuration.
+[    1.703392] WARNING: drivers/clk/qcom/clk-rcg2.c:136 at update_config+0xd4/0xe4, CPU#1: kworker/u34:2/72
+[    1.704145] ---[ end trace 0000000000000000 ]---
+[    1.705077] pclk0_clk_src: rcg didn't update its configuration.
+[    1.705110] WARNING: drivers/clk/qcom/clk-rcg2.c:136 at update_config+0xd4/0xe4, CPU#1: kworker/u34:2/72
+[    1.705353]  dsi_link_clk_set_rate_6g+0x94/0x144
+[    1.705859] ---[ end trace 0000000000000000 ]---
+[    1.706658] byte0_clk_src: rcg didn't update its configuration.
+[    1.706689] WARNING: drivers/clk/qcom/clk-rcg2.c:136 at update_config+0xd4/0xe4, CPU#1: kworker/u34:2/72
+[    1.707421] ---[ end trace 0000000000000000 ]---
+[    1.728152] dsi_err_worker: status=4
+[    1.750926] dsi_err_worker: status=c
+[    1.995912] Unbalanced enable for IRQ 87
+[    1.995953] WARNING: kernel/irq/manage.c:775 at __enable_irq+0x4c/0x80, CPU#4: kworker/4:1/121
+[    1.996649] ---[ end trace 0000000000000000 ]---
+[    2.061993] Console: switching to colour frame buffer device 180x160
+[    4.112407] msm_dpu c901000.display-controller: [drm] fb0: msmdrmfb frame buffer device
+[    4.164123] clk: Not disabling unused clocks
+[    4.172680] PM: genpd: Not disabling unused power domains
+
+# IRQ 87 = pmic_arb "wled_ovp_irq"; IRQ 86 = wled_short_irq. Both counts 0.
+# DSI_ERR_STATE bits (dsi_host.c): 0x1 TIMEOUT, 0x2 DLN0_PHY, 0x4 FIFO, 0x8 MDP_FIFO_UNDERFLOW,
+#   0x10 INTERLEAVE_OP_CONTENTION, 0x20 PLL_UNLOCKED.
+# No further DSI errors after these two (checked after several minutes and many kickoffs).
+# DPU core_irq at ~2 min uptime: IRQ=[0, 8] pp_tx_done 1077->1093 over 3 s of fbcon activity,
+#   IRQ=[0, 12] te_rd_ptr 6090->6196 over ~3 s (~35/s), IRQ=[0, 26] cmd underrun count 0.
+# encoder-0/status: intf:1 vsync 6210 underrun 0 frame_done_cnt:0 mode INTF_MODE_CMD
+# crtc-0/status: mixer:0 ctl:1 720x2560, mixer:1 ctl:1 720x2560, plane 37 sspp_8 XR24 1440x2560,
+#   "vblank fps:37".
+# User observations: screen lit black (backlight glow confirmed, WLED 800 then 4095).
+#   After printing a console banner: still black. After filling /dev/fb0 with 0xff (white;
+#   14 pp_tx_done kickoffs followed): still black.
+# Before this kernel took over, the bootloader splash and (with the previous kernel) the
+#   simple-framebuffer console on the same panel were visible.

@@ -1,0 +1,16 @@
+# Qualcomm protection-domain mapper (linux-msm/pd-mapper, built from source:
+# Fedora does not package it). Reads the *.jsn files next to the remoteproc
+# firmware, found via /sys/module/firmware_class/parameters/path, so it must
+# start after mata-firmware.service has set that path.
+[Unit]
+Description=Qualcomm PD mapper service
+Requires=mata-firmware.service
+After=mata-firmware.service
+
+[Service]
+ExecStart=/usr/local/bin/pd-mapper
+Restart=always
+RestartSec=1
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,68 @@
+[ 1224.809160] typec_displayport port0-partner.2: DEBUG: status 0x0000019a conf 0x00000406
+[ 1224.809187] msm_dpu c901000.display-controller: [drm:msm_dp_bridge_hpd_notify] type=10 link hpd_link_status=0x2, status=1
+[ 1224.824422] msm_dpu c901000.display-controller: [drm:msm_dp_display_host_phy_init] type=10 core_init=1 phy_init=1
+[ 1224.824458] [drm:msm_dp_bridge_detect] aux link status: 2
+[ 1224.825179] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=  1) 00
+[ 1224.826046] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_read] dpu_dp_aux: 0x00000 AUX -> (ret= 15) 12 14 c4 81 00 00 01 81 02 02 02 00 00 00 81
+[ 1224.826696] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=  1) 00
+[ 1224.827544] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_read] dpu_dp_aux: 0x02200 AUX -> (ret= 15) 14 1e c4 81 00 00 01 81 02 02 02 00 00 00 81
+[ 1224.828211] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_probe] dpu_dp_aux: 0x00102 AUX -> (ret=  1) 00
+[ 1224.828907] msm_dpu c901000.display-controller: [drm:drm_dp_dpcd_read] dpu_dp_aux: 0x00400 AUX -> (ret= 12) 00 14 b9 00 00 00 00 00 00 00 00 00
+[ 1224.828933] msm_dpu c901000.display-controller: [drm:msm_dp_bridge_hpd_notify] type=10 link hpd_link_status=0x2, status=1
+[ 1224.829405] msm_dpu c901000.display-controller: [drm:msm_dp_bridge_get_modes] No sink connected
+[ 1225.304989] usb 1-1: new high-speed USB device number 2 using xhci-hcd
+[ 1225.478542] hub 1-1:1.0: USB hub found
+[ 1225.479441] hub 1-1:1.0: 6 ports detected
+[ 1226.104991] usb 1-1.4: new high-speed USB device number 3 using xhci-hcd
+[ 1226.246839] hub 1-1.4:1.0: USB hub found
+[ 1226.247314] hub 1-1.4:1.0: 6 ports detected
+[ 1226.637102] usb 1-1.4.2: new high-speed USB device number 4 using xhci-hcd
+[ 1226.791092] hub 1-1.4.2:1.0: USB hub found
+[ 1226.791902] hub 1-1.4.2:1.0: 5 ports detected
+[ 1226.957031] usb 1-1.4.5: new full-speed USB device number 5 using xhci-hcd
+[ 1227.071406] usb 1-1.4.5: not running at top speed; connect to a high speed hub
+[ 1227.113259] hid-generic 0003:03F0:06B6.0007: device has no listeners, quitting
+[ 1227.205002] usb 1-1.4.2.1: new low-speed USB device number 6 using xhci-hcd
+[ 1227.403066] input: LiteOn Lenovo Traditional USB Keyboard as /devices/platform/soc@0/a8f8800.usb/a800000.usb/xhci-hcd.2.auto/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.1/1-1.4.2.1:1.0/0003:17EF:6099.0008/input/input9
+[ 1227.417290] usb 1-1.4.6: new high-speed USB device number 7 using xhci-hcd
+[ 1227.482204] hid-generic 0003:17EF:6099.0008: input: USB HID v1.11 Keyboard [LiteOn Lenovo Traditional USB Keyboard] on usb-xhci-hcd.2.auto-1.4.2.1/input0
+[ 1227.487202] input: LiteOn Lenovo Traditional USB Keyboard System Control as /devices/platform/soc@0/a8f8800.usb/a800000.usb/xhci-hcd.2.auto/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.1/1-1.4.2.1:1.1/0003:17EF:6099.0009/input/input10
+[ 1227.541913] input: LiteOn Lenovo Traditional USB Keyboard Consumer Control as /devices/platform/soc@0/a8f8800.usb/a800000.usb/xhci-hcd.2.auto/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.1/1-1.4.2.1:1.1/0003:17EF:6099.0009/input/input11
+[ 1227.542432] hid-generic 0003:17EF:6099.0009: input: USB HID v1.11 Device [LiteOn Lenovo Traditional USB Keyboard] on usb-xhci-hcd.2.auto-1.4.2.1/input1
+[ 1227.624290] hid-generic 0003:05E3:0155.000A: device has no listeners, quitting
+[ 1227.657020] usb 1-1.4.2.3: new low-speed USB device number 8 using xhci-hcd
+[ 1227.818447] input: PixA琀 USB Optical Mouse as /devices/platform/soc@0/a8f8800.usb/a800000.usb/xhci-hcd.2.auto/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.3/1-1.4.2.3:1.0/0003:093A:2510.000B/input/input12
+[ 1227.819000] hid-generic 0003:093A:2510.000B: input: USB HID v1.11 Mouse [PixA琀 USB Optical Mouse] on usb-xhci-hcd.2.auto-1.4.2.3/input0
+[ 1227.865282] usb 1-1.4.1: new high-speed USB device number 9 using xhci-hcd
+[ 1228.081122] usb 1-1.4.2.5: new high-speed USB device number 10 using xhci-hcd
+[ 1228.296360] hid-generic 0003:05E3:0155.000C: device has no listeners, quitting
+[ 1229.605512] usb 1-1.4.2.4: new high-speed USB device number 11 using xhci-hcd
+[ 1229.862372] r8152-cfgselector 1-1.4.2.4: reset high-speed USB device number 11 using xhci-hcd
+[ 1230.027847] r8152 1-1.4.2.4:1.0: Direct firmware load for rtl_nic/rtl8153c-1.fw failed with error -2
+[ 1230.027878] r8152 1-1.4.2.4:1.0: unable to load firmware patch rtl_nic/rtl8153c-1.fw (-2)
+[ 1230.149171] r8152 1-1.4.2.4:1.0 enu1u4u2u4: renamed from eth0
+[ 1264.038598] usb 1-1: USB disconnect, device number 2
+[ 1264.038629] usb 1-1.4: USB disconnect, device number 3
+[ 1264.038639] usb 1-1.4.1: USB disconnect, device number 9
+[ 1264.050165] msm_dpu c901000.display-controller: [drm:msm_dp_bridge_hpd_notify] type=10 link hpd_link_status=0x0, status=2
+[ 1264.050196] msm_dpu c901000.display-controller: [drm:msm_dp_hpd_unplug_handle.isra.0] Before, type=10 sink_count=1
+[ 1264.050211] msm_dpu c901000.display-controller: [drm:msm_dp_hpd_unplug_handle.isra.0] After, type=10, sink_count=1
+[ 1264.050712] xhci-hcd xhci-hcd.2.auto: remove, state 4
+[ 1264.050722] usb usb2: USB disconnect, device number 1
+[ 1264.074718] xhci-hcd xhci-hcd.2.auto: USB bus 2 deregistered
+[ 1264.074755] xhci-hcd xhci-hcd.2.auto: remove, state 1
+[ 1264.074782] usb usb1: USB disconnect, device number 1
+[ 1264.079427] usb 1-1.4.2: USB disconnect, device number 4
+[ 1264.079447] usb 1-1.4.2.1: USB disconnect, device number 6
+[ 1264.094564] msm_dpu c901000.display-controller: [drm:msm_dp_display_host_phy_init] type=10 core_init=1 phy_init=1
+[ 1264.094649] [drm:msm_dp_bridge_detect] aux link status: 0
+[ 1264.094658] [drm:msm_dp_bridge_detect] aux not connected
+[ 1264.094676] msm_dpu c901000.display-controller: [drm:msm_dp_bridge_hpd_notify] type=10 link hpd_link_status=0x0, status=2
+[ 1264.094685] msm_dpu c901000.display-controller: [drm:msm_dp_hpd_unplug_handle.isra.0] Before, type=10 sink_count=1
+[ 1264.422171] usb 1-1.4.2.3: USB disconnect, device number 8
+[ 1264.455080] r8152-cfgselector 1-1.4.2.4: USB disconnect, device number 11
+[ 1264.455558] r8152 1-1.4.2.4:1.0 enu1u4u2u4: Stop submitting intr, status -108
+[ 1264.518076] usb 1-1.4.2.5: USB disconnect, device number 10
+[ 1264.582227] usb 1-1.4.5: USB disconnect, device number 5
+[ 1264.614190] usb 1-1.4.6: USB disconnect, device number 7
+[ 1264.713114] xhci-hcd xhci-hcd.2.auto: USB bus 1 deregistered

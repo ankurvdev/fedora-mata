@@ -1,0 +1,10 @@
+# Essential PH-1: keep the board units enabled even after `systemctl preset-all`
+# (Fedora's default presets would disable them). Earlier files win.
+enable mata-firmware.service
+enable diag-router.service
+enable pd-mapper.service
+enable tqftpserv.service
+enable rmtfs.service
+enable phosh.service
+enable getty@.service tty1 tty2
+disable rmtfs-dir.service

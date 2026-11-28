@@ -1,0 +1,320 @@
+#!/usr/bin/python3
+# Essential PH-1 touchscreen daemon.
+#
+# The QTC800S touch controller is driven by the SLPI (sensor DSP). Its touch code
+# (vendor libFastRPC_UTF_Forward_skel.so from vendor_a) runs in a FastRPC user PD
+# there and reports finished touch points. This daemon starts it through Fedora's
+# fastrpc library (libsdsprpc) and feeds the points to a uinput multitouch device.
+# Interface and call order: notes/touch-skel-api.md, notes/touch-init.md.
+import ctypes as C
+import fcntl
+import glob
+import os
+import signal
+import struct
+import threading
+import time
+
+VENDOR = "/mnt/vendor"
+FW = VENDOR + "/etc/hbtp/qtc800s_dsp.bin"
+CFG = VENDOR + "/etc/hbtp/hbtpcfg_qtc800s.dat"
+SKEL_URI = ("file:///libFastRPC_UTF_Forward_skel.so?FastRPC_Touch_skel_handle_invoke"
+            "&_modver=1.0&_dom=sdsp")
+PANEL_WIDTH, SLOTS = 1440, 10
+# The controller reports the visible glass: columns 0..1311, i.e. panel 64..1375.
+TOUCH_WIDTH = 1312
+
+
+def screen_size():
+    """The kernel exposes the visible 1312-wide part of the 1440-wide panel,
+    centered (or the whole panel with layout=full; touch X then needs +64)."""
+    for path in glob.glob("/sys/class/drm/card*-DSI-1/modes"):
+        try:
+            w, h = (int(v) for v in open(path).readline().split("x"))
+            return w, h
+        except (OSError, ValueError):
+            pass
+    return PANEL_WIDTH, 2560
+
+
+WIDTH, HEIGHT = screen_size()
+XOFF = (WIDTH - TOUCH_WIDTH) // 2     # glass column 0 on the screen
+GTE_OUT = 0x988                 # GetTouchEvent output: 2420-byte event + log info + pad
+
+
+def log(msg):
+    print(msg, flush=True)
+
+
+# --- FastRPC ----------------------------------------------------------------
+class remote_buf(C.Structure):
+    _fields_ = [("pv", C.c_void_p), ("len", C.c_size_t)]
+
+
+def sc(method, nin, nout):
+    return (method << 24) | (nin << 16) | (nout << 8)
+
+
+def rbuf(b):
+    """bytes are inputs (copied); a bytearray is an output shared with the DSP."""
+    if isinstance(b, bytearray):
+        cb = (C.c_char * len(b)).from_buffer(b)
+    else:
+        cb = (C.c_char * len(b)).from_buffer_copy(b)
+    r = remote_buf(C.cast(cb, C.c_void_p), len(b))
+    r._keep = cb
+    return r
+
+
+class Touch:
+    def __init__(self):
+        self.lib = C.CDLL("libsdsprpc.so.1")
+        self.lib.remote_handle64_open.argtypes = [C.c_char_p, C.POINTER(C.c_uint64)]
+        self.lib.remote_handle64_invoke.argtypes = [C.c_uint64, C.c_uint32,
+                                                    C.POINTER(remote_buf)]
+        self.lib.remote_handle64_close.argtypes = [C.c_uint64]
+        self.h = C.c_uint64(0)
+        self.utf = 0
+
+    def call(self, method, nin, nout, bufs, what):
+        arr = (remote_buf * len(bufs))(*bufs)
+        r = self.lib.remote_handle64_invoke(self.h, sc(method, nin, nout), arr)
+        if r:
+            raise RuntimeError("%s failed: %d" % (what, r))
+
+    def start(self):
+        if self.lib.remote_handle64_open(SKEL_URI.encode(), C.byref(self.h)):
+            raise RuntimeError("cannot load the touch skel on the SLPI")
+        out = bytearray(8)
+        self.call(2, 0, 1, [rbuf(out)], "OpenSys")
+        self.utf = struct.unpack_from("<I", out, 4)[0]
+        u = struct.pack("<I", self.utf)
+        cfg = open(CFG, "rb").read()
+        err = bytearray(4)
+        # SetParams first: Init hands its board section (GPIOs, SPI) to the SLPI
+        self.call(11, 2, 1, [rbuf(struct.pack("<Ii", self.utf, len(cfg))), rbuf(cfg),
+                             rbuf(err)], "SetParams")
+        fw = open(FW, "rb").read()
+        self.call(15, 2, 0, [rbuf(struct.pack("<Ii", self.utf, len(fw))), rbuf(fw)],
+                  "DownloadFirmware")
+        self.call(3, 1, 1, [rbuf(u), rbuf(bytearray(4))], "Init")
+        self.call(5, 1, 0, [rbuf(u)], "Start")
+        log("touch controller started (config errors %#x), screen %dx%d, x offset %d"
+            % (struct.unpack("<I", err)[0], WIDTH, HEIGHT, XOFF))
+
+    def event(self):
+        """Blocks on the SLPI until the next touch frame(s); returns frames of
+        [(slot, x, y, major), ...]."""
+        out = bytearray(GTE_OUT)
+        self.call(12, 1, 1, [rbuf(struct.pack("<I", self.utf)), rbuf(out)], "GetTouchEvent")
+        frames = []
+        for f in range(5):                      # sTouchOutput[5], stride 372
+            base = 12 + f * 372
+            if f and not out[base]:             # numFrame
+                break
+            pts = []
+            for t in range(SLOTS):              # touch[10], stride 36 (9 x i32)
+                v = struct.unpack_from("<9i", out, base + 8 + t * 36)
+                if any(v):
+                    pts.append((t, v[1], v[2], v[4]))
+            frames.append(pts)
+        return frames
+
+    def stop(self):
+        if self.h.value:
+            u = struct.pack("<I", self.utf)
+            for m in (6, 4, 13):                # Stop, DeInit, CloseSys
+                try:
+                    self.call(m, 1, 0, [rbuf(u)], "teardown")
+                except RuntimeError:
+                    pass
+            self.lib.remote_handle64_close(self.h)
+            self.h.value = 0
+
+
+# --- uinput -----------------------------------------------------------------
+EV_SYN, EV_KEY, EV_ABS = 0, 1, 3
+BTN_TOUCH = 0x14a
+ABS_X, ABS_Y = 0, 1
+ABS_MT_SLOT, ABS_MT_TOUCH_MAJOR = 0x2f, 0x30
+ABS_MT_POSITION_X, ABS_MT_POSITION_Y, ABS_MT_TRACKING_ID = 0x35, 0x36, 0x39
+INPUT_PROP_DIRECT = 1
+
+
+def _iow(nr, size):
+    return (1 << 30) | (size << 16) | (ord("U") << 8) | nr
+
+
+UI_DEV_CREATE, UI_DEV_DESTROY = 0x5501, 0x5502
+UI_DEV_SETUP, UI_ABS_SETUP = _iow(3, 92), _iow(4, 28)
+UI_SET_EVBIT, UI_SET_KEYBIT, UI_SET_ABSBIT, UI_SET_PROPBIT = (
+    _iow(100, 4), _iow(101, 4), _iow(103, 4), _iow(110, 4))
+
+
+class Uinput:
+    def __init__(self):
+        self.fd = os.open("/dev/uinput", os.O_WRONLY | os.O_NONBLOCK)
+        for ev in (EV_SYN, EV_KEY, EV_ABS):
+            fcntl.ioctl(self.fd, UI_SET_EVBIT, ev)
+        fcntl.ioctl(self.fd, UI_SET_KEYBIT, BTN_TOUCH)
+        fcntl.ioctl(self.fd, UI_SET_PROPBIT, INPUT_PROP_DIRECT)
+        res = 20                                # units/mm (~510 ppi)
+        for code, mx, r in ((ABS_X, WIDTH - 1, res), (ABS_Y, HEIGHT - 1, res),
+                            (ABS_MT_POSITION_X, WIDTH - 1, res),
+                            (ABS_MT_POSITION_Y, HEIGHT - 1, res),
+                            (ABS_MT_TOUCH_MAJOR, 255, 0),
+                            (ABS_MT_SLOT, SLOTS - 1, 0),
+                            (ABS_MT_TRACKING_ID, 65535, 0)):
+            fcntl.ioctl(self.fd, UI_SET_ABSBIT, code)
+            fcntl.ioctl(self.fd, UI_ABS_SETUP, struct.pack("<H2x6i", code, 0, 0, mx, 0, 0, r))
+        name = b"Essential PH-1 touchscreen"
+        fcntl.ioctl(self.fd, UI_DEV_SETUP,
+                    struct.pack("<4H80sI", 0x06, 0x2e17, 0x0001, 1, name, 0))  # BUS_VIRTUAL
+        fcntl.ioctl(self.fd, UI_DEV_CREATE)
+        self.ids = [-1] * SLOTS
+        self.next_id = 0
+
+    def emit(self, typ, code, value):
+        os.write(self.fd, struct.pack("<qqHHi", 0, 0, typ, code, value))
+
+    def frame(self, pts):
+        seen = set()
+        for slot, x, y, major in pts:
+            seen.add(slot)
+            self.emit(EV_ABS, ABS_MT_SLOT, slot)
+            if self.ids[slot] < 0:
+                self.ids[slot] = self.next_id
+                self.next_id = (self.next_id + 1) & 0xffff
+                self.emit(EV_ABS, ABS_MT_TRACKING_ID, self.ids[slot])
+            x = min(max(x + XOFF, 0), WIDTH - 1)
+            self.emit(EV_ABS, ABS_MT_POSITION_X, x)
+            self.emit(EV_ABS, ABS_MT_POSITION_Y, y)
+            self.emit(EV_ABS, ABS_MT_TOUCH_MAJOR, max(major, 0))
+        for slot in range(SLOTS):
+            if self.ids[slot] >= 0 and slot not in seen:
+                self.emit(EV_ABS, ABS_MT_SLOT, slot)
+                self.emit(EV_ABS, ABS_MT_TRACKING_ID, -1)
+                self.ids[slot] = -1
+        self.emit(EV_KEY, BTN_TOUCH, 1 if seen else 0)
+        if pts:
+            self.emit(EV_ABS, ABS_X, min(max(pts[0][1] + XOFF, 0), WIDTH - 1))
+            self.emit(EV_ABS, ABS_Y, pts[0][2])
+        self.emit(EV_SYN, 0, 0)
+
+
+def slept_ns():
+    """Time spent in system suspend since boot."""
+    return (time.clock_gettime_ns(time.CLOCK_BOOTTIME)
+            - time.clock_gettime_ns(time.CLOCK_MONOTONIC))
+
+
+FASTRPC_NODE = "/dev/fastrpc-sdsp"
+SLPI_SETTLE_S = 15
+
+
+def fastrpc_node():
+    """Identity of the SLPI FastRPC node; it is re-created when the SLPI restarts."""
+    try:
+        st = os.stat(FASTRPC_NODE)
+        return st.st_ino, st.st_ctime
+    except OSError:
+        return None
+
+
+def wait_for_slpi():
+    # Right after an SLPI crash recovery the touch skel loads and reports
+    # success but never delivers touches: give the SLPI time to settle.
+    while True:
+        node = fastrpc_node()
+        age = time.time() - node[1] if node else 0
+        if node and age >= SLPI_SETTLE_S:
+            return node
+        log("waiting for the SLPI to settle")
+        time.sleep(SLPI_SETTLE_S - max(age, 0) if node else 1)
+
+
+def display_on():
+    """The touch controller runs off the panel supplies: only set it up while
+    the panel is on (set up while it is off, it reports touch-down only)."""
+    for path in glob.glob("/sys/class/drm/card*-DSI-1/dpms"):
+        try:
+            return open(path).read().strip() == "On"
+        except OSError:
+            pass
+    return True
+
+
+def wait_for_display():
+    if not display_on():
+        log("waiting for the display to turn on")
+        while not display_on():
+            time.sleep(0.5)
+        time.sleep(0.5)
+
+
+def stop_and_exit(touch):
+    """Tear the session down and exit for systemd to restart us. The teardown
+    calls into the SLPI can hang (seen after an unblank); don't wait forever."""
+    t = threading.Thread(target=touch.stop, daemon=True)
+    t.start()
+    t.join(2)
+    if t.is_alive():
+        log("teardown did not finish in 2 s, exiting anyway")
+    os._exit(1)
+
+
+def main():
+    wait_for_display()
+    node = wait_for_slpi()
+    touch = Touch()
+    dev = Uinput()
+    stopping = threading.Event()
+
+    def loop():
+        # GetTouchEvent blocks in the DSP until the next touch, so it runs here and
+        # the main thread stays free for signals; Stop releases a blocked call.
+        try:
+            while True:
+                for pts in touch.event():
+                    dev.frame(pts)
+        except Exception as e:
+            if not stopping.is_set():
+                log("touch loop failed: %s" % e)
+                os._exit(1)
+
+    for sig in (signal.SIGTERM, signal.SIGINT):
+        signal.signal(sig, lambda *a: stopping.set())
+    try:
+        touch.start()
+    except Exception:
+        touch.stop()
+        raise
+    threading.Thread(target=loop, daemon=True).start()
+    slept = slept_ns()
+    was_on = True
+    while not stopping.wait(1):
+        # Panel off and on again (blank/unblank): the controller lost power,
+        # set it up afresh once the panel is back.
+        on = display_on()
+        if on and not was_on:
+            log("display back on, restarting")
+            stopping.set()
+            stop_and_exit(touch)
+        was_on = on
+        # The controller loses its setup in system suspend, and setting it up
+        # again on the open handle hangs (the SLPI's mmap requests back to us
+        # fail): exit after a resume and let systemd start a fresh daemon.
+        if slept_ns() - slept > 500000000:
+            log("resumed from suspend, restarting")
+            stopping.set()
+            stop_and_exit(touch)
+        # The SLPI crashed and recovered: our session is gone with it (calls
+        # into it never return), so exit without teardown and start afresh.
+        if fastrpc_node() != node:
+            log("SLPI restarted, restarting")
+            os._exit(1)
+    touch.stop()
+
+
+if __name__ == "__main__":
+    main()

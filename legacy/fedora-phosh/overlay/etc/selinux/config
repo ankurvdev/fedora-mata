@@ -1,0 +1,3 @@
+# The rootfs is not SELinux-labeled and the PH-1 kernel has no SELinux.
+SELINUX=disabled
+SELINUXTYPE=targeted

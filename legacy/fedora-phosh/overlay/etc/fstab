@@ -1,0 +1,3 @@
+# Essential PH-1 Fedora root on the system_a partition (the initramfs mounts it
+# and switch_roots into /usr/lib/systemd/systemd; options applied by remount-fs).
+PARTLABEL=system_a  /  ext4  defaults,noatime  0 1

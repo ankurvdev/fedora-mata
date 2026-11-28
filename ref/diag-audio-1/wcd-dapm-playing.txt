@@ -1,0 +1,196 @@
+ADC1: ADC1: Off  in 1 out 0 - R1550(0x60e) mask 0x80
+ADC2: ADC2: Off  in 1 out 0 - R1551(0x60f) mask 0x80
+ADC3: ADC3: Off  in 1 out 0 - R1552(0x610) mask 0x80
+ADC4: ADC4: Off  in 1 out 0 - R1553(0x611) mask 0x80
+ADC5: ADC5: Off  in 1 out 0 - R1554(0x612) mask 0x80
+ADC6: ADC6: Off  in 1 out 0 - R1555(0x613) mask 0x80
+ADC MUX0: ADC MUX0: Off  in 0 out 0 - R2609(0xa31) mask 0x20
+ADC MUX1: ADC MUX1: Off  in 0 out 0 - R2625(0xa41) mask 0x20
+ADC MUX2: ADC MUX2: Off  in 0 out 0 - R2641(0xa51) mask 0x20
+ADC MUX3: ADC MUX3: Off  in 0 out 0 - R2657(0xa61) mask 0x20
+ADC MUX4: ADC MUX4: Off  in 0 out 0 - R2673(0xa71) mask 0x20
+ADC MUX5: ADC MUX5: Off  in 0 out 0 - R2689(0xa81) mask 0x20
+ADC MUX6: ADC MUX6: Off  in 0 out 0 - R2705(0xa91) mask 0x20
+ADC MUX7: ADC MUX7: Off  in 0 out 0 - R2721(0xaa1) mask 0x20
+ADC MUX8: ADC MUX8: Off  in 0 out 0 - R2737(0xab1) mask 0x20
+AIF1 CAP: AIF1 CAP: Off  in 0 out 0
+AIF1_CAP Mixer: AIF1_CAP Mixer: Off  in 0 out 0
+AIF1 Capture: AIF1 Capture: Off  in 0 out 0
+AIF1 PB: AIF1 PB: On  in 1 out 1
+AIF1 Playback: AIF1 Playback: On  in 1 out 1
+AIF2 CAP: AIF2 CAP: Off  in 0 out 0
+AIF2_CAP Mixer: AIF2_CAP Mixer: Off  in 0 out 0
+AIF2 Capture: AIF2 Capture: Off  in 0 out 0
+AIF2 PB: AIF2 PB: Off  in 0 out 0
+AIF2 Playback: AIF2 Playback: Off  in 0 out 0
+AIF3 CAP: AIF3 CAP: Off  in 0 out 0
+AIF3_CAP Mixer: AIF3_CAP Mixer: Off  in 0 out 0
+AIF3 Capture: AIF3 Capture: Off  in 0 out 0
+AIF3 PB: AIF3 PB: Off  in 0 out 0
+AIF3 Playback: AIF3 Playback: Off  in 0 out 0
+AIF4 PB: AIF4 PB: Off  in 0 out 0
+AIF4 Playback: AIF4 Playback: Off  in 0 out 0
+AMIC1: AMIC1: Off  in 1 out 0
+AMIC2: AMIC2: Off  in 1 out 0
+AMIC3: AMIC3: Off  in 1 out 0
+AMIC4: AMIC4: Off  in 1 out 0
+AMIC5: AMIC5: Off  in 1 out 0
+AMIC6: AMIC6: Off  in 1 out 0
+AMIC MUX0: AMIC MUX0: Off  in 0 out 0
+AMIC MUX1: AMIC MUX1: Off  in 0 out 0
+AMIC MUX2: AMIC MUX2: Off  in 0 out 0
+AMIC MUX3: AMIC MUX3: Off  in 0 out 0
+AMIC MUX4: AMIC MUX4: Off  in 0 out 0
+AMIC MUX5: AMIC MUX5: Off  in 0 out 0
+AMIC MUX6: AMIC MUX6: Off  in 0 out 0
+AMIC MUX7: AMIC MUX7: Off  in 0 out 0
+AMIC MUX8: AMIC MUX8: Off  in 0 out 0
+bias_level: On
+DMIC0: DMIC0: Off  in 1 out 0
+DMIC0 Pin: DMIC0 Pin: Off  in 1 out 0
+DMIC1: DMIC1: Off  in 1 out 0
+DMIC1 Pin: DMIC1 Pin: Off  in 1 out 0
+DMIC2: DMIC2: Off  in 1 out 0
+DMIC2 Pin: DMIC2 Pin: Off  in 1 out 0
+DMIC3: DMIC3: Off  in 1 out 0
+DMIC3 Pin: DMIC3 Pin: Off  in 1 out 0
+DMIC4: DMIC4: Off  in 1 out 0
+DMIC4 Pin: DMIC4 Pin: Off  in 1 out 0
+DMIC5: DMIC5: Off  in 1 out 0
+DMIC5 Pin: DMIC5 Pin: Off  in 1 out 0
+DMIC MUX0: DMIC MUX0: Off  in 0 out 0
+DMIC MUX1: DMIC MUX1: Off  in 0 out 0
+DMIC MUX2: DMIC MUX2: Off  in 0 out 0
+DMIC MUX3: DMIC MUX3: Off  in 0 out 0
+DMIC MUX4: DMIC MUX4: Off  in 0 out 0
+DMIC MUX5: DMIC MUX5: Off  in 0 out 0
+DMIC MUX6: DMIC MUX6: Off  in 0 out 0
+DMIC MUX7: DMIC MUX7: Off  in 0 out 0
+DMIC MUX8: DMIC MUX8: Off  in 0 out 0
+EAR: EAR: On  in 1 out 1
+EAR PA: EAR PA: On  in 1 out 1 - R1546(0x60a) mask 0x80
+HPHL: HPHL: Off  in 0 out 1
+HPHL PA: HPHL PA: Off  in 0 out 1 - R1545(0x609) mask 0x80
+HPHR: HPHR: Off  in 0 out 1
+HPHR PA: HPHR PA: Off  in 0 out 1 - R1545(0x609) mask 0x40
+LINEOUT1: LINEOUT1: Off  in 0 out 1
+LINEOUT1 PA: LINEOUT1 PA: Off  in 0 out 1 - R1547(0x60b) mask 0x80
+LINEOUT2: LINEOUT2: Off  in 0 out 1
+LINEOUT2 PA: LINEOUT2 PA: Off  in 0 out 1 - R1547(0x60b) mask 0x40
+LINEOUT3: LINEOUT3: Off  in 0 out 1
+LINEOUT3 PA: LINEOUT3 PA: Off  in 0 out 1 - R1548(0x60c) mask 0x80
+LINEOUT4: LINEOUT4: Off  in 0 out 1
+LINEOUT4 PA: LINEOUT4 PA: Off  in 0 out 1 - R1548(0x60c) mask 0x40
+MCLK: MCLK: On  in 0 out 0
+MIC BIAS1: MIC BIAS1: Off  in 0 out 0
+MIC BIAS2: MIC BIAS2: Off  in 0 out 0
+MIC BIAS3: MIC BIAS3: Off  in 0 out 0
+MIC BIAS4: MIC BIAS4: Off  in 0 out 0
+RX_BIAS: RX_BIAS: On  in 0 out 0
+RX INT0_1 MIX1: RX INT0_1 MIX1: On  in 1 out 1
+RX INT0_1 MIX1 INP0: RX INT0_1 MIX1 INP0: On  in 1 out 1
+RX INT0_1 MIX1 INP1: RX INT0_1 MIX1 INP1: Off  in 0 out 1
+RX INT0_1 MIX1 INP2: RX INT0_1 MIX1 INP2: Off  in 0 out 1
+RX INT0_2 MUX: RX INT0_2 MUX: Off  in 0 out 1 - R2886(0xb46) mask 0x20
+RX INT0 DAC: RX INT0 DAC: On  in 1 out 1
+RX INT0 DEM MUX: RX INT0 DEM MUX: On  in 1 out 1
+RX INT0 INTERP: RX INT0 INTERP: On  in 1 out 1
+RX INT0 MIX2: RX INT0 MIX2: On  in 1 out 1
+RX INT0 SEC MIX: RX INT0 SEC MIX: On  in 1 out 1
+RX INT1_1 MIX1: RX INT1_1 MIX1: Off  in 0 out 0
+RX INT1_1 MIX1 INP0: RX INT1_1 MIX1 INP0: Off  in 0 out 0
+RX INT1_1 MIX1 INP1: RX INT1_1 MIX1 INP1: Off  in 0 out 0
+RX INT1_1 MIX1 INP2: RX INT1_1 MIX1 INP2: Off  in 0 out 0
+RX INT1_2 MUX: RX INT1_2 MUX: Off  in 0 out 0 - R2906(0xb5a) mask 0x20
+RX INT1 DAC: RX INT1 DAC: Off  in 0 out 1 - R1545(0x609) mask 0x20
+RX INT1 DEM MUX: RX INT1 DEM MUX: Off  in 0 out 1
+RX INT1 INTERP: RX INT1 INTERP: Off  in 0 out 0
+RX INT1 MIX2: RX INT1 MIX2: Off  in 0 out 0
+RX INT1 SEC MIX: RX INT1 SEC MIX: Off  in 0 out 0
+RX INT2_1 MIX1: RX INT2_1 MIX1: Off  in 0 out 0
+RX INT2_1 MIX1 INP0: RX INT2_1 MIX1 INP0: Off  in 0 out 0
+RX INT2_1 MIX1 INP1: RX INT2_1 MIX1 INP1: Off  in 0 out 0
+RX INT2_1 MIX1 INP2: RX INT2_1 MIX1 INP2: Off  in 0 out 0
+RX INT2_2 MUX: RX INT2_2 MUX: Off  in 0 out 0 - R2926(0xb6e) mask 0x20
+RX INT2 DAC: RX INT2 DAC: Off  in 0 out 1 - R1545(0x609) mask 0x10
+RX INT2 DEM MUX: RX INT2 DEM MUX: Off  in 0 out 1
+RX INT2 INTERP: RX INT2 INTERP: Off  in 0 out 0
+RX INT2 MIX2: RX INT2 MIX2: Off  in 0 out 0
+RX INT2 SEC MIX: RX INT2 SEC MIX: Off  in 0 out 0
+RX INT3_1 MIX1: RX INT3_1 MIX1: Off  in 0 out 1
+RX INT3_1 MIX1 INP0: RX INT3_1 MIX1 INP0: Off  in 0 out 1
+RX INT3_1 MIX1 INP1: RX INT3_1 MIX1 INP1: Off  in 0 out 1
+RX INT3_1 MIX1 INP2: RX INT3_1 MIX1 INP2: Off  in 0 out 1
+RX INT3_2 MUX: RX INT3_2 MUX: Off  in 0 out 1 - R2946(0xb82) mask 0x20
+RX INT3 DAC: RX INT3 DAC: Off  in 0 out 1
+RX INT3 INTERP: RX INT3 INTERP: Off  in 0 out 1
+RX INT3 MIX2: RX INT3 MIX2: Off  in 0 out 1
+RX INT3 SEC MIX: RX INT3 SEC MIX: Off  in 0 out 1
+RX INT4_1 MIX1: RX INT4_1 MIX1: Off  in 0 out 1
+RX INT4_1 MIX1 INP0: RX INT4_1 MIX1 INP0: Off  in 0 out 1
+RX INT4_1 MIX1 INP1: RX INT4_1 MIX1 INP1: Off  in 0 out 1
+RX INT4_1 MIX1 INP2: RX INT4_1 MIX1 INP2: Off  in 0 out 1
+RX INT4_2 MUX: RX INT4_2 MUX: Off  in 0 out 1 - R2966(0xb96) mask 0x20
+RX INT4 DAC: RX INT4 DAC: Off  in 0 out 1
+RX INT4 INTERP: RX INT4 INTERP: Off  in 0 out 1
+RX INT4 MIX2: RX INT4 MIX2: Off  in 0 out 1
+RX INT4 SEC MIX: RX INT4 SEC MIX: Off  in 0 out 1
+RX INT5_1 MIX1: RX INT5_1 MIX1: Off  in 0 out 1
+RX INT5_1 MIX1 INP0: RX INT5_1 MIX1 INP0: Off  in 0 out 1
+RX INT5_1 MIX1 INP1: RX INT5_1 MIX1 INP1: Off  in 0 out 1
+RX INT5_1 MIX1 INP2: RX INT5_1 MIX1 INP2: Off  in 0 out 1
+RX INT5_2 MUX: RX INT5_2 MUX: Off  in 0 out 1 - R2986(0xbaa) mask 0x20
+RX INT5 DAC: RX INT5 DAC: Off  in 0 out 1
+RX INT5 INTERP: RX INT5 INTERP: Off  in 0 out 1
+RX INT5 MIX2: RX INT5 MIX2: Off  in 0 out 1
+RX INT5 SEC MIX: RX INT5 SEC MIX: Off  in 0 out 1
+RX INT6_1 MIX1: RX INT6_1 MIX1: Off  in 0 out 1
+RX INT6_1 MIX1 INP0: RX INT6_1 MIX1 INP0: Off  in 0 out 1
+RX INT6_1 MIX1 INP1: RX INT6_1 MIX1 INP1: Off  in 0 out 1
+RX INT6_1 MIX1 INP2: RX INT6_1 MIX1 INP2: Off  in 0 out 1
+RX INT6_2 MUX: RX INT6_2 MUX: Off  in 0 out 1 - R3006(0xbbe) mask 0x20
+RX INT6 DAC: RX INT6 DAC: Off  in 0 out 1
+RX INT6 INTERP: RX INT6 INTERP: Off  in 0 out 1
+RX INT6 MIX2: RX INT6 MIX2: Off  in 0 out 1
+RX INT6 SEC MIX: RX INT6 SEC MIX: Off  in 0 out 1
+RX INT7_1 MIX1: RX INT7_1 MIX1: Off  in 0 out 0
+RX INT7_1 MIX1 INP0: RX INT7_1 MIX1 INP0: Off  in 0 out 0
+RX INT7_1 MIX1 INP1: RX INT7_1 MIX1 INP1: Off  in 0 out 0
+RX INT7_1 MIX1 INP2: RX INT7_1 MIX1 INP2: Off  in 0 out 0
+RX INT7_2 MUX: RX INT7_2 MUX: Off  in 0 out 0 - R3026(0xbd2) mask 0x20
+RX INT7 INTERP: RX INT7 INTERP: Off  in 0 out 0
+RX INT7 MIX2: RX INT7 MIX2: Off  in 0 out 0
+RX INT7 SEC MIX: RX INT7 SEC MIX: Off  in 0 out 0
+RX INT8_1 MIX1: RX INT8_1 MIX1: Off  in 0 out 0
+RX INT8_1 MIX1 INP0: RX INT8_1 MIX1 INP0: Off  in 0 out 0
+RX INT8_1 MIX1 INP1: RX INT8_1 MIX1 INP1: Off  in 0 out 0
+RX INT8_1 MIX1 INP2: RX INT8_1 MIX1 INP2: Off  in 0 out 0
+RX INT8_2 MUX: RX INT8_2 MUX: Off  in 0 out 0 - R3046(0xbe6) mask 0x20
+RX INT8 INTERP: RX INT8 INTERP: Off  in 0 out 0
+RX INT8 MIX2: RX INT8 MIX2: Off  in 0 out 0
+RX INT8 SEC MIX: RX INT8 SEC MIX: Off  in 0 out 0
+SLIM RX0: SLIM RX0: On  in 1 out 1
+SLIM RX0 MUX: SLIM RX0 MUX: On  in 1 out 1
+SLIM RX1: SLIM RX1: Off  in 1 out 0
+SLIM RX1 MUX: SLIM RX1 MUX: Off  in 1 out 0
+SLIM RX2: SLIM RX2: Off  in 0 out 0
+SLIM RX2 MUX: SLIM RX2 MUX: Off  in 0 out 0
+SLIM RX3: SLIM RX3: Off  in 0 out 0
+SLIM RX3 MUX: SLIM RX3 MUX: Off  in 0 out 0
+SLIM RX4: SLIM RX4: Off  in 0 out 0
+SLIM RX4 MUX: SLIM RX4 MUX: Off  in 0 out 0
+SLIM RX5: SLIM RX5: Off  in 0 out 0
+SLIM RX5 MUX: SLIM RX5 MUX: Off  in 0 out 0
+SLIM RX6: SLIM RX6: Off  in 0 out 0
+SLIM RX6 MUX: SLIM RX6 MUX: Off  in 0 out 0
+SLIM RX7: SLIM RX7: Off  in 0 out 0
+SLIM RX7 MUX: SLIM RX7 MUX: Off  in 0 out 0
+SLIM TX0 MUX: SLIM TX0 MUX: Off  in 0 out 0
+SLIM TX1 MUX: SLIM TX1 MUX: Off  in 0 out 0
+SLIM TX2 MUX: SLIM TX2 MUX: Off  in 0 out 0
+SLIM TX3 MUX: SLIM TX3 MUX: Off  in 0 out 0
+SLIM TX4 MUX: SLIM TX4 MUX: Off  in 0 out 0
+SLIM TX5 MUX: SLIM TX5 MUX: Off  in 0 out 0
+SLIM TX6 MUX: SLIM TX6 MUX: Off  in 0 out 0
+SLIM TX7 MUX: SLIM TX7 MUX: Off  in 0 out 0
+SLIM TX8 MUX: SLIM TX8 MUX: Off  in 0 out 0

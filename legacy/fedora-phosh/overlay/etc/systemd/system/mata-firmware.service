@@ -1,0 +1,18 @@
+# Essential PH-1: mount modem_a (vfat), vendor_a and persist (ext4) read-only
+# and set the kernel firmware search path to /run/mata-fw (symlinks to the
+# modem image files and the Adreno 540 microcode). See /usr/local/sbin/mata-firmware.
+[Unit]
+Description=Mount PH-1 firmware partitions read-only and set the firmware path
+Wants=dev-disk-by\x2dpartlabel-modem_a.device dev-disk-by\x2dpartlabel-vendor_a.device dev-disk-by\x2dpartlabel-persist.device
+After=dev-disk-by\x2dpartlabel-modem_a.device dev-disk-by\x2dpartlabel-vendor_a.device dev-disk-by\x2dpartlabel-persist.device
+After=local-fs.target systemd-udev-trigger.service
+Before=pd-mapper.service tqftpserv.service diag-router.service rmtfs.service
+Before=display-manager.service phosh.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/sbin/mata-firmware
+
+[Install]
+WantedBy=multi-user.target

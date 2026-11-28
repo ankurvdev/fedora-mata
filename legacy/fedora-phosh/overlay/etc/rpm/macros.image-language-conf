@@ -1,0 +1,2 @@
+# Only install English translations (keeps the 4 GiB system_a roomy).
+%_install_langs en:en_US:C.UTF-8

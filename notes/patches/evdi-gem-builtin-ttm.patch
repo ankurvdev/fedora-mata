@@ -1,0 +1,31 @@
+diff --git a/module/evdi_gem.c b/module/evdi_gem.c
+index fa9d3d4..b964fb5 100644
+--- a/module/evdi_gem.c
++++ b/module/evdi_gem.c
+@@ -295,7 +295,7 @@ static void evdi_unpin_pages(struct evdi_gem_object *obj)
+ 	mutex_unlock(&obj->pages_lock);
+ }
+ #ifdef EVDI_HAVE_DMA_BUF_VMAP_UNLOCKED
+-#if IS_ENABLED(CONFIG_DRM_TTM_HELPER)
++#if IS_BUILTIN(CONFIG_DRM_TTM_HELPER)
+ static bool is_xe_gem_ttm_object_without_vmap(struct dma_buf *dmabuf)
+ {
+ 	struct drm_gem_object *obj;
+@@ -344,7 +344,7 @@ static int evdi_dma_buf_vmap_unlocked(struct dma_buf *dmabuf, struct iosys_map *
+ {
+ 	int ret = -EINVAL;
+ 
+-#if IS_ENABLED(CONFIG_DRM_TTM_HELPER)
++#if IS_BUILTIN(CONFIG_DRM_TTM_HELPER)
+ 	if (is_xe_gem_ttm_object_without_vmap(dmabuf))
+ 		ret = dma_buf_vmap_xe_gem_unlocked(dmabuf, map);
+ #endif
+@@ -355,7 +355,7 @@ static int evdi_dma_buf_vmap_unlocked(struct dma_buf *dmabuf, struct iosys_map *
+ 
+ static void evdi_dma_buf_vunmap_unlocked(struct dma_buf *dmabuf, struct iosys_map *map)
+ {
+-#if IS_ENABLED(CONFIG_DRM_TTM_HELPER)
++#if IS_BUILTIN(CONFIG_DRM_TTM_HELPER)
+ 	if (is_xe_gem_ttm_object_without_vmap(dmabuf))
+ 		dma_buf_vunmap_xe_gem_unlocked(dmabuf, map);
+ 	else

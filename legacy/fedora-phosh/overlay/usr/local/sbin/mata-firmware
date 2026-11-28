@@ -1,0 +1,63 @@
+#!/bin/sh
+# mata-firmware: run once at boot by mata-firmware.service (Essential PH-1).
+# Mounts the phone's firmware partitions strictly read-only and points the
+# kernel firmware loader (and pd-mapper/tqftpserv, which read the same sysfs
+# parameter) at /run/mata-fw, a directory of symlinks into those mounts.
+# Never mounts anything read-write: blockdev --setro first, then ro (+noload
+# for ext4, so not even the journal is replayed).
+
+PL=/dev/disk/by-partlabel
+FW=/run/mata-fw
+rc=0
+
+log() { echo "mata-firmware: $*"; }
+
+mount_ro() { # <partlabel> <mountpoint> <fstype> <options>
+    dev=$PL/$1
+    i=0
+    while [ ! -e "$dev" ] && [ $i -lt 60 ]; do sleep 0.5; i=$((i + 1)); done
+    if [ ! -e "$dev" ]; then
+        log "$dev not found"
+        return 1
+    fi
+    mkdir -p "$2"
+    if mountpoint -q "$2"; then
+        log "$2 already mounted"
+        return 0
+    fi
+    blockdev --setro "$dev" || return 1
+    mount -t "$3" -o "$4" "$dev" "$2" || return 1
+    log "mounted $1 at $2 ($4)"
+}
+
+mount_ro modem_a  /mnt/modem   vfat ro         || rc=1
+mount_ro vendor_a /mnt/vendor  ext4 ro,noload  || rc=1
+mount_ro persist  /mnt/persist ext4 ro,noload  || rc=1
+
+rm -rf "$FW"
+mkdir -p "$FW"
+# Modem partition: mba.mbn, modem.mdt/.bNN, adsp*, slpi_v2*, a540_zap.*, wlanmdsp.mbn, *.jsn ...
+for f in /mnt/modem/image/*; do
+    [ -e "$f" ] && ln -s "$f" "$FW/"
+done
+# Adreno 540 microcode from vendor (the zap shader comes from the modem partition above)
+for f in a530_pm4.fw a530_pfp.fw a540_gpmu.fw2; do
+    if [ -e "/mnt/vendor/firmware/$f" ]; then
+        ln -s "/mnt/vendor/firmware/$f" "$FW/"
+    else
+        log "missing /mnt/vendor/firmware/$f"; rc=1
+    fi
+done
+log "$(ls "$FW" | wc -l) firmware links in $FW"
+
+# No trailing newline: the kernel would otherwise keep it as part of the path.
+printf '%s' "$FW" > /sys/module/firmware_class/parameters/path || rc=1
+
+# IPA (mobile data) loads its GSI firmware (ipa_fws.mdt, above) at probe, which
+# fails at boot before this runs. Bind it now: it has to be set up before rmtfs
+# starts the modem.
+IPA=1e40000.ipa
+if [ -e /sys/bus/platform/devices/$IPA ] && [ ! -e /sys/bus/platform/devices/$IPA/driver ]; then
+    echo $IPA > /sys/bus/platform/drivers/ipa/bind || log "binding $IPA failed"
+fi
+exit $rc

@@ -1,0 +1,22 @@
+# Essential PH-1 touchscreen: the touch controller is driven by the SLPI (sensor
+# DSP); mata-touchd runs its touch code over FastRPC and exposes a uinput
+# multitouch device. Needs the SLPI firmware and vendor_a (mata-firmware).
+[Unit]
+Description=Essential PH-1 touchscreen (SLPI FastRPC to uinput)
+Requires=mata-firmware.service
+After=mata-firmware.service
+Before=display-manager.service
+
+[Service]
+Type=simple
+ExecStartPre=/usr/local/sbin/mata-remoteproc start slpi 30
+Environment=ADSP_LIBRARY_PATH=/mnt/vendor/lib/rfsa/adsp
+ExecStart=/usr/local/sbin/mata-touchd
+# Real-time like the vendor touch thread (SCHED_FIFO 1); it blocks on the DSP
+CPUSchedulingPolicy=fifo
+CPUSchedulingPriority=1
+Restart=on-failure
+RestartSec=1
+
+[Install]
+WantedBy=graphical.target

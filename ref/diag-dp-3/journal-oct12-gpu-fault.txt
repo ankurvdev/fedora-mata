@@ -1,0 +1,191 @@
+[ 5834.368314] mata systemd-logind[764]: Power key pressed short.
+[ 5834.756370] mata kernel: panel-essential-nt35597 c994000.dsi.0: power mode after init: 0x9c (read returned 1)
+[ 5835.003869] mata mata-touchd[4305]: display back on, restarting
+[ 5835.026942] mata python3[4305]: fastrpc_apps_user.c:1607: Error 0x3: remote_handle64_invoke failed for module libFastRPC_UTF_Forward_skel.so, handle 0xaaaadc011270, method 12 on domain 2 (sc 0xc010100) (errno Success)
+[ 5835.031665] mata python3[4305]: fastrpc_mem.c:768: Error 0x1: fastrpc_munmap_internal failed raddr 0xe020c000, length 0x14000, domain 2, ioctl ret 0xffffffff, errno Operation not permitted
+[ 5835.031919] mata kernel: qcom,fastrpc-cb 5800000.remoteproc:glink-edge:fastrpc:compute-cb@0: unmmap        pt fd = 13, 0x0e020c000 error
+[ 5835.031674] mata python3[4305]: fastrpc_mem.c:963: Error 0x1: remote_munmap64 failed for size 81920 (vaddrout 0xe020c000) errno Operation not permitted
+[ 5835.031679] mata python3[4305]: apps_mem_imp.c:258::error: 1: AEE_SUCCESS == (nErr = remote_munmap64((uint64_t)vadsp, len))
+[ 5835.031683] mata python3[4305]: apps_mem_imp.c:279:Error 0x1: apps_mem_request_unmap64 failed for size 81920 (vadsp 0xe020c000)
+[ 5835.031688] mata python3[4305]: mod_table.c:911: Error 0x1: open_mod_table_handle_invoke failed for handle:0x9748dd60, sc:0x3010000
+[ 5835.041400] mata python3[4305]: fastrpc_apps_user.c:1965: remote_handle64_close: closed module libFastRPC_UTF_Forward_skel.so with handle 0xaaaadc011270 remote handle 0x69709ab0, num of open handles: 0
+[ 5835.045072] mata python3[4305]: listener_android.c:190::error: 107: AEE_SUCCESS == (nErr = fastrpc_session_get(domain))
+[ 5835.045159] mata python3[4305]: listener_android.c:325: listener thread exiting
+[ 5835.045167] mata python3[4305]: listener_android.c:377:Error 0x4e: listener_start_thread failed for domain 2
+[ 5835.046068] mata python3[4305]: log_config.c:442:Warning: file_watcher_thread received exit for domain 2, file python3.farf
+[ 5835.046152] mata python3[4305]: log_config.c:515: file_watcher_thread exiting for domain 2
+[ 5835.050347] mata python3[4305]: fastrpc_apps_user.c:3233: close_device_node: closed dev 7 on domain 2
+[ 5835.050392] mata python3[4305]: fastrpc_apps_user.c:3145: domain_deinit done for domain 2.
+[ 5835.082115] mata systemd[1]: mata-touchd.service: Main process exited, code=exited, status=1/FAILURE
+[ 5835.082735] mata systemd[1]: mata-touchd.service: Failed with result 'exit-code'.
+[ 5835.080850] mata audit[1]: SERVICE_STOP pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=mata-touchd comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=failed'
+[ 5835.088108] mata kernel: audit: type=1131 audit(1789359386.915:136): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=mata-touchd comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=failed'
+[ 5836.169342] mata systemd[1]: mata-touchd.service: Scheduled restart job, restart counter is at 4.
+[ 5836.175845] mata systemd[1]: Starting mata-touchd.service - Essential PH-1 touchscreen (SLPI FastRPC to uinput)...
+[ 5836.239219] mata mata-remoteproc[4356]: slpi: already running (remoteproc1)
+[ 5836.246020] mata systemd[1]: Started mata-touchd.service - Essential PH-1 touchscreen (SLPI FastRPC to uinput).
+[ 5836.240851] mata audit[1]: SERVICE_START pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=mata-touchd comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 5836.248307] mata kernel: audit: type=1130 audit(1789359388.075:137): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=mata-touchd comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 5836.407800] mata python3[4363]: fastrpc_apps_user.c:4274: multidsplib_env_init: libsdsprpc.so loaded
+[ 5836.407887] mata python3[4363]: rpcmem_linux.c:93: Warning 2: Unable to open /dev/dma_heap/system, falling back to fastrpc ioctl
+[ 5836.408182] mata python3[4363]: fastrpc_apps_user.c:4153: fastrpc_apps_user_init done. default domain:2 and &fastrpc_trace:0xffffad6f14ec
+[ 5836.412118] mata kernel: input: Essential PH-1 touchscreen as /devices/virtual/input/input16
+[ 5836.416031] mata kernel: qcom,fastrpc 5800000.remoteproc:glink-edge.fastrpcglink-apps-dsp.-1.-1: Error: dsp information is incorrect err: -1
+[ 5836.420538] mata python3[4363]: fastrpc_cap.c:126: Warning 0xffffffff: fastrpc_get_cap failed to get attribute 131 for domain 2 (errno Operation not permitted)
+[ 5836.536393] mata gnome-shell[1250]: Object MetaInputDeviceNative (0xffff500c52d0), has been already disposed — impossible to access it. This might be caused by the object having been destroyed from C code using something such as destroy(), dispose(), or remove() vfuncs.
+[ 5836.587786] mata python3[4363]: fastrpc_apps_user.c:3538: Info: Created user PD on domain 2, dbg_trace 0x0, enabled attr=> RPC timeout:0, Dbg Mode:N, CRC:N, Unsigned:N, Signed:Y, Adapt QOS:N, PD dump: (Config:N, Dbg:N), Perf: (Kernel:N, DSP:N), Iregion:N, QTF:N, UAF:N userPD initmem len:0x300000, Log pkt: N
+[ 5836.589913] mata python3[4363]: fastrpc_cap.c:126: Warning 0xffffffff: fastrpc_get_cap failed to get attribute 6 for domain 2 (errno Operation not permitted)
+[ 5836.589932] mata python3[4363]: fastrpc_apps_user.c:359: Warning 0xffffffff: build_dsp_search_path_cache_for_domain: ARCH_VER capability not supported for domain 2, trying YAML ARCH config
+[ 5836.589941] mata python3[4363]: fastrpc_apps_user.c:365: Warning: build_dsp_search_path_cache_for_domain: No YAML ARCH config for domain 2, using DSP_LIBS_LOCATION only
+[ 5836.591024] mata kernel: qcom,fastrpc 5800000.remoteproc:glink-edge.fastrpcglink-apps-dsp.-1.-1: Error: dsp information is incorrect err: -1
+[ 5836.590291] mata python3[4363]: fastrpc_perf.c:323: fastrpc_perf_init: enabled systrace 0x0 and RPC traces (kernel 0, dsp 0) with frequency 1000
+[ 5836.590661] mata python3[4363]: log_config.c:398: file_watcher_thread starting for domain 2
+[ 5836.590772] mata python3[4363]: log_config.c:422:file_watcher_thread: Couldn't find file python3.farf, errno (No such file or directory) at ;/usr/lib/rfsa/adsp;/usr/lib/dsp;
+[ 5836.595252] mata python3[4363]: fastrpc_cap.c:126: Warning 0xffffffff: fastrpc_get_cap failed to get attribute 129 for domain 2 (errno Operation not permitted)
+[ 5836.596292] mata kernel: qcom,fastrpc 5800000.remoteproc:glink-edge.fastrpcglink-apps-dsp.-1.-1: Error: dsp information is incorrect err: -1
+[ 5836.598595] mata python3[4363]: fastrpc_apps_user.c:1607: Error 0x4e: remote_handle64_invoke failed for module (null), handle 0xffffa0000880, method 5 on domain 2 (sc 0x5000000) (errno Success)
+[ 5836.598621] mata python3[4363]: listener_android.c:132: listener thread starting
+[ 5836.599141] mata python3[4363]: fastrpc_apps_user.c:1607: Error 0x4e: remote_handle64_invoke failed for module (null), handle 0xaaaad027c280, method 2 on domain 2 (sc 0x2020200) (errno Operation not permitted)
+[ 5836.599155] mata python3[4363]: fastrpc_apps_user.c:1719: Warning 0x4e: remote_handle_open_domain: remotectl1 domains not supported for domain 2
+[ 5836.612727] mata python3[4363]: apps_std_imp.c:1076: Successfully opened file libFastRPC_UTF_Forward_skel.so
+[ 5836.642826] mata python3[4363]: mod_table.c:911: Error 0x2: open_mod_table_handle_invoke failed for handle:0xad6fdc60, sc:0x13050100
+[ 5836.646813] mata python3[4363]: mod_table.c:911: Error 0x2: open_mod_table_handle_invoke failed for handle:0xad6fdc60, sc:0x13050100
+[ 5836.910607] mata python3[4363]: fastrpc_apps_user.c:1844: remote_handle64_open: Successfully opened handle 0xaaaad027c280 (remote 0xc9209ab0) for file:///libFastRPC_UTF_Forward_skel.so?FastRPC_Touch_skel_handle_invoke&_modver=1.0&_dom=sdsp on domain 2 (spawn time 185812 us, load time 315107 us), num handles 1
+[ 5837.216422] mata python3[4363]: mod_table.c:480: is_reverse_handle_opened: reverse module apps_mem already found with handle 0xad6fdd60 (idx 1) refs 2
+[ 5837.346685] mata mata-touchd[4363]: touch controller started (config errors 0x0), screen 1312x2560, x offset 0
+[ 5838.277463] mata systemd[1164]: dbus-:1.2-org.gnome.Weather@0.service: Consumed 2.033s CPU time over 1h 6min 45.867s wall clock time, 152.9M memory peak.
+[ 5838.286377] mata kernel: msm_dpu c901000.display-controller: CP | opcode error | possible opcode=0x00000000
+[ 5838.287468] mata kernel: msm_dpu c901000.display-controller: CP | DMA error
+[ 5838.287949] mata kernel: msm_dpu c901000.display-controller: CP | AHB error | addr=3A978 access=me write error=0 | status=0x0903A978
+[ 5838.288472] mata kernel: *** gpu fault: iova=000000001288c080 flags=0 (0,0,0,0)
+[ 5838.288516] mata kernel: msm_dpu c901000.display-controller: CP | opcode error | possible opcode=0x00000000
+[ 5838.288941] mata kernel: msm_dpu c901000.display-controller: CP | DMA error
+[ 5838.289305] mata kernel: msm_dpu c901000.display-controller: CP | AHB error | addr=3A978 access=me write error=0 | status=0x0903A978
+[ 5838.289730] mata kernel: msm_dpu c901000.display-controller: CP | opcode error | possible opcode=0x00000000
+[ 5838.290127] mata kernel: msm_dpu c901000.display-controller: CP | DMA error
+[ 5838.290530] mata kernel: msm_dpu c901000.display-controller: CP | AHB error | addr=3A978 access=me write error=0 | status=0x0903A978
+[ 5838.290949] mata kernel: msm_dpu c901000.display-controller: CP | opcode error | possible opcode=0x00000000
+[ 5838.291348] mata kernel: msm_dpu c901000.display-controller: CP | DMA error
+[ 5838.291753] mata kernel: msm_dpu c901000.display-controller: CP | AHB error | addr=3A978 access=me write error=0 | status=0x0903A978
+[ 5838.292235] mata kernel: msm_dpu c901000.display-controller: CP | opcode error | possible opcode=0x00000000
+[ 5838.292681] mata kernel: msm_dpu c901000.display-controller: CP | DMA error
+[ 5838.293138] mata kernel: msm_dpu c901000.display-controller: CP | AHB error | addr=3A978 access=me write error=0 | status=0x0903A978
+[ 5838.293575] mata kernel: msm_dpu c901000.display-controller: CP | opcode error | possible opcode=0x00000000
+[ 5838.293916] mata kernel: msm_dpu c901000.display-controller: CP | DMA error
+[ 5838.294259] mata kernel: msm_dpu c901000.display-controller: CP | AHB error | addr=3A978 access=me write error=0 | status=0x0903A978
+[ 5838.294594] mata kernel: msm_dpu c901000.display-controller: CP | opcode error | possible opcode=0x00000000
+[ 5838.294927] mata kernel: msm_dpu c901000.display-controller: CP | DMA error
+[ 5838.295266] mata kernel: msm_dpu c901000.display-controller: CP | AHB error | addr=3A978 access=me write error=0 | status=0x0903A978
+[ 5838.295603] mata kernel: msm_dpu c901000.display-controller: CP | opcode error | possible opcode=0x00000000
+[ 5838.295937] mata kernel: msm_dpu c901000.display-controller: CP | DMA error
+[ 5838.296378] mata kernel: msm_dpu c901000.display-controller: CP | AHB error | addr=3A978 access=me write error=0 | status=0x0903A978
+[ 5838.296756] mata kernel: msm_dpu c901000.display-controller: CP | opcode error | possible opcode=0x00000000
+[ 5838.297116] mata kernel: msm_dpu c901000.display-controller: CP | DMA error
+[ 5838.297454] mata kernel: msm_dpu c901000.display-controller: CP | AHB error | addr=3A978 access=me write error=0 | status=0x0903A978
+[ 5838.297790] mata kernel: msm_dpu c901000.display-controller: CP | opcode error | possible opcode=0x00000000
+[ 5838.298123] mata kernel: msm_dpu c901000.display-controller: CP | DMA error
+[ 5838.298458] mata kernel: msm_dpu c901000.display-controller: CP | AHB error | addr=3A978 access=me write error=0 | status=0x0903A978
+[ 5838.298791] mata kernel: msm_dpu c901000.display-controller: [drm:a5xx_irq] *ERROR* gpu fault ring 0 fence 9967 status 800001C1 rb 04b6/04b6 ib1 000000000B95D000/1ade ib2 000000000A231000/0000
+[ 5838.299125] mata kernel: msm_dpu c901000.display-controller: [drm:recover_worker] *ERROR* 05040001: hangcheck recover!
+[ 5838.299460] mata kernel: msm_dpu c901000.display-controller: [drm:recover_worker] *ERROR* 05040001: offending task: gnome-shell (/usr/bin/gnome-shell --mode=user)
+[ 5838.320042] mata kernel: msm_dpu c901000.display-controller: [drm:a5xx_irq] *ERROR* gpu fault ring 0 fence 9968 status 800001C1 rb 04b6/04b6 ib1 000000000B95D000/1ade ib2 000000000A231000/0000
+[ 5838.352290] mata kernel: revision: 540 (05040001)
+[ 5838.352356] mata kernel: rb 0: fence:    39270/39272
+[ 5838.352384] mata kernel: rptr:     1206
+[ 5838.352411] mata kernel: rb wptr:  1206
+[ 5838.352436] mata kernel: CP_SCRATCH_REG0: 0
+[ 5838.352459] mata kernel: CP_SCRATCH_REG1: 0
+[ 5838.352484] mata kernel: CP_SCRATCH_REG2: 39269
+[ 5838.352508] mata kernel: CP_SCRATCH_REG3: 0
+[ 5838.352532] mata kernel: CP_SCRATCH_REG4: 0
+[ 5838.352556] mata kernel: CP_SCRATCH_REG5: 0
+[ 5838.352579] mata kernel: CP_SCRATCH_REG6: 0
+[ 5838.352603] mata kernel: CP_SCRATCH_REG7: 0
+[ 5838.352625] mata kernel: msm_dpu c901000.display-controller: [drm:recover_worker] *ERROR* 05040001: hangcheck recover!
+[ 5839.418961] mata systemd-logind[764]: Power key pressed short.
+[ 5840.690808] mata gnome-calls[1387]: Dialing dial string `+919219901706' extracted from number `+919219901706'
+[ 5840.690898] mata gnome-calls[1387]: Using origin '0' for call to '+919219901706'
+[ 5840.723547] mata gnome-calls[1387]: MM call '/org/freedesktop/ModemManager1/Call/0' changed state to `UNKNOWN': Unknown reason
+[ 5840.723624] mata gnome-calls[1387]: New outgoing call (/org/freedesktop/ModemManager1/Call/0) to +919219901706
+[ 5840.725186] mata gnome-calls[1387]: Exporting 0xaaaafa7e1790 at /org/gnome/Calls/Call/1
+[ 5840.738552] mata ModemManager[813]: <msg> [modem4/call0] call state changed: unknown -> terminated (unknown)
+[ 5840.755158] mata gsd-media-keys[1413]: Unable to get default sink
+[ 5840.755338] mata gsd-media-keys[1413]: Unable to get default source
+[ 5840.758614] mata gnome-calls[1387]: Call `/org/freedesktop/ModemManager1/Call/0' added
+[ 5840.758937] mata gnome-calls[1387]: Successfully saved new call record to database
+[ 5840.767560] mata gnome-calls[1387]: Created new row [0xaaaafaa32da0] for record [0xaaaaf96a1ca0]
+[ 5840.770087] mata gnome-calls[1387]: Created new row [0xaaaafa4be4e0] for record [0xaaaaf8eeea00]
+[ 5840.773401] mata gnome-calls[1387]: Created new row [0xaaaaf964a6d0] for record [0xaaaaf8efa750]
+[ 5840.776287] mata gnome-calls[1387]: Created new row [0xaaaaf8fdbff0] for record [0xaaaaf8b49700]
+[ 5840.778873] mata gnome-calls[1387]: Created new row [0xaaaaf95fe530] for record [0xaaaaf8b3b7a0]
+[ 5840.781185] mata gnome-calls[1387]: Created new row [0xaaaafa701a20] for record [0xaaaaf8b474b0]
+[ 5840.784242] mata gnome-calls[1387]: Created new row [0xaaaafa7022b0] for record [0xaaaaf8b4bad0]
+[ 5840.787048] mata gnome-calls[1387]: Created new row [0xaaaaf8ff7ae0] for record [0xaaaaf8b5ccb0]
+[ 5840.789128] mata gnome-calls[1387]: Created new row [0xaaaaf9049050] for record [0xaaaaf8b46e90]
+[ 5840.791073] mata gnome-calls[1387]: Created new row [0xaaaaf904e490] for record [0xaaaaf8b7bcc0]
+[ 5840.792813] mata gnome-calls[1387]: Created new row [0xaaaaf8faf290] for record [0xaaaaf8b67ee0]
+[ 5840.794335] mata gnome-calls[1387]: Created new row [0xaaaaf9054b60] for record [0xaaaaf8efdb80]
+[ 5840.794723] mata gnome-calls[1387]: MM call '/org/freedesktop/ModemManager1/Call/0' changed state to `TERMINATED': Unknown reason
+[ 5840.795209] mata callaudiod[2288]: card has no usable source
+[ 5840.795220] mata callaudiod[2288]: card has no usable sink
+[ 5840.795236] mata gnome-calls[1387]: Call state changed from Calling… (3) to Call ended (7)
+[ 5840.795247] mata gnome-calls[1387]: Stamping call `end'
+[ 5840.795906] mata gnome-calls[1387]: Error starting outgoing call MM call '/org/freedesktop/ModemManager1/Call/0': GDBus.Error:org.freedesktop.ModemManager1.Error.Core.Unauthorized: Unauthorized: only emergency calls allowed (domain: mm_core_error_quark [5])
+[ 5840.816999] mata pipewire[1589]: spa.alsa: '_ucm0002.hw:EssentialPH1,4': playback open failed: Invalid argument
+[ 5840.817088] mata pipewire[1589]: mod.adapter: 0xaaaac6b82a90: can't get format: Invalid argument
+[ 5840.817179] mata pipewire[1589]: mod.adapter: usage: node.name=<string>
+[ 5840.827181] mata pipewire[1589]: spa.alsa: '_ucm0003.hw:EssentialPH1,4': capture open failed: Invalid argument
+[ 5840.827242] mata pipewire[1589]: mod.adapter: 0xaaaac6b82a90: can't get format: Invalid argument
+[ 5840.827328] mata pipewire[1589]: mod.adapter: usage: node.name=<string>
+[ 5840.846675] mata wireplumber[1606]: s-monitors: Failed to create ALSA node alsa_output.platform-sound.Voice_Call__Earpiece__sink: Object activation aborted: PipeWire proxy destroyed
+[ 5840.847759] mata wireplumber[1606]: s-monitors: Failed to create ALSA node alsa_input.platform-sound.Voice_Call__Mic__source: Object activation aborted: PipeWire proxy destroyed
+[ 5840.981912] mata gnome-calls[1387]: Successfully updated call record in database
+[ 5840.982113] mata gnome-calls[1387]: Removing call `/org/freedesktop/ModemManager1/Call/0'
+[ 5840.982286] mata gnome-calls[1387]: Removed call `/org/freedesktop/ModemManager1/Call/0'
+[ 5841.049328] mata wireplumber[1606]: s-linking: <WpSiStandardLink:0xaaaabff2fba0> Link was not activated before removing
+[ 5841.074477] mata wireplumber[1606]: s-linking: <WpSiStandardLink:0xaaaac0425600> Link was not activated before removing
+[ 5841.086527] mata wireplumber[1606]: s-linking: <WpSiStandardLink:0xaaaac02cbe50> Link was not activated before removing
+[ 5841.099013] mata wireplumber[1606]: s-linking: <WpSiStandardLink:0xaaaac042bc60> Link was not activated before removing
+[ 5843.982277] mata gnome-calls[1387]: Call 0xaaaafa7e1790 removed
+[ 5843.988124] mata gnome-calls[1387]: Hung up on all calls
+====END-OF-BOOT
+[ 7729.928985] mata NetworkManager[1101]: <info>  [1789361281.7631] device (p2p-dev-wlan0): supplicant management interface state: associating -> completed
+[ 7729.929172] mata NetworkManager[1101]: <info>  [1789361281.7633] device (wlan0): state change: config -> ip-config (reason 'none', managed-type: 'full')
+[ 7729.931193] mata NetworkManager[1101]: <info>  [1789361281.7650] dhcp4 (wlan0): activation: beginning transaction (timeout in 45 seconds)
+[ 7729.934691] mata avahi-daemon[725]: Joining mDNS multicast group on interface wlan0.IPv6 with address fe80::716b:e5ee:3eca:ed1e.
+[ 7729.934726] mata avahi-daemon[725]: New relevant interface wlan0.IPv6 for mDNS.
+[ 7729.934752] mata avahi-daemon[725]: Registering new address record for fe80::716b:e5ee:3eca:ed1e on wlan0.*.
+[ 7734.997644] mata NetworkManager[1101]: <info>  [1789361286.8316] dhcp4 (wlan0): state changed new lease, address=192.168.99.197, acd pending
+[ 7734.992851] mata audit: BPF prog-id=45 op=LOAD
+[ 7734.992850] mata audit[1101]: SYSCALL arch=c00000b7 syscall=280 success=yes exit=26 a0=5 a1=ffffcf5ddc40 a2=a8 a3=b6 items=0 ppid=1 pid=1101 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="NetworkManager" exe="/usr/bin/NetworkManager" key=(null)
+[ 7734.992850] mata audit: PROCTITLE proctitle=2F7573722F62696E2F4E6574776F726B4D616E61676572002D2D6E6F2D6461656D6F6E
+[ 7735.001166] mata kernel: audit: type=1334 audit(1789361286.827:138): prog-id=45 op=LOAD
+[ 7735.001278] mata kernel: audit: type=1300 audit(1789361286.827:138): arch=c00000b7 syscall=280 success=yes exit=26 a0=5 a1=ffffcf5ddc40 a2=a8 a3=b6 items=0 ppid=1 pid=1101 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="NetworkManager" exe="/usr/bin/NetworkManager" key=(null)
+[ 7735.001336] mata kernel: audit: type=1327 audit(1789361286.827:138): proctitle=2F7573722F62696E2F4E6574776F726B4D616E61676572002D2D6E6F2D6461656D6F6E
+[ 7735.152613] mata NetworkManager[1101]: <info>  [1789361286.9866] dhcp4 (wlan0): state changed new lease, address=192.168.99.197
+[ 7735.153560] mata avahi-daemon[725]: Joining mDNS multicast group on interface wlan0.IPv4 with address 192.168.99.197.
+[ 7735.148850] mata audit: BPF prog-id=46 op=LOAD
+[ 7735.148850] mata audit[1101]: SYSCALL arch=c00000b7 syscall=280 success=yes exit=26 a0=5 a1=ffffcf5ddc40 a2=a8 a3=b6 items=0 ppid=1 pid=1101 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="NetworkManager" exe="/usr/bin/NetworkManager" key=(null)
+[ 7735.148851] mata audit: PROCTITLE proctitle=2F7573722F62696E2F4E6574776F726B4D616E61676572002D2D6E6F2D6461656D6F6E
+[ 7735.154630] mata NetworkManager[1101]: <info>  [1789361286.9887] policy: set '<wifi-ssid>' (wlan0) as default for IPv4 routing and DNS
+[ 7735.153639] mata avahi-daemon[725]: New relevant interface wlan0.IPv4 for mDNS.
+[ 7735.156238] mata kernel: audit: type=1334 audit(1789361286.983:139): prog-id=46 op=LOAD
+[ 7735.153692] mata avahi-daemon[725]: Registering new address record for 192.168.99.197 on wlan0.IPv4.
+[ 7735.156403] mata kernel: audit: type=1300 audit(1789361286.983:139): arch=c00000b7 syscall=280 success=yes exit=26 a0=5 a1=ffffcf5ddc40 a2=a8 a3=b6 items=0 ppid=1 pid=1101 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="NetworkManager" exe="/usr/bin/NetworkManager" key=(null)
+[ 7735.156457] mata kernel: audit: type=1327 audit(1789361286.983:139): proctitle=2F7573722F62696E2F4E6574776F726B4D616E61676572002D2D6E6F2D6461656D6F6E
+[ 7735.157604] mata gsd-sharing[1436]: Failed to stop gnome-user-share-webdav.service: GDBus.Error:org.freedesktop.systemd1.NoSuchUnit: Unit gnome-user-share-webdav.service not loaded.
+[ 7735.164850] mata audit: BPF prog-id=45 op=UNLOAD
+[ 7735.177167] mata kernel: audit: type=1334 audit(1789361286.999:140): prog-id=45 op=UNLOAD
+[ 7735.188556] mata NetworkManager[1101]: <info>  [1789361287.0226] device (wlan0): state change: ip-config -> ip-check (reason 'none', managed-type: 'full')
+[ 7735.207485] mata systemd[1]: Starting NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service...
+[ 7735.283528] mata systemd[1]: Started NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service.
+[ 7735.276851] mata audit[1]: SERVICE_START pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=NetworkManager-dispatcher comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 7735.288267] mata kernel: audit: type=1130 audit(1789361287.111:141): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=NetworkManager-dispatcher comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 7735.294676] mata NetworkManager[1101]: <info>  [1789361287.1285] device (wlan0): state change: ip-check -> secondaries (reason 'none', managed-type: 'full')
+[ 7735.295236] mata NetworkManager[1101]: <info>  [1789361287.1293] device (wlan0): state change: secondaries -> activated (reason 'none', managed-type: 'full')
+[ 7735.295770] mata NetworkManager[1101]: <info>  [1789361287.1299] manager: NetworkManager state is now CONNECTED_SITE
+[ 7735.296337] mata NetworkManager[1101]: <info>  [1789361287.1304] device (wlan0): Activation: successful, device activated.
+[ 7735.297098] mata NetworkManager[1101]: <info>  [1789361287.1312] manager: NetworkManager state is now CONNECTED_GLOBAL
+[ 7736.323137] mata gnome-shell[1250]: Type GITypeInfo of property Geoclue.Simple::location does not match return type GITypeInfo of getter get_location. Falling back to slow path
+[ 7736.848579] mata gnome-shell[1250]: Failed to get METAR data: Unacceptable TLS certificate
+[ 7737.249173] mata gnome-shell[1250]: Failed to get met.no forecast data: Unacceptable TLS certificate

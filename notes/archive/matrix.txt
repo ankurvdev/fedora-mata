@@ -1,0 +1,52 @@
+I'm bringing up the Essential PH-1 (mata, MSM8998 v2.1, msm-id <0x124 0x20001>,
+board-id <8 0>, plus an Essential-specific essential,hw-id <0 7 0> that ABL
+requires) on mainline 7.3-rc5 with a new board DTS based on msm8998-mtp.dts.
+Display (simplefb), UFS, USB gadget, ADSP and SLPI work. The modem (needed for
+WCN3990 Wi-Fi) crashes on every start and I'd appreciate pointers.
+
+Symptom
+- MBA authenticates ("MBA booted without debug policy, loading mpss"),
+  "remote processor 4080000.remoteproc is now up", then ~130 ms later:
+  "qcom-q6v5-mss 4080000.remoteproc: fatal error without message".
+- Before dying, MPSS registers only servreg notifier (66, inst 180) and
+  SSCTL (43, inst 0x12) on QRTR.
+- Firmware: the phone's own modem_a image (mba.mbn, modem.mdt). All slotted
+  firmware partitions are byte-identical between slots A and B, and the modem
+  works under LineageOS (downstream 4.4) on slot B.
+
+rmtfs behaviour (identical to Android's rmt_storage log up to the crash)
+- Opens /boot/modem_fs1, fs2, fsg, fsc (also asks for /boot/modem_fsg_oem_1/_2;
+  Android's rmt_storage has no mapping for those either).
+- alloc 2 MiB at 0x88f00000, reads fs1 sector 1, fs2 sector 1, fs2 sectors
+  2..4095, then "bye from 0". On Android the modem continues normally from the
+  same point (next AP activity is IPA's QMI_IPA_INIT_MODEM_DRIVER_REQ ~180 ms later).
+
+Ruled out so far
+- rmtfs read-only vs read-write; serving the fsg_oem names from fsg
+- tqftpserv running (no requests arrive before the crash)
+- in-kernel QCOM_PD_MAPPER vs userspace pd-mapper with the phone's .jsn files
+- starting ADSP and SLPI before the modem (as Android does)
+- adding an IPA v3.1 node (qcom,msm8998-ipa; GSI fw loads, setup completes,
+  SMEM 497 allocated 8 KiB as downstream) -- no change
+- keeping MSS proxy clocks/power-domain votes after handover
+- PCIe disabled, CoreSight not loaded
+- PM8998 regulator voltages compared with the downstream DT: match
+- rmtfs_mem (0x88f00000, vmid MSS_MSA) assigns without error
+- QRTR ns announcements to node 0 succeed (traced)
+
+Crash info I could not get
+- SMEM item 421 empty; remoteproc coredump of the MPSS region is wiped
+  (415 non-zero bytes of ~116 MB); no error strings in the SMEM global or
+  APPS<->MPSS partitions.
+
+Side issue: with IPA bound, a crash this early sometimes leaves remoteproc
+recovery stuck after "ipa: received modem crashed event".
+
+Questions
+1. Where else might MSM8998 MPSS leave a crash reason readable by the AP?
+2. Any known MSM8998 MPSS requirements on mainline beyond fxtec-pro1/yoshino
+   (e.g. something tied to "qcom,qdsp6v62-1-2" in the downstream node)?
+3. Has anyone run MPSS on mata, or seen this "early fatal without SFR" pattern?
+
+Logs (dmesg, rmtfs -v, DTS, downstream DT excerpts) available on request.
+Thanks!

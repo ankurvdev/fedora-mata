@@ -1,0 +1,18 @@
+# Essential PH-1 defaults. The lock screen stays off (it predates working
+# touch); the screen blanks after the desktop's default idle delay.
+# Keys with ":Phosh" apply when XDG_CURRENT_DESKTOP contains Phosh and win
+# over phosh's own 00_mobi.Phosh.gschema.override.
+[org.gnome.desktop.screensaver]
+lock-enabled=false
+
+[org.gnome.desktop.screensaver:Phosh]
+lock-enabled=false
+
+# never auto-suspend (Wi-Fi and touch don't survive resume yet)
+[org.gnome.settings-daemon.plugins.power]
+sleep-inactive-ac-type='nothing'
+sleep-inactive-battery-type='nothing'
+
+[org.gnome.settings-daemon.plugins.power:Phosh]
+sleep-inactive-ac-type='nothing'
+sleep-inactive-battery-type='nothing'

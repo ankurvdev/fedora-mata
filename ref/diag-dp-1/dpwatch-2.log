@@ -1,0 +1,50 @@
+[75.94] hpd= dp=disconnected usb=1
+[   76.940139] AMS DFP_TO_UFP_ENTER_MODE start
+[   76.940146] PD TX, header: 0x1eaf
+[   76.941505] PD TX complete, status: 0
+[   76.943799] PD RX, header: 0x138f [1]
+[   76.943805] Rx VDM cmd 0xff01a144 type 1 cmd 4 len 1
+[   76.943813] AMS DFP_TO_UFP_ENTER_MODE finished
+[   76.944071] AMS STRUCTURED_VDMS start
+[   76.944077] PD TX, header: 0x20af
+[   76.945568] PD TX complete, status: 0
+[   76.947983] PD RX, header: 0x258f [1]
+[   76.947989] Rx VDM cmd 0xff01a150 type 1 cmd 16 len 2
+[   76.947996] AMS STRUCTURED_VDMS finished
+[   76.948087] AMS STRUCTURED_VDMS start
+[   76.948091] PD TX, header: 0x22af
+[   76.949572] PD TX complete, status: 0
+[   76.951861] PD RX, header: 0x178f [1]
+[   76.951867] Rx VDM cmd 0xff01a151 type 1 cmd 17 len 1
+[   76.951874] AMS STRUCTURED_VDMS finished
+[77.05] hpd=0 dp=disconnected usb=1
+[  102.784380] AMS STRUCTURED_VDMS start
+[  102.784386] PD TX, header: 0x24af
+[  102.786103] PD TX complete, status: 0
+[  102.788613] PD RX, header: 0x198f [1]
+[  102.788619] Rx VDM cmd 0xff01a151 type 1 cmd 17 len 1
+[  102.788627] AMS STRUCTURED_VDMS finished
+[  120.198420] AMS DFP_TO_UFP_EXIT_MODE start
+[  120.198429] PD TX, header: 0x16af
+[  120.199862] PD TX complete, status: 0
+[  120.202478] PD RX, header: 0x1b8f [1]
+[  120.202488] Rx VDM cmd 0xff01a145 type 1 cmd 5 len 1
+[  120.202496] AMS DFP_TO_UFP_EXIT_MODE finished
+[  122.207288] AMS DFP_TO_UFP_ENTER_MODE start
+[  122.207296] PD TX, header: 0x18af
+[  122.208917] PD TX complete, status: 0
+[  122.211225] PD RX, header: 0x1d8f [1]
+[  122.211230] Rx VDM cmd 0xff01a144 type 1 cmd 4 len 1
+[  122.211236] AMS DFP_TO_UFP_ENTER_MODE finished
+[  122.211462] AMS STRUCTURED_VDMS start
+[  122.211465] PD TX, header: 0x2aaf
+[  122.213205] PD TX complete, status: 0
+[  122.215842] PD RX, header: 0x2f8f [1]
+[  122.215845] Rx VDM cmd 0xff01a150 type 1 cmd 16 len 2
+[  122.215848] AMS STRUCTURED_VDMS finished
+[  122.215919] AMS STRUCTURED_VDMS start
+[  122.215922] PD TX, header: 0x2caf
+[  122.217624] PD TX complete, status: 0
+[  122.220021] PD RX, header: 0x118f [1]
+[  122.220024] Rx VDM cmd 0xff01a151 type 1 cmd 17 len 1
+[  122.220028] AMS STRUCTURED_VDMS finished

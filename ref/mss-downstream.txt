@@ -1,0 +1,71 @@
+4584:		qcom,mss@4080000 {
+4585-			compatible = "qcom,pil-q6v55-mss";
+4586-			reg = <0x4080000 0x100 0x1f63000 0x08 0x1f65000 0x08 0x1f64000 0x08 0x4180000 0x20 0x179000 0x04>;
+4587-			reg-names = "qdsp6_base", "halt_q6", "halt_modem", "halt_nc", "rmb_base", "restart_reg";
+4588-			clocks = <0x3c 0x79e95308 0x3c 0x111cde81 0x3c 0x7437988f 0x3c 0xde2adeb1 0x3c 0x7d794829 0x3c 0xe71de85 0x3c 0xf665d03f 0x3c 0x1492202a>;
+4589-			clock-names = "xo", "iface_clk", "bus_clk", "mem_clk", "gpll0_mss_clk", "snoc_axi_clk", "mnoc_axi_clk", "qdss_clk";
+4590-			qcom,proxy-clock-names = "xo", "qdss_clk", "mem_clk";
+4591-			qcom,active-clock-names = "iface_clk", "bus_clk", "gpll0_mss_clk", "snoc_axi_clk", "mnoc_axi_clk";
+4592-			interrupts = <0x00 0x1c0 0x01>;
+4593-			vdd_cx-supply = <0x53>;
+4594-			vdd_cx-voltage = <0x180>;
+4595-			vdd_mx-supply = <0x55>;
+4596-			vdd_mx-uV = <0x180>;
+4597-			qcom,firmware-name = "modem";
+4598-			qcom,pil-self-auth;
+4599-			qcom,sysmon-id = <0x00>;
+4600-			qcom,ssctl-instance-id = <0x12>;
+4601-			qcom,qdsp6v62-1-2;
+4602-			status = "ok";
+4603-			memory-region = <0x80>;
+4604-			qcom,mem-protect-id = <0x0f>;
+4605-			qcom,gpio-err-fatal = <0x81 0x00 0x00>;
+4606-			qcom,gpio-err-ready = <0x81 0x01 0x00>;
+4607-			qcom,gpio-proxy-unvote = <0x81 0x02 0x00>;
+4608-			qcom,gpio-stop-ack = <0x81 0x03 0x00>;
+4609-			qcom,gpio-shutdown-ack = <0x81 0x07 0x00>;
+4610-			qcom,gpio-force-stop = <0x82 0x00 0x00>;
+4611-
+4612-			qcom,mba-mem@0 {
+4613-				compatible = "qcom,pil-mba-mem";
+4614-				memory-region = <0x83>;
+4615-			};
+4616-		};
+4617-
+4618-		tsens@10aa000 {
+4619-			compatible = "qcom,msm8998-tsens";
+4620-			reg = <0x10aa000 0x2000>;
+4621-			reg-names = "tsens_physical";
+4622-			interrupts = <0x00 0x1ca 0x00 0x00 0x1bd 0x00>;
+4623-			interrupt-names = "tsens-upper-lower", "tsens-critical";
+4624-			qcom,client-id = <0x00 0x01 0x02 0x03 0x04 0x07 0x08 0x09 0x0a 0x0b 0x0c 0x0d>;
+4625-			qcom,sensor-id = <0x00 0x01 0x02 0x03 0x04 0x07 0x08 0x09 0x0a 0x0b 0x0c 0x0d>;
+4626-			qcom,sensors = <0x0c>;
+4627-		};
+4628-
+4629-		tsens@10ad000 {
+4630-			compatible = "qcom,msm8998-tsens";
+4631-			reg = <0x10ad000 0x2000>;
+4632-			reg-names = "tsens_physical";
+4633-			interrupts = <0x00 0xb8 0x00 0x00 0x1ae 0x00>;
+4634-			interrupt-names = "tsens-upper-lower", "tsens-critical";
+4635-			qcom,client-id = <0x0e 0x0f 0x10 0x11 0x12 0x13 0x14 0x15>;
+4636-			qcom,sensor-id = <0x00 0x01 0x03 0x04 0x05 0x06 0x07 0x02>;
+4637-			qcom,sensors = <0x08>;
+4638-		};
+4639-
+4640-		qcom,qbt1000 {
+4641-			compatible = "qcom,qbt1000";
+4642-			clock-names = "core", "iface";
+4643-			clocks = <0x3c 0xfe1bd34a 0x3c 0x8f283c1d>;
+4644-			clock-frequency = <0xe4e1c0>;
+4645-			qcom,ipc-gpio = <0x71 0x79 0x00>;
+4646-			qcom,finger-detect-gpio = <0x84 0x02 0x00>;
+4647-		};
+4648-
+4649-		qcom,sensor-information {
+4650-			compatible = "qcom,sensor-information";
+4651-
+4652-			qcom,sensor-information-0 {
+4653-				qcom,sensor-type = "tsens";
+4654-				qcom,sensor-name = "tsens_tz_sensor0";

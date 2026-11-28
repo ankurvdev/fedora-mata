@@ -1,0 +1,40 @@
+#!/bin/sh
+# Essential PH-1: choose the graphical session.
+#   mata-ui phosh    Phosh (phone shell; phosh.service, autologin ankur)
+#   mata-ui gnome    GNOME Shell desktop (GDM, autologin ankur)
+#   mata-ui status   show which one is selected and whether it runs
+# The choice is persistent (it selects the display-manager.service alias) and
+# takes effect immediately: the running session of user ankur is ended first.
+set -e
+
+current() {
+	if systemctl -q is-enabled gdm.service 2>/dev/null; then
+		echo gnome
+	elif systemctl -q is-enabled phosh.service 2>/dev/null; then
+		echo phosh
+	else
+		echo none
+	fi
+}
+
+switch() {
+	new=$1 old=$2
+	systemctl stop "$old.service" 2>/dev/null || true
+	systemctl disable -q "$old.service" 2>/dev/null || true
+	# Phosh and GNOME both run in ankur's systemd user instance; start clean
+	loginctl terminate-user ankur 2>/dev/null || true
+	systemctl enable -q --force "$new.service"
+	systemctl restart "$new.service"
+}
+
+case "$1" in
+phosh)	switch phosh gdm ;;
+gnome)	switch gdm phosh ;;
+status|"")
+	echo "selected: $(current), display manager: $(systemctl is-active display-manager.service)"
+	;;
+*)
+	echo "usage: mata-ui phosh|gnome|status" >&2
+	exit 1
+	;;
+esac

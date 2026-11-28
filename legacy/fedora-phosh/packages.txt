@@ -1,0 +1,27 @@
+# Packages installed into the rootfs (dnf5 --installroot, weak deps off).
+# One or more names per line; '#' starts a comment.
+
+# --- base system ---
+fedora-release
+systemd systemd-udev systemd-pam
+util-linux e2fsprogs dosfstools
+shadow-utils passwd sudo
+dbus dbus-broker polkit
+bash coreutils findutils grep sed gawk which file tar gzip xz hostname
+procps-ng psmisc less vim-minimal htop usbutils
+iproute iputils iw
+NetworkManager NetworkManager-wifi wpa_supplicant
+openssh-server openssh-clients
+glibc-langpack-en tzdata kbd chrony
+dnf5 rootfiles
+
+# --- firmware the kernel loads from /lib/firmware (decompressed copies are made, see 03-configure.sh)
+atheros-firmware wireless-regdb
+
+# --- Qualcomm userspace (pd-mapper and diag-router are built from source) ---
+qrtr qrtr-libs rmtfs tqftpserv
+
+# --- graphics / shell ---
+phosh phoc stevia gnome-console
+mesa-dri-drivers mesa-libEGL mesa-libgbm mesa-libGLES
+dconf gsettings-desktop-schemas adwaita-icon-theme adwaita-sans-fonts adwaita-mono-fonts upower
