@@ -1,14 +1,22 @@
 name: build
 
-# Runs the `sh` blocks of BUILD.md in a Fedora 44 container (BUILD.md option A) and
-# publishes $W/out as release assets on tags v*.
+# Runs the `sh` blocks of BUILD.md in the latest Fedora container (BUILD.md option A), so the
+# images always follow the newest Fedora release, and publishes them as a release marked
+# "latest" (INSTALL.md downloads from releases/latest).
 on:
-  push:
-    tags: ['v*']
   workflow_dispatch:
+  schedule:
+    - cron: '0 3 * * 1'          # weekly: Fedora updates and new Fedora releases
+  push:
+    branches: [main]
+    paths: ['BUILD.md', 'rpm/**', '.github/workflows/build.yml']
 
 permissions:
   contents: write
+
+concurrency:
+  group: build
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -36,23 +44,20 @@ jobs:
       - name: Build
         run: |
           docker run --rm --privileged --platform linux/amd64 -v "$PWD/work:/work" -e W=/work \
-            registry.fedoraproject.org/fedora:44 bash -euxo pipefail /work/build.sh
+            registry.fedoraproject.org/fedora:latest bash -euxo pipefail /work/build.sh
 
       - name: Check asset sizes (GitHub limit 2 GiB)
         run: |
           ls -l work/out
           ! find work/out -type f -size +2047M | grep .
 
-      - uses: actions/upload-artifact@v4
-        with:
-          name: fedora-mata
-          path: work/out/*
-          compression-level: 0
-
       - name: Release
-        if: startsWith(github.ref, 'refs/tags/')
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$GITHUB_REF_NAME" work/out/* --repo "$GITHUB_REPOSITORY" \
-            --title "$GITHUB_REF_NAME" --notes "Install: see INSTALL.md"
+          cd work/out
+          fedora=$(sed -n 's/^Fedora \([0-9]*\),.*/\1/p' VERSION)
+          tag="f${fedora}-$(date -u +%Y%m%d)-${GITHUB_RUN_NUMBER}"
+          printf '%s\n\nInstall: see INSTALL.md.\n' "$(cat VERSION)" > notes.md
+          gh release create "$tag" boot.img rootfs.simg.xz mata.aarch64.rpm mata.src.rpm SHA256SUMS VERSION \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "$tag" --notes-file notes.md --latest

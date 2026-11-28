@@ -1,7 +1,7 @@
 # Fedora for the Essential PH-1 (mata)
 
-Fedora 44 (GNOME) on the Essential PH-1 with a mainline-based kernel
-([ankurvdev/linux](https://github.com/ankurvdev/linux), branch `mata-v7.3`).
+Fedora (latest release, GNOME) on the Essential PH-1 with a mainline-based kernel
+([ankurvdev/linux](https://github.com/ankurvdev/linux), branch `mata-v7.3.y`).
 
 - [INSTALL.md](INSTALL.md): flash the prebuilt release.
 - [BUILD.md](BUILD.md): build the kernel, the `mata` device package and the root filesystem.

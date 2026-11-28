@@ -23,10 +23,10 @@ git clone https://github.com/ankurvdev/fedora-mata $W/fedora-mata
 
 ```console
 podman run -it --rm --privileged --arch amd64 -v $W:/work:Z -e W=/work \
-  registry.fedoraproject.org/fedora:44 bash
+  registry.fedoraproject.org/fedora:latest bash
 ```
 
-**B. Host root shell** (Fedora 44 x86_64 host):
+**B. Host root shell** (Fedora x86_64 host; the image gets the host's Fedora release):
 
 ```console
 sudo W=$W -s
@@ -41,12 +41,13 @@ dnf -y install git make gcc bc flex bison perl python3 openssl-devel elfutils-li
   gcc-aarch64-linux-gnu binutils-aarch64-linux-gnu android-tools e2fsprogs xz \
   rpm-build rpmdevtools systemd
 mkdir -p $W/out
+FEDORA=$(rpm -E %fedora)      # the image is built for the release of the build shell
 ```
 
 ## 3. Kernel and boot image
 
 ```sh
-KERNEL_REF=mata-v7.3-r2
+KERNEL_REF=mata-v7.3.6-r1
 git clone --depth 1 -b $KERNEL_REF https://github.com/ankurvdev/linux $W/linux
 make -C $W/linux ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- mata_defconfig
 make -C $W/linux ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j$(nproc) \
@@ -74,7 +75,7 @@ cp ~/rpmbuild/SRPMS/mata-*.src.rpm $W/out/mata.src.rpm
 Binary RPM, built in an aarch64 build root (a downloaded `mata.src.rpm` works the same):
 
 ```sh
-dnf -y --installroot=$W/rpmroot --forcearch=aarch64 --releasever=44 --use-host-config \
+dnf -y --installroot=$W/rpmroot --forcearch=aarch64 --releasever=$FEDORA --use-host-config \
   install rpm-build gcc make qrtr-devel systemd-devel systemd-rpm-macros xz-devel
 mount --bind /dev $W/rpmroot/dev
 mount -t proc proc $W/rpmroot/proc
@@ -87,7 +88,7 @@ cp $W/rpmroot/root/rpmbuild/RPMS/aarch64/mata-[0-9]*.aarch64.rpm $W/out/mata.aar
 ## 5. Root filesystem image
 
 ```sh
-dnf -y --installroot=$W/rootfs --forcearch=aarch64 --releasever=44 --use-host-config \
+dnf -y --installroot=$W/rootfs --forcearch=aarch64 --releasever=$FEDORA --use-host-config \
   --exclude='kernel*' --exclude=linux-firmware --exclude='selinux-policy*' \
   --exclude='plymouth*' --exclude='grub2*' --exclude='shim*' \
   install @core @gnome-desktop firefox gnome-calls $W/out/mata.aarch64.rpm
@@ -111,4 +112,5 @@ img2simg $W/out/rootfs.img $W/out/rootfs.simg
 rm $W/out/rootfs.img
 xz -T0 -6 $W/out/rootfs.simg
 cd $W/out && sha256sum boot.img rootfs.simg.xz mata.aarch64.rpm mata.src.rpm > SHA256SUMS
+echo "Fedora $FEDORA, kernel $KERNEL_REF" > VERSION
 ```
