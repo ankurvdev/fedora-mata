@@ -51,6 +51,12 @@ jobs:
           ls -l work/out
           ! find work/out -type f -size +2047M | grep .
 
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fedora-mata
+          path: work/out/*
+          compression-level: 0
+
       - name: Release
         env:
           GH_TOKEN: ${{ github.token }}
@@ -58,6 +64,6 @@ jobs:
           cd work/out
           fedora=$(sed -n 's/^Fedora \([0-9]*\),.*/\1/p' VERSION)
           tag="f${fedora}-$(date -u +%Y%m%d)-${GITHUB_RUN_NUMBER}"
-          printf '%s\n\nInstall: see INSTALL.md.\n' "$(cat VERSION)" > notes.md
+          printf '%s\n\nInstall: see INSTALL.md.\n' "$(cat VERSION)" > "$RUNNER_TEMP/notes.md"
           gh release create "$tag" boot.img rootfs.simg.xz mata.aarch64.rpm mata.src.rpm SHA256SUMS VERSION \
-            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "$tag" --notes-file notes.md --latest
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "$tag" --notes-file "$RUNNER_TEMP/notes.md" --latest
