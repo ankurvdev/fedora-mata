@@ -1,0 +1,17 @@
+#!/bin/sh
+# mata-wait-qrtr: wait until pd-mapper (service registry locator, QRTR service 64) and
+# tqftpserv (TFTP, service 4096) are registered with the QRTR name service. rmtfs -s starts
+# the modem right away; if the modem boots before these exist it stays silent and crashes
+# ~40 s later ("fatal error without message"), and only recovery brings Wi-Fi up.
+i=0
+while [ $i -lt 100 ]; do
+	l=$(qrtr-lookup 2>/dev/null)
+	if echo "$l" | awk '$1==64 {f=1} END {exit !f}' && echo "$l" | awk '$1==4096 {f=1} END {exit !f}'; then
+		echo "mata-wait-qrtr: servreg locator and TFTP registered after $((i / 10)).$((i % 10)) s"
+		exit 0
+	fi
+	sleep 0.1
+	i=$((i + 1))
+done
+echo "mata-wait-qrtr: services not registered after 10 s, starting rmtfs anyway" >&2
+exit 0

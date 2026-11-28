@@ -39,9 +39,10 @@ Top level (2026-11-27 cleanup):
 - This directory (local git repo, no remote): CLAUDE.md, build.sh, and
   backup/ (device backups, backup/fw modem firmware copy, backup/ref-full = the unredacted
   ref/ including the stock boot.img, SMEM dumps and vendor touch/speaker files),
-  build/ (everything generated, downloaded or cloned unmodified, gitignored: boot images,
-  logs, wip diffs, downstream LineageOS clone, Alpine chroots alpine/ and alpine-dev/,
-  sbin/apk.static, gputest, displaylink, keyheld.aarch64, notes-staging).
+  backup/history (old build logs, wip diffs), backup/known-good-boot_a.img,
+  backup/initramfs-private (initramfs wpa_supplicant.conf, dropbear host key, authorized_keys),
+  build/ (only things downloaded from public sources or built from the repositories,
+  gitignored; how to regenerate each item: fedora-mata/tools/README.md).
 - /work/linux       mainline kernel (7.3-rc5). MAIN BRANCH: mata-v7.3 (tag mata-v7.3-r1, 2026-10-15):
                     the consolidated series, 81 commits on e767a4ea70a3 grouped by subsystem,
                     SoC dtsi changes, then ONE board commit (all board DTS changes go there:
@@ -81,7 +82,7 @@ Top level (2026-11-27 cleanup):
   fastboot: write boot_a from the running Fedora with dd to /dev/disk/by-partlabel/boot_a,
   verify sha256 (the usual way now).
 - Never kill fastboot commands with short timeouts (e.g. a `timeout 5 fastboot getvar` wait
-  loop): it desynchronised the ABL's fastboot until a button reboot. Wait on lsusb instead. build/boot/known-good-boot_a.img = byte copy of a
+  loop): it desynchronised the ABL's fastboot until a button reboot. Wait on lsusb instead. backup/known-good-boot_a.img = byte copy of a
   working boot_a (old kernel, boots Fedora): the fallback that always fits.
 - `bash /work/build.sh` (in container; KSRC=<tree>, OUT=<name>, MATA_ROOT=<partlabel>):
   builds Image.gz + dtbs, appends the DTB (Image.gz-dtb), packs /work/build/boot/mainline-test.img with
